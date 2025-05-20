@@ -30,6 +30,11 @@
   margin: 0;
   margin-bottom: 24px;
 }
+.partner24__img {
+  width: 80%;
+  height: auto;
+  object-fit: contain;
+}
 
 .partner24__text {
   font-style: normal;
@@ -56,8 +61,8 @@
   }
 
   .partner24__img {
-    width: 210px;
-    height: 214px;
+    width:100%;
+    height: auto;
   }
 }
 
@@ -80,7 +85,7 @@
   }
 
   .partner24__img {
-    width: 301px;
-    height: 306px;
+    width: 100%;
+    height: auto;
   }
 }

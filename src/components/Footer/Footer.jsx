@@ -3,11 +3,12 @@ import React, { useState, useEffect } from 'react';
 import { useGetMenuQuery } from '@/redux/api';
 import FormComponent from '@/components/FormComponent/FormComponent';
 import Modal from '@/components/Modal/Modal';
-import Link from 'next/link';
+
 import ModalServices from '@/components/ModalServices/ModalServices';
 
 import cIcon from '@/assets/icons/c.svg';
 import './Footer.css';
+import {Link} from "react-router-dom";
 
 export const Footer = ({ data1 }) => {
   const { data } = useGetMenuQuery();
@@ -75,7 +76,7 @@ export const Footer = ({ data1 }) => {
                               <Link
                                 className="menu-modal__item-link"
                                 key={j}
-                                href={subItem.link}
+                                to={subItem.link}
                               >
                                 {subItem.title}
                               </Link>
@@ -90,7 +91,7 @@ export const Footer = ({ data1 }) => {
           </ModalServices>
 
           <div className="footer__box" id="item1">
-            <Link className="footer__link" href="/">
+            <Link className="footer__link" to="/">
               <img
                 src={data1?.logo.img.data.attributes.url}
                 alt="Логотип"
@@ -103,7 +104,7 @@ export const Footer = ({ data1 }) => {
             <div className="footer__item">
               <Link
                 className="footer__link"
-                href="/services"
+                to="/services"
                 onClick={(event) => {
                   event.stopPropagation();
                 }}
@@ -112,22 +113,22 @@ export const Footer = ({ data1 }) => {
               </Link>
             </div>
             <div className="footer__item">
-              <Link className="footer__link" href="/portfolio">
+              <Link className="footer__link" to="/portfolio">
                 Портфолио
               </Link>
             </div>
             <div className="footer__item">
-              <Link className="footer__link" href="/about_cygenic">
+              <Link className="footer__link" to="/about_cygenic">
                 О компании
               </Link>
             </div>
             <div className="footer__item">
-              <Link className="footer__link" href="/vacancies">
+              <Link className="footer__link" to="/vacancies">
                 Карьера
               </Link>
             </div>
             <div className="footer__item">
-              <Link className="footer__link" href="/contacts">
+              <Link className="footer__link" to="/contacts">
                 Контакты
               </Link>
             </div>
@@ -135,22 +136,22 @@ export const Footer = ({ data1 }) => {
 
           <div className="footer__box" id="item3">
             <div className="footer__item">
-              <Link className="footer__link" href="/privacy_policy">
+              <Link className="footer__link" to="/privacy_policy">
                 Политика конфиденциальности
               </Link>
             </div>
             <div className="footer__item">
-              <Link className="footer__link" href="/user_agreement">
+              <Link className="footer__link" to="/user_agreement">
                 Пользовательское соглашение
               </Link>
             </div>
             <div className="footer__item">
-              <Link className="footer__link" href="/return_policy">
+              <Link className="footer__link" to="/return_policy">
                 Условия возврата
               </Link>
             </div>
             <div className="footer__item">
-              <Link className="footer__link" href="/requisites">
+              <Link className="footer__link" to="/requisites">
                 Реквизиты
               </Link>
             </div>

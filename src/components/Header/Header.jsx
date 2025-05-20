@@ -17,7 +17,7 @@ import cIcon from '../../assets/icons/c.svg';
 
 import './Header.css';
 import {useQuery} from "@tanstack/react-query";
-import {axiosInstance} from "../../utils/useFetchFromStrapi.js";
+import {axiosInstance} from "@/utils/useFetchFromStrapi.js";
 
 const Header = ({data1}) => {
 
@@ -193,13 +193,13 @@ const Header = ({data1}) => {
                 </li>
                 <li className="menu__item">
                   <div className="menu__item-container-social">
-                    <Link href="https://t.me/YourUsername">
+                    <Link to="https://t.me/YourUsername">
                       <img src={telegram} alt="social logo telegram" className="menu__social-icon" />
                     </Link>
-                    <Link href="https://wa.me/YourPhoneNumber">
+                    <Link to="https://wa.me/YourPhoneNumber">
                       <img src={whatsup} alt="social logo whatsup" className="menu__social-icon" />
                     </Link>
-                    <Link href="https://youtube.com/YourChannelName">
+                    <Link to="https://youtube.com/YourChannelName">
                       <img src={youtube} alt="social logo youtube" className="menu__social-icon" />
                     </Link>
                   </div>

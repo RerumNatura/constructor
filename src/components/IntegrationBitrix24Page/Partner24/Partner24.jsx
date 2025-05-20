@@ -1,5 +1,5 @@
 import React from 'react';
-import Bitrix24 from '/images/bitrix24/bitrix24.png';
+import Bitrix24 from '/images/bitrix24/aa.png';
 
 import './Partner24.css';
 
@@ -11,7 +11,7 @@ function Partner24(props) {
         <div className='partner24__box-item'>
           <div className='partner24__mini-box'>
             <p className='partner24__header'> Мы официальный партнер Bitrix24</p>
-            <p className='partner24__text'>Разместите Битрикс24 на сервере компании или в датацентре, и управляйте скоростью и надежностью его работы. Вы можете использовать несколько серверов, тем самым обеспечив высокую доступность портала и его масштабирование.</p>
+            <p className='partner24__text'>Работая с нами, Вы всегда будете иметь максимально оперативную поддержку и выгодные условия сотрудничества</p>
           </div>
         </div>
 
