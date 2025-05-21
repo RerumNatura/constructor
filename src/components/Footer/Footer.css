@@ -75,9 +75,12 @@
   max-width: 202px;
   font-style: normal;
   font-weight: 400;
-  font-size: 12px;
   line-height: 110%;
   color: #000000;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .footer__link {
@@ -95,7 +98,7 @@
 }
 
 .footer__logo {
-  width: 150px;
+  width: 180px;
 }
 
 .footer__form-btn {
@@ -129,6 +132,9 @@
 .footer__container:last-child {
   margin-bottom: 78px;
 }
+#item2 {
+  margin-left: 100px; /* отрегулируйте по желанию */
+}
 
 @media (max-width: 960px) {
   .footer__box:nth-child(2) {
@@ -136,7 +142,6 @@
     min-width: 110px;
     width: 100%;
   }
-
   .footer__link {
     font-size: 14px;
   }
@@ -252,8 +257,7 @@
   }
 
   #item2 {
-    order: 3;
-    margin-bottom: 30px;
+    margin-bottom: 0;
   }
 
   #item3 {

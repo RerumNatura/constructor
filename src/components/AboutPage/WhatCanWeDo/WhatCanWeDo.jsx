@@ -70,8 +70,8 @@ function WhatCanWeDo({ menu }) {
           {item.attributes.serviceSub.map((subItem, j) => (
             <Link
               className="menu-modal__item-link"
-              to={`${index}-${j}`}
-              href={subItem.link}
+              key={`${index}-${j}`}
+              to={subItem.link}
             >
               {subItem.title}
             </Link>
