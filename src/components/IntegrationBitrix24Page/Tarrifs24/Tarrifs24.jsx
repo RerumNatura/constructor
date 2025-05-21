@@ -37,7 +37,7 @@ function Tarrifs24({tarrifs}) {
     const TariffsSlider = (
         <Swiper
             spaceBetween={30}
-            slidesPerView={2.2}
+            slidesPerView={1}
             watchOverflow={true}
             grabCursor={true}
             breakpoints={{
