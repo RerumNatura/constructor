@@ -11,6 +11,7 @@ import Tarrifs24 from '../../../../components/IntegrationBitrix24Page/Tarrifs24/
 import Partner24 from '../../../../components/IntegrationBitrix24Page/Partner24/Partner24';
 
 import './IntegrationBitrix24Page.css';
+import girl from '/images/portraits/girl2.jpg';
 
 function IntegrationBitrix24Page(props) {
 
@@ -56,10 +57,15 @@ function IntegrationBitrix24Page(props) {
 
         <section className='developmentPage__box'>
           <div className='container'>
-            <FormComponent header={'Мы работаем - вы растете'} text={'Оставьте заявку, а мы проконсультируем вас по всем вопросам и услугам в рамках вашей задачи'} />
+            <div className={'developmentPage__wrapper'}>
+              <FormComponent header={'Мы работаем - вы растете'}
+                             text={'Оставьте заявку, а мы проконсультируем вас по всем вопросам и услугам в рамках вашей задачи'}/>
+              <div className="developmentPage__image">
+                <img className={'developmentPage__picture'} src={girl} alt="Картинка Софт Тек"/>
+              </div>
+            </div>
           </div>
         </section>
-
 
 
       </div>

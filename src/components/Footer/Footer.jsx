@@ -3,9 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { useGetMenuQuery } from '@/redux/api';
 import FormComponent from '@/components/FormComponent/FormComponent';
 import Modal from '@/components/Modal/Modal';
-
 import ModalServices from '@/components/ModalServices/ModalServices';
-
 import cIcon from '@/assets/icons/c.svg';
 import './Footer.css';
 import {Link} from "react-router-dom";

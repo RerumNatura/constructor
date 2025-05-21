@@ -4,12 +4,11 @@ import Sistems from '../../components/AboutPage/Sistems/Sistems';
 import Geography from '../../components/AboutPage/Geography/Geography';
 import WhatCanWeDo from '../../components/AboutPage/WhatCanWeDo/WhatCanWeDo';
 import FormComponent from '../../components/FormComponent/FormComponent';
-
 import VideoBigContent from '../../assets/video/video-big.mp4'
 
 import './AboutPage.css';
 import {useQuery} from "@tanstack/react-query";
-import {axiosInstance} from "../../utils/useFetchFromStrapi.js";
+import {axiosInstance} from "@/utils/useFetchFromStrapi.js";
 
 function AboutPage(props) {
 
@@ -49,6 +48,7 @@ function AboutPage(props) {
     const numberCirclesArr = Array.from(Array(numberCircles).keys())
 
     return (
+
         <> {
             isLoading
                 ? <>
@@ -102,6 +102,7 @@ function AboutPage(props) {
                                            text={'Оставьте заявку, а мы проконсультируем вас по всем вопросам и услугам в рамках вашей задачи'}/>
                         </div>
                     </section>
+
                 </div>
         }
         </>

@@ -1,6 +1,5 @@
 
 import React, { useRef, useEffect, useState } from 'react';
-
 import { Formik, Field, Form, ErrorMessage, useField } from 'formik';
 import * as Yup from 'yup';
 import IMask from 'imask';
@@ -68,36 +67,36 @@ function FormComponent({ header, text }) {
 
 
   return (
-    <div className='form__container'>
-      {modalOpen && <ModalForm onClose={() => setIsModalOpen(false)} />}
+      <div className='form__container'>
+        {modalOpen && <ModalForm onClose={() => setIsModalOpen(false)}/>}
 
-      <p className='form__form-title'>{header}</p>
-      <p className='form__form-text'>{text}</p>
-      <div className='form__box'>
+        <p className='form__form-title'>{header}</p>
+        <p className='form__form-text'>{text}</p>
+        <div className='form__box'>
 
-        <Formik
-          initialValues={{ name: '', phone: '' }}
-          validationSchema={validationSchema}
-          onSubmit={handleSubmit}
-        >
-          {({ isSubmitting }) => (
-            <Form className='form__form'>
-              <label className="form__form-label">
-                <Field type="text" name="name" className="form__form-input" placeholder="Имя" />
-                <ErrorMessage name="name" component="div" className="form__form-error" />
-              </label>
-              <label className="form__form-label">
-                <MyInputField type="tel" name="phone" />
-                <ErrorMessage name="phone" component="div" className="form__form-error" />
-              </label>
-              <button type="submit" disabled={isSubmitting} className="form__form-btn">
-                Заказать звонок
-              </button>
-            </Form>
-          )}
-        </Formik>
+          <Formik
+              initialValues={{name: '', phone: ''}}
+              validationSchema={validationSchema}
+              onSubmit={handleSubmit}
+          >
+            {({isSubmitting}) => (
+                <Form className='form__form'>
+                  <label className="form__form-label">
+                    <Field type="text" name="name" className="form__form-input" placeholder="Имя"/>
+                    <ErrorMessage name="name" component="div" className="form__form-error"/>
+                  </label>
+                  <label className="form__form-label">
+                    <MyInputField type="tel" name="phone"/>
+                    <ErrorMessage name="phone" component="div" className="form__form-error"/>
+                  </label>
+                  <button type="submit" disabled={isSubmitting} className="form__form-btn">
+                    Заказать звонок
+                  </button>
+                </Form>
+            )}
+          </Formik>
+        </div>
       </div>
-    </div>
   );
 }
 
