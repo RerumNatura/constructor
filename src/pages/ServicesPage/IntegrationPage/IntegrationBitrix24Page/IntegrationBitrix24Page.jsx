@@ -41,6 +41,10 @@ function IntegrationBitrix24Page(props) {
           <div className='container'>
             <Tarrifs24 tarrifs={tarrifs.tarrifs}/>
           </div>
+          <div className={'container'}>
+            <p className={'developmentPage__txt'}>Стоимость указана за 1 месяц при условии оплаты тарифа на 12 месяцев
+              до 31.05.2025г.</p>
+          </div>
         </section>
 
 
