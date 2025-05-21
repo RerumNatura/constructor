@@ -37,12 +37,12 @@ function IntegrationBitrix24Page(props) {
           </div>
         </section>
 
-
         <section className='developmentPage__box'>
           <div className='container'>
             <Tarrifs24 tarrifs={tarrifs.tarrifs}/>
           </div>
         </section>
+
 
         <section className='developmentPage__box'>
           <div className='container'>
