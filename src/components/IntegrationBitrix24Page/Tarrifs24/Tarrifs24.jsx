@@ -88,8 +88,8 @@ function Tarrifs24({tarrifs}) {
             <h2 className='tarrifs__header'>Тарифы</h2>
             <div className='tarrifs__text-box'>
                 <p className='tarrifs__text'>Выберите тариф, подходящий под потребности Вашего бизнеса</p>
-                <p className='tarrifs__text-underline'>Подробное <span
-                    className='tarrifs__text-bold'>сравнение</span> тарифов</p>
+                <a href={'https://www.bitrix24.ru/?p=14739512'} className='tarrifs__text-underline'>Подробное <span
+                    className='tarrifs__text-bold'>сравнение</span> тарифов</a>
             </div>
             {isMobile ? TariffsSlider : TariffsGrid}
 
