@@ -1,7 +1,9 @@
 import React, { useState, useEffect } from 'react';
+import {Link} from 'react-router-dom';
+
 import ArroDownIcon from '@/assets/icons/arrow-down.svg';
 import './WhatCanWeDo.css';
-import {Link} from "react-router-dom";
+
 
 function WhatCanWeDo({ menu }) {
   if (!menu?.length) return null;
@@ -70,8 +72,8 @@ function WhatCanWeDo({ menu }) {
           {item.attributes.serviceSub.map((subItem, j) => (
             <Link
               className="menu-modal__item-link"
-              to={`${index}-${j}`}
-              href={subItem.link}
+              key={`${index}-${j}`}
+              to={subItem.link}
             >
               {subItem.title}
             </Link>

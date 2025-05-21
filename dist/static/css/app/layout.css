@@ -83,6 +83,9 @@ body {
   line-height: 110%;
   color: #cfcdcd;
 }
+.box {
+  display: flex;
+}
 
 .swiper {
   padding: 5px;

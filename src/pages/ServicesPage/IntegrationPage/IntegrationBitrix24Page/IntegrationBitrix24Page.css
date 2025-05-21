@@ -5,6 +5,12 @@
   line-height: 110%;
   color: #000000;
 }
+.integrationBitrix24Page__wrapper {
+  display: flex;
+}
+.integrationBitrix24Page__picture {
+  width: 50%;
+}
 
 @media (max-width: 960px) {
   .integrationBitrix24Page__header-banner {
