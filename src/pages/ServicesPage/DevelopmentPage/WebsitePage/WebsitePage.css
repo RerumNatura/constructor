@@ -13,7 +13,7 @@
 
 .developmentPage__wrapper {
     display: flex;
-    gap: 40px;
+    justify-content: space-between;
 }
 
 .developmentPage__image {
@@ -61,5 +61,9 @@
         }
         .developmentPage__image {
             display: none;
+        }
+        .developmentPage__wrapper {
+            flex-direction: column;
+            width: 100%;
         }
     }

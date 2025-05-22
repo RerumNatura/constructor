@@ -3,7 +3,6 @@
   flex-direction: column;
   align-items: flex-start;
   padding: 0 0 96px 0;
-  width: 50%;
   border-bottom: 1px solid #8a8a8a;
   margin-bottom: 96px;
 }
@@ -13,7 +12,6 @@
 }
 
 .form__form-title {
-  width: 450px;
   font-style: normal;
   font-weight: 500;
   font-size: 64px;
@@ -129,7 +127,7 @@
     font-size: 16px;
   }
 
-  .form__form-btn { 
+  .form__form-btn {
     max-width: 192px;
     padding: 16px 32px;
     margin: 0 auto;
