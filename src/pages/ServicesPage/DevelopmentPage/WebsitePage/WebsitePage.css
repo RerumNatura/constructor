@@ -13,13 +13,10 @@
 
 .developmentPage__wrapper {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
     gap: 40px;
 }
 
 .developmentPage__image {
-    flex-shrink: 0;
     max-width: 50%;
 }
 
@@ -61,5 +58,8 @@
     @media (max-width: 660px) {
         .websitePage__header-banner {
             font-size: 32px;
+        }
+        .developmentPage__image {
+            display: none;
         }
     }

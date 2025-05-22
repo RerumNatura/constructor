@@ -45,7 +45,8 @@
   line-height: 125%;
   color: #000000;
   margin: 0;
-      white-space: nowrap;
+  white-space: nowrap;
+  text-decoration: none;
 }
 
 .tarrifs__text-underline::before {

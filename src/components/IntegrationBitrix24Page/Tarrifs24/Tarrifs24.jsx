@@ -42,11 +42,7 @@ function Tarrifs24({tarrifs}) {
             grabCursor={true}
             breakpoints={{
                 0: {
-                    slidesPerView: 1.2,
-                    spaceBetween: 20
-                },
-                440: {
-                    slidesPerView: 1.2,
+                    slidesPerView: 1, // строго одна карточка
                     spaceBetween: 20
                 },
                 660: {
@@ -63,7 +59,8 @@ function Tarrifs24({tarrifs}) {
                 }
             }}
         >
-            {tarrifs.map((item, index) => (
+
+        {tarrifs.map((item, index) => (
                 <SwiperSlide key={index}>
                     <div className='tarrifs__item' key={index}>
 
