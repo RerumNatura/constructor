@@ -12,9 +12,10 @@ function BannerVideo({ header, classHeaderBanner }) {
         <video className='bannerVideo__video' width="100%" height="100%" loop autoPlay muted>
           <source src={VideoContent} type="video/mp4"/>
         </video>
-        
-        <h1 className={`bannerVideo__header ${classHeaderBanner}`}>{header}</h1>
-
+          <div className={'bannerVideo__wrapper'}>
+              <h1 className={`bannerVideo__header ${classHeaderBanner}`}>{header}</h1>
+              <p className={'bannerVideo__txt'}>Повышайте эффективность и увеличивайте прибыль бизнеса выгодно!</p>
+          </div>
       </div>
       </>
 
