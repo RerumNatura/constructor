@@ -183,25 +183,25 @@ const Header = ({data1}) => {
                   <div className="menu__item-container">
                     <div className="menu__item-box">
                       <img src={phone} alt="phone icon" className="menu__icon" />
-                      <Link className="menu__item-box--text" to="tel:+73242332834">+7 (324) 23-32-834</Link>
+                      <Link className="menu__item-box--text" to="tel:+73242332834">+7 (922) 50-27-782</Link>
                     </div>
                     <div className="menu__item-box">
                       <img src={email} alt="email icon" className="menu__icon" />
-                      <Link className="menu__item-box--text" to="mailto:info@info@mail.ru">info@info@mail.ru</Link>
+                      <Link className="menu__item-box--text" to="mailto:info@info@mail.ru">office@softtechgroup.ru</Link>
                     </div>
                   </div>
                 </li>
                 <li className="menu__item">
                   <div className="menu__item-container-social">
-                    <Link to="https://t.me/YourUsername">
+                    <a  href="https://t.me/rm_yuldashev" >
                       <img src={telegram} alt="social logo telegram" className="menu__social-icon" />
-                    </Link>
-                    <Link to="https://wa.me/YourPhoneNumber">
+                    </a>
+                    <a href="https://api.whatsapp.com/send/?phone=79225027782&text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21+%EF%BF%BD+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82&type=phone_number&app_absent=0">
                       <img src={whatsup} alt="social logo whatsup" className="menu__social-icon" />
-                    </Link>
-                    <Link to="https://youtube.com/YourChannelName">
-                      <img src={youtube} alt="social logo youtube" className="menu__social-icon" />
-                    </Link>
+                    </a>
+                    {/*<Link to="https://youtube.com/YourChannelName">*/}
+                    {/*  <img src={youtube} alt="social logo youtube" className="menu__social-icon" />*/}
+                    {/*</Link>*/}
                   </div>
                 </li>
                 <li className="menu__item">
