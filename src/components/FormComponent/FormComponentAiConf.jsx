@@ -22,6 +22,7 @@ ${values.email ? `Почта: ${values.email}` : ""}
 ${values.company ? `Компания: ${values.company}` : ""}
 ${values.hosting ? "✅ Хочу месяц хостинга бесплатно" : ""}
 ${values.ailearning ? "✅ Хочу обучиться ИИ" : ""}
+${values.agreement ? "✅ Согласие на обработку персональных данных" : ""}
     `.trim();
 
     fetch(
@@ -57,7 +58,9 @@ ${values.ailearning ? "✅ Хочу обучиться ИИ" : ""}
     company: Yup.string(),
     hosting: Yup.boolean(),
     ailearning: Yup.boolean(),
-    agreement: Yup.boolean().required("Обязательное поле"),
+    agreement: Yup.boolean()
+      .oneOf([true], "Необходимо согласие на обработку персональных данных")
+      .required("Необходимо согласие на обработку персональных данных"),
   });
 
   const handleSubmit = (values, { setSubmitting, resetForm }) => {
@@ -217,29 +220,35 @@ ${values.ailearning ? "✅ Хочу обучиться ИИ" : ""}
                 />
               </label>
 
-              <label className="form__form-label form__form-label--checkbox">
-                <Field
-                  type="checkbox"
-                  name="agreement"
-                  className="form__form-checkbox"
-                />
-                <span className="form__form-checkbox-label">
-                  Отправляя заявку, я выражаю согласие на обработку моих
-                  персональных данных в соответствии с{" "}
-                  <NavLink to="/privacy_policy" className="form__form-link">
-                    Политикой конфиденциальности
-                  </NavLink>{" "}
-                  и{" "}
-                  <NavLink to="/user_agreement" className="form__form-link">
-                    Пользовательским соглашением
-                  </NavLink>
-                </span>
+              <div className="form__form-label">
+                <label
+                  className="form__form-label--checkbox"
+                  style={{ marginBottom: 0 }}
+                >
+                  <Field
+                    type="checkbox"
+                    name="agreement"
+                    className="form__form-checkbox"
+                  />
+                  <span className="form__form-checkbox-label">
+                    Отправляя заявку, я выражаю согласие на обработку моих
+                    персональных данных в соответствии с{" "}
+                    <NavLink to="/privacy_policy" className="form__form-link">
+                      Политикой конфиденциальности
+                    </NavLink>{" "}
+                    и{" "}
+                    <NavLink to="/user_agreement" className="form__form-link">
+                      Пользовательским соглашением
+                    </NavLink>
+                    <span style={{ color: "red" }}> *</span>
+                  </span>
+                </label>
                 <ErrorMessage
                   name="agreement"
                   component="div"
                   className="form__form-error"
                 />
-              </label>
+              </div>
               <button
                 type="submit"
                 disabled={isSubmitting}
