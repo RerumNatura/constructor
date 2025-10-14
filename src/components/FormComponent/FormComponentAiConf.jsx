@@ -5,6 +5,7 @@ import IMask from "imask";
 import ModalForm from "../../components/ModalForm/ModalForm";
 
 import "./FormComponentAiConf.css";
+import { NavLink } from "react-router-dom";
 
 function FormComponentAiConf({ header, text }) {
   const [chatId, setChatId] = useState("-1001820850326");
@@ -221,14 +222,13 @@ ${values.ailearning ? "✅ Хочу обучиться ИИ" : ""}
                 <span className="form__form-checkbox-label">
                   Отправляя заявку, я выражаю согласие на обработку моих
                   персональных данных в соответствии с{" "}
-                  <a
-                    href="https://docs.google.com/document/d/15Sao62sptrDJMbZW24fFdCxg36uOwoFy9hG19ll-1E0/edit?usp=sharing"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="form__form-link"
-                  >
-                    Политикой конфиденциальности и Пользовательским соглашением
-                  </a>
+                  <NavLink to="/privacy_policy" className="form__form-link">
+                    Политикой конфиденциальности
+                  </NavLink>{" "}
+                  и{" "}
+                  <NavLink to="/user_agreement" className="form__form-link">
+                    Пользовательским соглашением
+                  </NavLink>
                 </span>
                 <ErrorMessage
                   name="agreement"

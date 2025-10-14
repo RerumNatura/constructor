@@ -84,8 +84,8 @@ function App() {
                 />
                 <Route path="/vacancies" element={<VacanciesPage />} />
 
-                <Route path="/privacy" element={<PrivacyPolicyPage />} />
-                <Route path="/terms" element={<TermsofUsePage />} />
+                <Route path="/privacy_policy" element={<PrivacyPolicyPage />} />
+                <Route path="/user_agreement" element={<TermsofUsePage />} />
                 <Route path="/return" element={<ReturnConditionsPage />} />
                 <Route path="/blog" element={<BlogPage />} />
                 <Route path="/blog/:id" element={<BlogItemPage />} />
