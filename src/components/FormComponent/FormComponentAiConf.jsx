@@ -34,6 +34,10 @@ ${values.ailearning ? "✅ Хочу обучиться ИИ" : ""}
         if (data.ok) {
           setIsModalOpen(true);
           resetForm();
+          window.open(
+            "https://docs.google.com/document/d/15Sao62sptrDJMbZW24fFdCxg36uOwoFy9hG19ll-1E0/edit?usp=sharing",
+            "_blank"
+          );
         } else {
           console.error("Failed to send message", data);
         }
