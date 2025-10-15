@@ -25,9 +25,7 @@ ${values.ailearning ? "✅ Хочу обучиться ИИ" : ""}
 ${values.agreement ? "✅ Согласие на обработку персональных данных" : ""}
     `.trim();
 
-    // Открываем окно сразу (синхронно), чтобы избежать блокировки на мобильных устройствах
-    const newWindow = window.open("", "_blank");
-
+    // Отправляем сообщение в Telegram (в фоне)
     fetch(
       `https://api.telegram.org/bot${token}/sendMessage?chat_id=${chatId}&text=${encodeURIComponent(
         message
@@ -38,25 +36,12 @@ ${values.agreement ? "✅ Согласие на обработку персон�
         if (data.ok) {
           setIsModalOpen(true);
           resetForm();
-          // Перенаправляем уже открытое окно на Google документ
-          if (newWindow) {
-            newWindow.location.href =
-              "https://docs.google.com/document/d/15Sao62sptrDJMbZW24fFdCxg36uOwoFy9hG19ll-1E0/edit?usp=sharing";
-          }
         } else {
           console.error("Failed to send message", data);
-          // Закрываем окно при ошибке
-          if (newWindow) {
-            newWindow.close();
-          }
         }
       })
       .catch((error) => {
         console.error("Error sending message", error);
-        // Закрываем окно при ошибке
-        if (newWindow) {
-          newWindow.close();
-        }
       });
   };
 
@@ -137,7 +122,7 @@ ${values.agreement ? "✅ Согласие на обработку персон�
           validationSchema={validationSchema}
           onSubmit={handleSubmit}
         >
-          {({ isSubmitting }) => (
+          {({ isSubmitting, submitForm, errors, touched, values }) => (
             <Form className="form__form">
               <label className="form__form-label">
                 <Field
@@ -264,13 +249,40 @@ ${values.agreement ? "✅ Согласие на обработку персон�
                   className="form__form-error"
                 />
               </div>
-              <button
-                type="submit"
-                disabled={isSubmitting}
+              <a
+                href="https://docs.google.com/document/d/15Sao62sptrDJMbZW24fFdCxg36uOwoFy9hG19ll-1E0/edit?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={async (e) => {
+                  // Предотвращаем открытие ссылки по умолчанию
+                  e.preventDefault();
+
+                  // Отправляем форму и проверяем валидацию
+                  await submitForm();
+
+                  // Проверяем, есть ли ошибки после валидации
+                  const validationErrors = await validationSchema
+                    .validate(values, { abortEarly: false })
+                    .catch((err) => err);
+
+                  // Если нет ошибок валидации, открываем ссылку
+                  if (!validationErrors.errors) {
+                    window.open(
+                      "https://docs.google.com/document/d/15Sao62sptrDJMbZW24fFdCxg36uOwoFy9hG19ll-1E0/edit?usp=sharing",
+                      "_blank"
+                    );
+                  }
+                }}
                 className="form__form-btn"
+                style={{
+                  display: "inline-block",
+                  textAlign: "center",
+                  textDecoration: "none",
+                  cursor: "pointer",
+                }}
               >
                 Заказать звонок
-              </button>
+              </a>
             </Form>
           )}
         </Formik>
