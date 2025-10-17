@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 
 import { useGetMenuQuery } from "../../redux/api";
 
@@ -20,6 +20,7 @@ import { useQuery } from "@tanstack/react-query";
 import { axiosInstance } from "@/utils/useFetchFromStrapi.js";
 
 const Header = ({ data1 }) => {
+  const location = useLocation();
   const { data: serviceMenu } = useQuery({
     queryKey: ["serviceMenu"],
     queryFn: () => axiosInstance("services", "populate=*"),
@@ -46,6 +47,31 @@ const Header = ({ data1 }) => {
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
   }, []);
+
+  console.log(location);
+  useEffect(() => {
+    const path = location.pathname;
+
+    if (path.startsWith("/services")) {
+      setActiveMenu("services");
+      setActiveMenuLink("/services");
+    } else if (path.startsWith("/portfolio")) {
+      setActiveMenu("portfolio");
+      setActiveMenuLink("/portfolio");
+    } else if (path.startsWith("/about")) {
+      setActiveMenu("about");
+      setActiveMenuLink("/about");
+    } else if (path.startsWith("/vacancies")) {
+      setActiveMenu("vacancies");
+      setActiveMenuLink("/vacancies");
+    } else if (path.startsWith("/contacts")) {
+      setActiveMenu("contacts");
+      setActiveMenuLink("/contacts");
+    } else {
+      setActiveMenu("");
+      setActiveMenuLink("");
+    }
+  }, [location.pathname]);
 
   const handleMenuToggle = () => {
     if (widthScreen <= 660) {
@@ -100,7 +126,7 @@ const Header = ({ data1 }) => {
                       className="menu__link"
                       onClick={(e) => {
                         setIsHoveringServices(true);
-                        // setActiveMenu('services');
+                        setActiveMenu("services");
                         setActiveMenuLink("/services");
                       }}
                     >

@@ -22,8 +22,6 @@ function AboutPage(props) {
 
   const aboutPageData = aboutPage?.data.attributes;
 
-  console.log("aboutPageData", aboutPageData);
-
   const { data: serviceMenu } = useQuery({
     queryKey: ["serviceMenu"],
     queryFn: () => axiosInstance("services", "populate=*"),
