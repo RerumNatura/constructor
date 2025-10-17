@@ -9,7 +9,7 @@ function FormModal({ isOpen, onClose }) {
   return (
     <Modal closeModal={onClose}>
       <div className="formModal__content">
-        <FormComponent header="Оставьте заявку" />
+        <FormComponent header="Оставьте заявку" onFormSubmit={onClose} />
       </div>
     </Modal>
   );
