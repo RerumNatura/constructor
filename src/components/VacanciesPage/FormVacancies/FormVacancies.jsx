@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Formik, Field, Form, ErrorMessage } from "formik";
 import * as Yup from "yup";
-import InputMask from "react-input-mask";
+import { IMaskInput } from "react-imask";
 
 import FileIcon from "../../../assets/icons/file.svg";
 
@@ -120,9 +120,9 @@ const FormVacancies = ({ title }) => {
               <Field name="phone">
                 {({ field }) => (
                   <>
-                    <InputMask
+                    <IMaskInput
                       {...field}
-                      mask="+7 (999) 999-99-99"
+                      mask="+{7} (000) 000-00-00"
                       placeholder="Телефон"
                       className="formVacancies__field"
                     />
