@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 
 import { useGetMenuQuery } from "../../redux/api";
+import { useFormModal } from "../../contexts/FormModalContext";
 
 import ModalServices from "../ModalServices/ModalServices";
 
@@ -21,6 +22,7 @@ import { axiosInstance } from "@/utils/useFetchFromStrapi.js";
 
 const Header = ({ data1 }) => {
   const location = useLocation();
+  const { openFormModal } = useFormModal();
   const { data: serviceMenu } = useQuery({
     queryKey: ["serviceMenu"],
     queryFn: () => axiosInstance("services", "populate=*"),
@@ -312,9 +314,17 @@ const Header = ({ data1 }) => {
                     </div>
                   </li>
                   <li className="menu__item">
-                    <Link to="/form" className="menu__link menu__link--cta">
+                    <button
+                      onClick={() => {
+                        openFormModal();
+                        if (widthScreen <= 660) {
+                          setIsMenuOpen(false);
+                        }
+                      }}
+                      className="menu__link menu__link--cta"
+                    >
                       Оставить заявку
-                    </Link>
+                    </button>
                   </li>
                 </ul>
               </nav>

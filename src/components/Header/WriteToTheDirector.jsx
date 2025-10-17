@@ -1,15 +1,20 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { useFormModal } from "../../contexts/FormModalContext";
 import "./WriteToTheDirector.css";
 
 function WriteToTheDirector(props) {
+  const { openDirectorModal } = useFormModal();
+
   return (
     <div className="writeToTheDirector">
       <div className="container">
         <div className="writeToTheDirector__box">
-          <Link to="/director" className="writeToTheDirector__link">
+          <button
+            onClick={openDirectorModal}
+            className="writeToTheDirector__link"
+          >
             Написать директору
-          </Link>
+          </button>
           {/* <button className='writeToTheDirector__btn'>
                         RU
                     </button> */}
