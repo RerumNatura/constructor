@@ -2,7 +2,7 @@ import React from "react";
 
 import { useGetVacanciesQuery } from "../../redux/api";
 
-import WorkingAtCygenic from "../../components/VacanciesPage/WorkingAtCygenic";
+import WorkingAtSofttechgroup from "../../components/VacanciesPage/WorkingAtSofttechgroup";
 import FormVacancies from "../../components/VacanciesPage/FormVacancies/FormVacancies";
 import VideoBigContent from "../../assets/video/video-big.mp4";
 
@@ -31,7 +31,7 @@ function VacanciesPage(props) {
 
       <section className="vacancies">
         <div className="container">
-          <WorkingAtCygenic vacancies={vacancies?.vacancies} />
+          <WorkingAtSofttechgroup vacancies={vacancies?.vacancies} />
         </div>
       </section>
 

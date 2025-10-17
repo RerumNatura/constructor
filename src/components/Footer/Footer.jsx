@@ -1,12 +1,12 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from "react";
 
-import { useGetMenuQuery } from '@/redux/api';
-import FormComponent from '@/components/FormComponent/FormComponent';
-import Modal from '@/components/Modal/Modal';
-import ModalServices from '@/components/ModalServices/ModalServices';
-import cIcon from '@/assets/icons/c.svg';
-import './Footer.css';
-import {Link} from "react-router-dom";
+import { useGetMenuQuery } from "@/redux/api";
+import FormComponent from "@/components/FormComponent/FormComponent";
+import Modal from "@/components/Modal/Modal";
+import ModalServices from "@/components/ModalServices/ModalServices";
+import cIcon from "@/assets/icons/c.svg";
+import "./Footer.css";
+import { Link } from "react-router-dom";
 
 export const Footer = ({ data1 }) => {
   const { data } = useGetMenuQuery();
@@ -14,8 +14,8 @@ export const Footer = ({ data1 }) => {
   const [widthScreen, setWidthScreen] = useState(window.innerWidth);
   const [isMenuOpen, setIsMenuOpen] = useState(widthScreen > 660);
   const [isHoveringServices, setIsHoveringServices] = useState(false);
-  const [activeMenu, setActiveMenu] = useState('');
-  const [activeMenuLink, setActiveMenuLink] = useState('');
+  const [activeMenu, setActiveMenu] = useState("");
+  const [activeMenuLink, setActiveMenuLink] = useState("");
   const [isCallOpen, setIsCallOpen] = useState(false);
 
   useEffect(() => {
@@ -27,8 +27,8 @@ export const Footer = ({ data1 }) => {
         setIsMenuOpen(false);
       }
     };
-    window.addEventListener('resize', handleResize);
-    return () => window.removeEventListener('resize', handleResize);
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
   }, []);
 
   const handleMenuToggle = () => {
@@ -116,7 +116,7 @@ export const Footer = ({ data1 }) => {
               </Link>
             </div>
             <div className="footer__item">
-              <Link className="footer__link" to="/about_cygenic">
+              <Link className="footer__link" to="/about">
                 О компании
               </Link>
             </div>
