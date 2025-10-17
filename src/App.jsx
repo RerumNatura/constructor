@@ -54,6 +54,7 @@ import AiConfPage from "./pages/AiConfPage/AiConfPage.jsx";
 import FormVacansiesPage from "./pages/FormVacansiesPage/FormVacansiesPage.jsx";
 import ServicesPage from "./pages/ServicesPage/ServicesPage.jsx";
 import WriteToTheDirectorPage from "./pages/WriteToTheDirector/WriteToTheDirector.jsx";
+import RequisitesPage from "./pages/RequisitesPage/RequisitesPage.jsx";
 
 function App() {
   const queryClient = new QueryClient();
@@ -86,7 +87,11 @@ function App() {
 
                 <Route path="/privacy_policy" element={<PrivacyPolicyPage />} />
                 <Route path="/user_agreement" element={<TermsofUsePage />} />
-                <Route path="/return" element={<ReturnConditionsPage />} />
+                <Route
+                  path="/return_policy"
+                  element={<ReturnConditionsPage />}
+                />
+                <Route path="/requisites" element={<RequisitesPage />} />
                 <Route path="/blog" element={<BlogPage />} />
                 <Route path="/blog/:id" element={<BlogItemPage />} />
                 <Route path="/services" element={<ServicesPage />} />
