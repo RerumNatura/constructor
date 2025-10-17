@@ -32,6 +32,8 @@
   margin-right: 0;
   background-color: #ffffff;
   box-sizing: border-box;
+  border-radius: 16px;
+  overflow: hidden;
 }
 
 .modal__close-bth {
@@ -42,6 +44,7 @@
   border-style: none;
   background: none;
   padding: 0;
+  cursor: pointer;
 }
 
 .modal__content {

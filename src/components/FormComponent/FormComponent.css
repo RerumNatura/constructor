@@ -60,6 +60,11 @@
 
   padding: 16px 32px;
   color: #000000;
+  cursor: pointer;
+  width: 100%;
+  max-width: 300px;
+  display: block;
+  margin: 0 auto;
 }
 
 .form__form-btn:hover {
@@ -121,11 +126,5 @@
     width: 100%;
     display: flex;
     font-size: 16px;
-  }
-
-  .form__form-btn {
-    max-width: 192px;
-    padding: 16px 32px;
-    margin: 0 auto;
   }
 }
