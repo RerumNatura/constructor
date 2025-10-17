@@ -115,6 +115,7 @@
 
 .menu__link--cta:hover {
   background-color: #fedc5a;
+  cursor: pointer;
 }
 
 nav

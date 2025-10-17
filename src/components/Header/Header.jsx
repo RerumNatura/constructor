@@ -29,8 +29,6 @@ const Header = ({ data1 }) => {
   });
   const serviceMenuData = serviceMenu?.data;
 
-  // console.log('headerdata', data);
-
   const [widthScreen, setWidthScreen] = useState(window.innerWidth);
   const [isMenuOpen, setIsMenuOpen] = useState(widthScreen > 660);
   const [isHoveringServices, setIsHoveringServices] = useState(false);
@@ -50,7 +48,6 @@ const Header = ({ data1 }) => {
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
-  console.log(location);
   useEffect(() => {
     const path = location.pathname;
 
@@ -302,9 +299,6 @@ const Header = ({ data1 }) => {
                           className="menu__social-icon"
                         />
                       </a>
-                      {/*<Link to="https://youtube.com/YourChannelName">*/}
-                      {/*  <img src={youtube} alt="social logo youtube" className="menu__social-icon" />*/}
-                      {/*</Link>*/}
                     </div>
                   </li>
                   <li className="menu__item">
