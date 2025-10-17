@@ -171,7 +171,7 @@ export const Footer = ({ data1 }) => {
 
         <div className="footer__container">
           <div className="footer__box-2">
-            <p className="footer__text">{data1?.info}</p>
+            <p className="footer__text footer__price">{data1?.info}</p>
           </div>
 
           <div className="footer__box-2">
