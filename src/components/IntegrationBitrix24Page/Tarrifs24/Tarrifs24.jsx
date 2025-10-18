@@ -106,7 +106,7 @@ function Tarrifs24({ tarrifs }) {
           Выберите тариф, подходящий под потребности Вашего бизнеса
         </p>
         <a
-          href={"https://www.bitrix24.ru/?p=14739512"}
+          href={"https://www.bitrix24.ru/prices/"}
           className="tarrifs__text-underline"
         >
           Подробное <span className="tarrifs__text-bold">сравнение</span>{" "}
