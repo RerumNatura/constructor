@@ -7,11 +7,6 @@
   margin-bottom: 96px;
 }
 
-.privacyPolicyPage__box {
-  padding-bottom: 64px;
-  border-bottom: 1px solid #8a8a8a;
-}
-
 .privacyPolicyPage__header {
   font-style: normal;
   font-weight: 500;
@@ -57,7 +52,6 @@
 }
 
 @media (max-width: 660px) {
-
   .privacyPolicyPage__container {
     padding-top: 0;
   }
@@ -73,7 +67,4 @@
   .privacyPolicyPage__text {
     font-size: 16px;
   }
-
 }
-
-
