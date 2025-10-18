@@ -21,11 +21,11 @@ function Tarrifs24({ tarrifs }) {
           <div className="tarrifs__name">{item.name}</div>
           <div className="tarrifs__priceOld">
             {item.priceOld}
-            <span className="tarrifs__span"> руб / год</span>
+            <span className="tarrifs__span"> ₽ / мес</span>
           </div>
           <div className="tarrifs__price">
             {item.price}
-            <span className="tarrifs__span"> руб / год</span>
+            <span className="tarrifs__span"> ₽ / мес</span>
           </div>
           <div className="tarrifs__memory">
             {item.memory}
@@ -75,11 +75,11 @@ function Tarrifs24({ tarrifs }) {
             <div className="tarrifs__name">{item.name}</div>
             <div className="tarrifs__priceOld">
               {item.priceOld}
-              <span className="tarrifs__span"> руб / год</span>
+              <span className="tarrifs__span"> ₽ / мес</span>
             </div>
             <div className="tarrifs__price">
               {item.price}
-              <span className="tarrifs__span"> руб / год</span>
+              <span className="tarrifs__span"> ₽ / мес</span>
             </div>
             <div className="tarrifs__memory">
               {item.memory}
