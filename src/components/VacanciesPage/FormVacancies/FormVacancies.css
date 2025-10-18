@@ -1,7 +1,6 @@
-
 .formVacancies__box {
-  padding-bottom: 96px;
-  border-bottom: 1px solid #8a8a8a;
+  /*   padding-bottom: 96px;
+  border-bottom: 1px solid #8a8a8a; */
 }
 
 .formVacancies__container {
@@ -58,7 +57,6 @@
   padding: 10px;
 }
 
-
 .formVacancies__form-title {
   font-style: normal;
   font-weight: 500;
@@ -96,17 +94,16 @@
   font-weight: 500;
   font-size: 16px;
   line-height: 110%;
-  border: 2px solid #FEDC5A;
+  border: 2px solid #fedc5a;
   border-radius: 8px;
   padding: 16px 32px;
   color: #000000;
 }
 
 .formVacancies__form-btn:hover {
-  background-color: #FEDC5A;
+  background-color: #fedc5a;
   color: #000000;
 }
-
 
 @media (max-width: 960px) {
   .formVacancies__container {
@@ -128,7 +125,6 @@
   .formVacancies__form-text {
     font-size: 14px;
   }
-
 
   .form__form-btn {
     padding: 8px 16px;
