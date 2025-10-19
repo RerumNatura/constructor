@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 import { Formik, Field, Form, ErrorMessage } from "formik";
 import * as Yup from "yup";
 import { IMaskInput } from "react-imask";
+import { Link } from "react-router-dom";
 
 import FileIcon from "../../../assets/icons/file.svg";
 
@@ -15,6 +16,7 @@ const initialValues = {
   job_interest: "",
   portfolio_link: "",
   comment: "",
+  agreement: false,
 };
 
 const validationSchema = Yup.object().shape({
@@ -27,6 +29,9 @@ const validationSchema = Yup.object().shape({
     .required("Требуется URL портфолио"),
   comment: Yup.string(),
   resume: Yup.mixed().required("Требуется прикрепить файл резюме"),
+  agreement: Yup.boolean()
+    .oneOf([true], "Необходимо согласие на обработку персональных данных")
+    .required("Необходимо согласие на обработку персональных данных"),
 });
 
 const FormVacancies = ({ title }) => {
@@ -60,7 +65,12 @@ const FormVacancies = ({ title }) => {
     //values.resume это File
     formData.append("document", values.resume);
 
-    const text = `Имя: ${values.name}, Телефон: ${values.phone}, Telegram: ${values.telegram}, Интересующая вакансия: ${values.job_interest}, Ссылка на портфолио: ${values.portfolio_link}, Комментарий: ${values.comment}`;
+    const text = `Имя: ${values.name}, Телефон: ${values.phone}, Telegram: ${
+      values.telegram
+    }, Интересующая вакансия: ${values.job_interest}, Ссылка на портфолио: ${
+      values.portfolio_link
+    }, Комментарий: ${values.comment}
+${values.agreement ? "✅ Согласие на обработку персональных данных" : ""}`;
     formData.append("caption", text);
 
     const response = await fetch(url, {
@@ -115,7 +125,11 @@ const FormVacancies = ({ title }) => {
                 type="text"
                 placeholder="Имя"
               />
-              <ErrorMessage className="formVacancies__error" name="name" />
+              <ErrorMessage
+                name="name"
+                component="div"
+                className="formVacancies__error"
+              />
 
               <Field name="phone">
                 {({ field }) => (
@@ -127,8 +141,9 @@ const FormVacancies = ({ title }) => {
                       className="formVacancies__field"
                     />
                     <ErrorMessage
-                      className="formVacancies__error"
                       name="phone"
+                      component="div"
+                      className="formVacancies__error"
                     />
                   </>
                 )}
@@ -140,7 +155,11 @@ const FormVacancies = ({ title }) => {
                 type="text"
                 placeholder="Telegram"
               />
-              <ErrorMessage className="formVacancies__error" name="telegram" />
+              <ErrorMessage
+                name="telegram"
+                component="div"
+                className="formVacancies__error"
+              />
 
               <Field
                 className="formVacancies__field"
@@ -149,8 +168,9 @@ const FormVacancies = ({ title }) => {
                 placeholder="Какая вакансия вас интересует?"
               />
               <ErrorMessage
-                className="formVacancies__error"
                 name="job_interest"
+                component="div"
+                className="formVacancies__error"
               />
 
               <Field
@@ -160,8 +180,9 @@ const FormVacancies = ({ title }) => {
                 placeholder="Ссылка на портфолио (GitHub, Behance, Dribble)"
               />
               <ErrorMessage
-                className="formVacancies__error"
                 name="portfolio_link"
+                component="div"
+                className="formVacancies__error"
               />
 
               <Field
@@ -170,7 +191,11 @@ const FormVacancies = ({ title }) => {
                 type="text"
                 placeholder="Комментарий"
               />
-              <ErrorMessage className="formVacancies__error" name="comment" />
+              <ErrorMessage
+                name="comment"
+                component="div"
+                className="formVacancies__error"
+              />
 
               <label className="formVacancies__label" htmlFor="resume">
                 <img
@@ -190,7 +215,36 @@ const FormVacancies = ({ title }) => {
                 }}
               />
 
-              <ErrorMessage className="formVacancies__error" name="resume" />
+              <ErrorMessage
+                name="resume"
+                component="div"
+                className="formVacancies__error"
+              />
+
+              <label className="formVacancies__checkbox-label">
+                <Field
+                  type="checkbox"
+                  name="agreement"
+                  className="formVacancies__checkbox"
+                />
+                <span className="formVacancies__checkbox-text">
+                  Выражаю согласие с содержанием{" "}
+                  <Link to="/privacy_policy" className="formVacancies__link">
+                    Политики конфиденциальности
+                  </Link>{" "}
+                  и{" "}
+                  <Link to="/user_agreement" className="formVacancies__link">
+                    Соглашения об обработке персональных данных
+                  </Link>
+                  <span style={{ color: "red" }}> *</span>
+                </span>
+              </label>
+              <ErrorMessage
+                name="agreement"
+                component="div"
+                className="formVacancies__error"
+              />
+
               <button className="formVacancies__form-btn" type="submit">
                 Отправить
               </button>
