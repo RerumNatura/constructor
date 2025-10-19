@@ -69,7 +69,7 @@
       "link": "/services/solutions",
       "submenu": [
         {
-          "title": "Серверное хранение и поддержка",
+          "title": "Сервер в аренду",
           "link": "/services/solutions/server-storage-support"
         },
         {
