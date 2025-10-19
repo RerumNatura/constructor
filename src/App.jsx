@@ -62,6 +62,7 @@ import {
 } from "./contexts/FormModalContext.jsx";
 import FormModal from "./components/FormComponent/FormModal.jsx";
 import DirectorFormModal from "./components/FormComponent/DirectorFormModal.jsx";
+import CookieConsent from "./components/CookieConsent/CookieConsent.jsx";
 
 function AppContent() {
   const {
@@ -80,6 +81,7 @@ function AppContent() {
         isOpen={isDirectorModalOpen}
         onClose={closeDirectorModal}
       />
+      <CookieConsent />
       <MainProvider>
         <main>
           <Routes>
