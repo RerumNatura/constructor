@@ -27,11 +27,11 @@ function rentSolutions({ rentSolutions }) {
             <div className="rentSolutions__name">{item.name}</div>
             <div className="rentSolutions__priceOld">
               {item.priceOld}
-              <span className="rentSolutions__span"> руб / год</span>
+              <span className="rentSolutions__span"> ₽ / мес</span>
             </div>
             <div className="rentSolutions__price">
               {item.price}
-              <span className="rentSolutions__span"> руб / год</span>
+              <span className="rentSolutions__span"> ₽ / мес</span>
             </div>
             {item.priceMonth && (
               <div className="rentSolutions__price-month">
@@ -54,9 +54,12 @@ function rentSolutions({ rentSolutions }) {
           </div>
 
           <button className="rentSolutions__btn">Выбрать тариф</button>
-          <p className="rentSolutions__sale">Скидка 10% при оплате на год</p>
         </div>
       ))}
+      <p className="rentSolutions__sale">
+        Стоимость указана за 1 месяц при условии оплаты тарифа на 12 месяцев со
+        скидкой 10%
+      </p>
     </div>
   );
 
@@ -99,11 +102,11 @@ function rentSolutions({ rentSolutions }) {
                 <div className="rentSolutions__name">{item.name}</div>
                 <div className="rentSolutions__priceOld">
                   {item.priceOld}
-                  <span className="rentSolutions__span"> руб / год</span>
+                  <span className="rentSolutions__span"> ₽ / мес</span>
                 </div>
                 <div className="rentSolutions__price">
                   {item.price}
-                  <span className="rentSolutions__span"> руб / год</span>
+                  <span className="rentSolutions__span"> ₽ / мес</span>
                 </div>
                 {item.priceMonth && (
                   <div className="rentSolutions__price-month">
@@ -129,13 +132,14 @@ function rentSolutions({ rentSolutions }) {
               </div>
 
               <button className="rentSolutions__btn">Выбрать тариф</button>
-              <p className="rentSolutions__sale">
-                Скидка 10% при оплате на год
-              </p>
             </div>
           </SwiperSlide>
         ))}
       </Swiper>
+      <p className="rentSolutions__sale">
+        Стоимость указана за 1 месяц при условии оплаты тарифа на 12 месяцев со
+        скидкой 10%
+      </p>
     </div>
   );
 
