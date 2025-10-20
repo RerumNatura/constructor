@@ -1,27 +1,35 @@
-import React from 'react';
+import React from "react";
 
-import './InfoSolutions.css';
+import "./InfoSolutions.css";
 
 function InfoSolutions(props) {
   return (
-    <div className='infoSolutions__box'>
-      <div className='infoSolutions__box-item'>
-        <h3 className='infoSolutions__title'>Бонусы для вас:</h3>
-
-        <p className='infoSolutions__text'>Непотраченные часы переносятся на следующий месяц</p>
-
-        <p className='infoSolutions__text'>Дополнительные часы в месяц обсуждаются в каждой отдельной задаче исходя из расчёта 1690 руб./час</p>
+    <div className="infoSolutions__box">
+      <div className="infoSolutions__box-item">
+        <h3 className="infoSolutions__title">Расшифровка тарифов:</h3>
+        <p className="infoSolutions__text">
+          Лайт - удобный старт для корпоративных сайтов и небольших
+          интернет-магазинов
+        </p>
+        <p className="infoSolutions__text">
+          Про - надежный спутник развитых интернет-магазинов, веб-порталов и
+          мобильных приложений
+        </p>
+        <p className="infoSolutions__text">
+          Энтерпрайз - инфраструктурное решение для систем по управлению
+          бизнесом и размещению продуктов
+        </p>
       </div>
 
-      <div className='infoSolutions__box-item'>
-        <h3 className='infoSolutions__title'>Важно:</h3>
-        <p className='infoSolutions__text'>В техническую поддержку включено реагирование на экстренные ситуации в течение 2 часов, но не более 2 часов в месяц</p >
+      <div className="infoSolutions__box-item">
+        <h3 className="infoSolutions__title">Всё включено:</h3>
 
-        <p className='infoSolutions__text'>В администрирование включено: мониторинг работоспособности сервера, еженедельная проверка на вирусы(1 раз в неделю), еженедельное создание бэкапа.</p>
+        <p className="infoSolutions__text">Антивирус</p>
 
-        <p className='infoSolutions__text'>Указанная стоимость не является окончательной, расчет предоставлен исходя из следующих параметров: 6 - Core, 64 Гб - RAM, 1010 Гб - NVMe. </p>
+        <p className="infoSolutions__text">Скорость 1 ГБит/сек</p>
+        <p className="infoSolutions__text">Защита от DDoS-атак</p>
+        <p className="infoSolutions__text">Резервное копирование</p>
       </div>
-
     </div>
   );
 }
