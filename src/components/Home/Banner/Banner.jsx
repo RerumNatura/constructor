@@ -3,6 +3,7 @@ import React, { useRef, useEffect, useState } from "react";
 import { Formik, Field, Form, ErrorMessage, useField } from "formik";
 import * as Yup from "yup";
 import IMask from "imask";
+import { Link } from "react-router-dom";
 
 import ModalForm from "../../../components/ModalForm/ModalForm";
 
@@ -16,6 +17,9 @@ const validationSchema = Yup.object({
       "Формат телеофна +7 (xxx) xxx-xx-xx"
     )
     .required("Обязательное поле"),
+  agreement: Yup.boolean()
+    .oneOf([true], "Необходимо согласие на обработку персональных данных")
+    .required("Необходимо согласие на обработку персональных данных"),
 });
 
 function Banner(props) {
@@ -26,7 +30,8 @@ function Banner(props) {
     const token = import.meta.env.VITE_APP_TELEGRAM_BOT_TOKEN;
     let name = values.name;
     let phone = values.phone;
-    const text = `Name: ${name}, Phone: ${phone}`;
+    const text = `Name: ${name}, Phone: ${phone}
+${values.agreement ? "✅ Согласие на обработку персональных данных" : ""}`;
     fetch(
       `https://api.telegram.org/bot${token}/sendMessage?chat_id=${chatId}&text=${text}`
     )
@@ -89,7 +94,7 @@ function Banner(props) {
             Получите консультацию нашего менеджера
           </p>
           <Formik
-            initialValues={{ name: "", phone: "" }}
+            initialValues={{ name: "", phone: "", agreement: false }}
             validationSchema={validationSchema}
             onSubmit={handleSubmit}
           >
@@ -116,6 +121,34 @@ function Banner(props) {
                     className="banner__form-error"
                   />
                 </label>
+                <div className="banner__form-label">
+                  <label
+                    className="banner__form-label--checkbox"
+                    style={{ marginBottom: 0 }}
+                  >
+                    <Field
+                      type="checkbox"
+                      name="agreement"
+                      className="banner__form-checkbox"
+                    />
+                    <span className="banner__form-checkbox-label">
+                      Выражаю согласие с содержанием{" "}
+                      <Link to="/privacy_policy" className="banner__form-link">
+                        Политики конфиденциальности
+                      </Link>{" "}
+                      и{" "}
+                      <Link to="/user_agreement" className="banner__form-link">
+                        Соглашения об обработке персональных данных
+                      </Link>
+                      <span style={{ color: "red" }}> *</span>
+                    </span>
+                  </label>
+                  <ErrorMessage
+                    name="agreement"
+                    component="div"
+                    className="banner__form-error"
+                  />
+                </div>
                 <button
                   type="submit"
                   disabled={isSubmitting}
