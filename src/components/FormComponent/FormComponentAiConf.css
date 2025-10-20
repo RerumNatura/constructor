@@ -44,7 +44,7 @@
   }
 }
 
-.form__box {
+.form__aibox {
   width: 50%;
 }
 
@@ -191,7 +191,7 @@
     max-width: 150px;
   }
 
-  .form__box {
+  .form__aibox {
     width: 80%;
   }
 
@@ -235,7 +235,7 @@
     max-width: 120px;
   }
 
-  .form__box {
+  .form__aibox {
     width: 100%;
   }
 
