@@ -1163,7 +1163,7 @@
   "clients": [
     {
       "name": "1",
-      "img": "/images/clients/1.png"
+      "img": "/images/clients/1.jpg"
     },
     {
       "name": "2",
@@ -1207,7 +1207,7 @@
     },
     {
       "name": "12",
-      "img": "/images/clients/12.png"
+      "img": "/images/clients/12.svg"
     }
   ],
   "vendors": [
