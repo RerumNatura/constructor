@@ -1,5 +1,3 @@
-import React from "react";
-
 import { useGetRentSolutionsQuery } from "../../../../redux/api";
 
 import BreadCrumbs from "../../../../components/BreadCrumbs/BreadCrumbs";
@@ -8,9 +6,9 @@ import BannerSolutions from "../../../../components/Solutions/BannerSolutions/Ba
 import DescriptionSolutuons from "../../../../components/Solutions/DescriptionSolutuons/DescriptionSolutuons";
 import RentSolutions from "../../../../components/Solutions/RentSolutions/RentSolutions";
 import InfoSolutions from "../../../../components/Solutions/InfoSolutions/InfoSolutions";
-import FormComponent from "../../../../components/FormComponent/FormComponent";
 
 import "./ServerStorage.css";
+import FormWithImage from "../../../../components/FormComponent/FormWithImage";
 
 function ServerStorage(props) {
   const {
@@ -46,14 +44,7 @@ function ServerStorage(props) {
       </section>
 
       <section className="developmentPage__box">
-        <div className="container">
-          <FormComponent
-            header={"Мы работаем - вы растете"}
-            text={
-              "Оставьте заявку, а мы проконсультируем вас по всем вопросам и услугам в рамках вашей задачи"
-            }
-          />{" "}
-        </div>
+        <FormWithImage />
       </section>
     </div>
   );

@@ -1,16 +1,13 @@
-import React from "react";
-
 import { useGetTarrifsQuery } from "../../../../redux/api";
 
 import BreadCrumbs from "../../../../components/BreadCrumbs/BreadCrumbs";
 import BannerVideo from "../../../../components/Integration/BannerVideo/bannerVideo";
-import FormComponent from "../../../../components/FormComponent/FormComponent";
+import FormWithImage from "../../../../components/FormComponent/FormWithImage";
 
 import Tarrifs24 from "../../../../components/IntegrationBitrix24Page/Tarrifs24/Tarrifs24";
 import Partner24 from "../../../../components/IntegrationBitrix24Page/Partner24/Partner24";
 
 import "./IntegrationBitrix24Page.css";
-import girl from "/images/portraits/girl2.jpg";
 
 function IntegrationBitrix24Page(props) {
   const {
@@ -60,23 +57,7 @@ function IntegrationBitrix24Page(props) {
         </section>
 
         <section className="developmentPage__box">
-          <div className="container">
-            <div className={"developmentPage__wrapper"}>
-              <FormComponent
-                header={"Мы работаем - вы растете"}
-                text={
-                  "Оставьте заявку, а мы проконсультируем вас по всем вопросам и услугам в рамках вашей задачи"
-                }
-              />
-              <div className="developmentPage__image">
-                <img
-                  className={"developmentPage__picture"}
-                  src={girl}
-                  alt="Картинка Софт Тек"
-                />
-              </div>
-            </div>
-          </div>
+          <FormWithImage />
         </section>
       </div>
     </>

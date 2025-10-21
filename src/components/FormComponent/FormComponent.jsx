@@ -85,8 +85,7 @@ ${values.agreement ? "✅ Согласие на обработку персон�
   return (
     <div className="form__container">
       {modalOpen && <ModalForm onClose={() => setIsModalOpen(false)} />}
-
-      <p className="form__form-title">{header}</p>
+      {header && <p className="form__form-title">{header}</p>}
       <p className="form__form-text">{text}</p>
       <div className="form__box">
         <Formik
