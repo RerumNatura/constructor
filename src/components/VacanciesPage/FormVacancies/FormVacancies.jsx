@@ -3,7 +3,7 @@ import { Formik, Field, Form, ErrorMessage } from "formik";
 import * as Yup from "yup";
 import { IMaskInput } from "react-imask";
 import { Link } from "react-router-dom";
-
+import defaultGirl from "/images/portraits/girl1.jpg";
 import FileIcon from "../../../assets/icons/file.svg";
 
 import ModalForm from "../../../components/ModalForm/ModalForm";
@@ -34,7 +34,11 @@ const validationSchema = Yup.object().shape({
     .required("Необходимо согласие на обработку персональных данных"),
 });
 
-const FormVacancies = ({ title }) => {
+const FormVacancies = ({
+  title,
+  imageSrc = defaultGirl,
+  imageAlt = "Картинка Софт Тек",
+}) => {
   const [chatId, setChatId] = useState("-1001820850326");
   const [modalOpen, setIsModalOpen] = useState(false);
 
@@ -89,7 +93,7 @@ ${values.agreement ? "✅ Согласие на обработку персон�
   };
 
   return (
-    <div className="formVacancies__box">
+    <div className="container formWithImage__wrapper formVacancies__box">
       <div className="formVacancies__container">
         {modalOpen && <ModalForm onClose={() => setIsModalOpen(false)} />}
         {title ? (
@@ -252,6 +256,15 @@ ${values.agreement ? "✅ Согласие на обработку персон�
           )}
         </Formik>
       </div>
+      {imageSrc && (
+        <div className="formWithImage__image">
+          <img
+            className="formWithImage__picture"
+            src={imageSrc}
+            alt={imageAlt}
+          />
+        </div>
+      )}
     </div>
   );
 };

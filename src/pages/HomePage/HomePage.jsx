@@ -1,5 +1,3 @@
-import React from "react";
-
 import {
   useGetMenuQuery,
   useGetClientsQuery,
@@ -11,13 +9,13 @@ import Banner from "../../components/Home/Banner/Banner";
 import Advantages from "../../components/Home/Advantages/Advantages";
 import Directions from "../../components/Home/Directions/Directions";
 import Сlients from "../../components/Home/Сlients/Сlients";
-import FormComponent from "../../components/FormComponent/FormComponent";
 import Vendors from "../../components/Home/Vendors/Vendors";
-
-import VideoBigContent from "../../assets/video/video-big.mp4"; // вынесено
+import girl from "/images/portraits/girl3.jpg";
+import VideoBigContent from "../../assets/video/video-big.mp4"; // вынесеноd
 import "./HomePage.css";
 import { useQuery } from "@tanstack/react-query";
 import { axiosInstance } from "../../utils/useFetchFromStrapi.js";
+import FormWithImage from "../../components/FormComponent/FormWithImage.jsx";
 
 function HomePage(props) {
   const {
@@ -88,9 +86,12 @@ function HomePage(props) {
         </div>
       </section>
 
-      <section className="Form">
-        <div className="container">
-          <FormComponent header={"Нужна консультация нашего менеджера?"} />
+      <section>
+        <div className="container home-form__container">
+          <h2 className="form-header">Нужна консультация нашего менеджера?</h2>
+          <div className="Form">
+            <FormWithImage header={""} text="" imageSrc={girl} />
+          </div>
         </div>
       </section>
 

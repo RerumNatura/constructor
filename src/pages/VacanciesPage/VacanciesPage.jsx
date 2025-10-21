@@ -1,5 +1,3 @@
-import React from "react";
-
 import { useGetVacanciesQuery } from "../../redux/api";
 
 import WorkingAtSofttechgroup from "../../components/VacanciesPage/WorkingAtSofttechgroup";
@@ -36,9 +34,7 @@ function VacanciesPage(props) {
       </section>
 
       <section className="formVacancies">
-        <div className="container">
-          <FormVacancies />
-        </div>
+        <FormVacancies />
       </section>
     </div>
   );
