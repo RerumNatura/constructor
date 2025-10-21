@@ -1,14 +1,13 @@
-import React from "react";
 import Employees from "../../components/AboutPage/Employees/Employees";
 import Sistems from "../../components/AboutPage/Sistems/Sistems";
 import Geography from "../../components/AboutPage/Geography/Geography";
 import WhatCanWeDo from "../../components/AboutPage/WhatCanWeDo/WhatCanWeDo";
-import FormComponent from "../../components/FormComponent/FormComponent";
 import VideoBigContent from "../../assets/video/video-big.mp4";
 
 import "./AboutPage.css";
 import { useQuery } from "@tanstack/react-query";
 import { axiosInstance } from "@/utils/useFetchFromStrapi.js";
+import FormWithImage from "../../components/FormComponent/FormWithImage";
 
 function AboutPage(props) {
   const {
@@ -103,14 +102,7 @@ function AboutPage(props) {
           </section>
 
           <section className="formAboutPage">
-            <div className="container">
-              <FormComponent
-                header={"Мы работаем - вы растете"}
-                text={
-                  "Оставьте заявку, а мы проконсультируем вас по всем вопросам и услугам в рамках вашей задачи"
-                }
-              />
-            </div>
+            <FormWithImage />
           </section>
         </div>
       )}
