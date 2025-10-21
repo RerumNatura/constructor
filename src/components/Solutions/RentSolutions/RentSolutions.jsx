@@ -4,7 +4,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 
 import "./RentSolutions.css";
 
-function rentSolutions({ rentSolutions }) {
+function rentSolutions({ rentSolutions, title = "Сервер в аренду" }) {
   const [isMobile, setIsMobile] = useState(window.innerWidth <= 960);
 
   useEffect(() => {
@@ -145,7 +145,7 @@ function rentSolutions({ rentSolutions }) {
 
   return (
     <>
-      <h2 className="rentSolutions__header">Сервер в аренду</h2>
+      <h2 className="rentSolutions__header">{title}</h2>
 
       {isMobile ? TariffsSlider : TariffsGrid}
     </>

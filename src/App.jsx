@@ -24,6 +24,7 @@ import Integration1сPage from "./pages/ServicesPage/IntegrationPage/Integration
 import IntegrationBitrix24Page from "./pages/ServicesPage/IntegrationPage/IntegrationBitrix24Page/IntegrationBitrix24Page";
 
 import ServerStoragePage from "./pages/ServicesPage/SolutionsPage/ServerStorage/ServerStorage";
+import HostingStoragePage from "./pages/ServicesPage/SolutionsPage/HostingStorage/HostingStorage";
 import WebsitesPage from "./pages/ServicesPage/SolutionsPage/Websites/WebsitesPage";
 
 import OfficeEquipmentPage from "./pages/ServicesPage/EquipmentPage/OfficeEquipmentPage/OfficeEquipmentPage";
@@ -48,12 +49,10 @@ import OpenVacanciesPage from "./pages/VacanciesPage/OpenVacanciesPage/OpenVacan
 import "./global.css";
 import { MainProvider } from "./providers/main/mainProvider.jsx";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import FormPage from "./pages/FormPage/FormPage.jsx";
 import AiConfPage from "./pages/AiConfPage/AiConfPage.jsx";
 
 import FormVacansiesPage from "./pages/FormVacansiesPage/FormVacansiesPage.jsx";
 import ServicesPage from "./pages/ServicesPage/ServicesPage.jsx";
-import WriteToTheDirectorPage from "./pages/WriteToTheDirector/WriteToTheDirector.jsx";
 import RequisitesPage from "./pages/RequisitesPage/RequisitesPage.jsx";
 
 import {
@@ -120,6 +119,10 @@ function AppContent() {
             <Route
               path="/services/solutions/server-storage-support"
               element={<ServerStoragePage />}
+            />
+            <Route
+              path="/services/solutions/hosting"
+              element={<HostingStoragePage />}
             />
             <Route
               path="/services/solutions/websites-online-stores"

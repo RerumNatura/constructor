@@ -73,6 +73,10 @@
           "link": "/services/solutions/server-storage-support"
         },
         {
+          "title": "Хостинг в аренду",
+          "link": "/services/solutions/hosting"
+        },
+        {
           "title": "Готовые сайты и интернет-магазины",
           "link": "/services/solutions/websites-online-stores"
         }
@@ -1277,6 +1281,29 @@
       "name": "Энтерпрайз",
       "priceOld": "16 805,40",
       "price": "15 124,86",
+      "priceMonth": "",
+      "options": ["120 ГБ хранилище", "6 ядер", "8 ГБ оперативной памяти"]
+    }
+  ],
+  "hostingSolutions": [
+    {
+      "name": "Минимум",
+      "priceOld": "420",
+      "price": "378",
+      "priceMonth": "",
+      "options": ["15 ГБ хранилище", "1 ядро", "2 ГБ оперативной памяти"]
+    },
+    {
+      "name": "Стандарт",
+      "priceOld": "560",
+      "price": "504",
+      "priceMonth": "",
+      "options": ["30 ГБ хранилище", "2 ядра", "4 ГБ оперативной памяти"]
+    },
+    {
+      "name": "Максимум",
+      "priceOld": "670",
+      "price": "603",
       "priceMonth": "",
       "options": ["120 ГБ хранилище", "6 ядер", "8 ГБ оперативной памяти"]
     }

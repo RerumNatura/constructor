@@ -1,8 +1,7 @@
-import React from "react";
 import BannerSolutionsImg from "/images/solutions/bannerSolutions.jpg";
 import "./BannerSolutions.css";
 
-function BannerSolutions(props) {
+function BannerSolutions({ title = "Сервер в аренду" }) {
   return (
     <>
       <div className="banneSolutions__box">
@@ -11,7 +10,7 @@ function BannerSolutions(props) {
           src={BannerSolutionsImg}
           alt=""
         />
-        <h1 className="banneSolutions__header">Сервер в аренду</h1>
+        <h1 className="banneSolutions__header">{title}</h1>
       </div>
     </>
   );
