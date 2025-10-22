@@ -53,45 +53,48 @@
 .licensePage__form {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 0;
   background: white;
-  padding: 40px;
-  border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 0;
 }
 
 .licensePage__form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  gap: 0;
 }
 
 .licensePage__form-field {
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+  padding: 0 12px;
 }
 
 .licensePage__form-input {
-  padding: 15px 20px;
-  border: 2px solid #e0e0e0;
-  border-radius: 8px;
-  font-size: 1rem;
-  transition: all 0.3s ease;
-  background: white;
+  width: 100%;
+  height: 40px;
+  border: none;
+  border-bottom: 1px solid #8a8a8a;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  color: #000000;
 }
 
 .licensePage__form-input:focus {
-  outline: none;
-  border-color: #667eea;
-  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  border-bottom-color: #fedc5a;
 }
 
 .licensePage__form-input::placeholder {
-  color: #999;
+  color: #8a8a8a;
 }
 
 .licensePage__form-agreement {
   margin: 20px 0;
+  padding: 0 12px;
 }
 
 .licensePage__form-checkbox-label {
@@ -99,53 +102,63 @@
   align-items: flex-start;
   gap: 12px;
   cursor: pointer;
-  font-size: 0.95rem;
-  line-height: 1.5;
+  font-size: 14px;
+  line-height: 140%;
+  color: #333333;
+  text-align: left;
 }
 
 .licensePage__form-checkbox {
-  margin: 0;
   width: 18px;
   height: 18px;
-  accent-color: #667eea;
+  min-width: 18px;
+  min-height: 18px;
+  margin-right: 12px;
+  cursor: pointer;
   flex-shrink: 0;
-  margin-top: 2px;
+  accent-color: #fedc5a;
 }
 
 .licensePage__form-checkbox-text {
-  color: #555;
+  color: #333333;
 }
 
 .licensePage__form-btn {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: white;
-  border: none;
-  padding: 18px 40px;
+  background: none;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 110%;
+  border: 2px solid #fedc5a;
   border-radius: 8px;
-  font-size: 1.1rem;
-  font-weight: 600;
+  padding: 16px 32px;
+  color: #000000;
   cursor: pointer;
+  width: 100%;
+  max-width: 300px;
+  display: block;
+  margin: 0 auto;
   transition: all 0.3s ease;
-  align-self: center;
-  min-width: 200px;
 }
 
 .licensePage__form-btn:hover:not(:disabled) {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+  background-color: #fedc5a;
+  color: #000000;
+  cursor: pointer;
 }
 
 .licensePage__form-btn:disabled {
   opacity: 0.6;
   cursor: not-allowed;
-  transform: none;
 }
 
 .licensePage__form-error {
-  color: #e74c3c;
-  font-size: 0.85rem;
-  margin-top: 5px;
+  font-style: normal;
   font-weight: 500;
+  font-size: 16px;
+  line-height: 110%;
+  color: #fedc5a;
+  padding: 10px;
 }
 
 /* Responsive Design */
@@ -162,24 +175,21 @@
     height: 400px;
   }
 
-  .licensePage__form {
-    padding: 30px 20px;
-  }
-
   .licensePage__form-row {
     grid-template-columns: 1fr;
-    gap: 15px;
+    gap: 0;
   }
 
-  .licensePage__form-input {
-    padding: 12px 15px;
-    font-size: 0.95rem;
+  .licensePage__form-field {
+    margin-bottom: 20px;
   }
 
   .licensePage__form-btn {
-    padding: 15px 30px;
-    font-size: 1rem;
-    min-width: 150px;
+    padding: 8px 16px;
+  }
+
+  .licensePage__form-checkbox-label {
+    font-size: 13px;
   }
 }
 
@@ -200,11 +210,12 @@
     height: 300px;
   }
 
-  .licensePage__form {
-    padding: 20px 15px;
+  .licensePage__form-field {
+    margin-bottom: 20px;
   }
 
-  .licensePage__form-checkbox-text {
-    font-size: 0.9rem;
+  .licensePage__form-checkbox-label {
+    font-size: 12px;
+    line-height: 150%;
   }
 }
