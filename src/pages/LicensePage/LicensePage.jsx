@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { Formik, Field, Form, ErrorMessage } from "formik";
 import * as Yup from "yup";
 import ModalForm from "../../components/ModalForm/ModalForm";
+import BreadCrumbs from "../../components/BreadCrumbs/BreadCrumbs";
 import "./LicensePage.css";
 
 function LicensePage() {
@@ -54,145 +55,145 @@ ${values.agreement ? "✅ Согласие с лицензионным согл�
   };
 
   return (
-    <div className="license__container">
+    <div className="licensePage__container">
       {modalOpen && <ModalForm onClose={() => setIsModalOpen(false)} />}
 
+      <BreadCrumbs text={"Лицензионное соглашение"} />
+
       <div className="container">
-        <div className="license__content">
-          <h1 className="license__title">Лицензионное соглашение СофтТек</h1>
-          <p className="license__subtitle">
-            Ознакомьтесь с содержанием Лицензионного соглашения
-          </p>
+        <h1 className="licensePage__header">Лицензионное соглашение СофтТек</h1>
+        <p className="licensePage__subtitle">
+          Ознакомьтесь с содержанием Лицензионного соглашения
+        </p>
 
-          <div className="license__document-container">
-            <iframe
-              src="https://docs.google.com/document/d/1lv9mu4jo4De_-wU8I8TQnU93VURfKHnxfPkHU_R1cHk/edit?usp=sharing&embedded=true"
-              className="license__document"
-              title="Лицензионное соглашение"
-            />
-          </div>
+        <div className="licensePage__document-container">
+          <iframe
+            src="https://docs.google.com/document/d/1lv9mu4jo4De_-wU8I8TQnU93VURfKHnxfPkHU_R1cHk/edit?usp=sharing&embedded=true"
+            className="licensePage__document"
+            title="Лицензионное соглашение"
+          />
+        </div>
 
-          <div className="license__form-container">
-            <Formik
-              initialValues={{
-                lastName: "",
-                firstName: "",
-                middleName: "",
-                company: "",
-                inn: "",
-                agreement: false,
-              }}
-              validationSchema={validationSchema}
-              onSubmit={handleSubmit}
-            >
-              {({ isSubmitting }) => (
-                <Form className="license__form">
-                  <div className="license__form-row">
-                    <div className="license__form-field">
-                      <Field
-                        type="text"
-                        name="lastName"
-                        className="license__form-input"
-                        placeholder="Фамилия"
-                      />
-                      <ErrorMessage
-                        name="lastName"
-                        component="div"
-                        className="license__form-error"
-                      />
-                    </div>
-
-                    <div className="license__form-field">
-                      <Field
-                        type="text"
-                        name="firstName"
-                        className="license__form-input"
-                        placeholder="Имя"
-                      />
-                      <ErrorMessage
-                        name="firstName"
-                        component="div"
-                        className="license__form-error"
-                      />
-                    </div>
-                  </div>
-
-                  <div className="license__form-row">
-                    <div className="license__form-field">
-                      <Field
-                        type="text"
-                        name="middleName"
-                        className="license__form-input"
-                        placeholder="Отчество"
-                      />
-                      <ErrorMessage
-                        name="middleName"
-                        component="div"
-                        className="license__form-error"
-                      />
-                    </div>
-
-                    <div className="license__form-field">
-                      <Field
-                        type="text"
-                        name="company"
-                        className="license__form-input"
-                        placeholder="Компания"
-                      />
-                      <ErrorMessage
-                        name="company"
-                        component="div"
-                        className="license__form-error"
-                      />
-                    </div>
-                  </div>
-
-                  <div className="license__form-field">
+        <div className="licensePage__form-container">
+          <Formik
+            initialValues={{
+              lastName: "",
+              firstName: "",
+              middleName: "",
+              company: "",
+              inn: "",
+              agreement: false,
+            }}
+            validationSchema={validationSchema}
+            onSubmit={handleSubmit}
+          >
+            {({ isSubmitting }) => (
+              <Form className="licensePage__form">
+                <div className="licensePage__form-row">
+                  <div className="licensePage__form-field">
                     <Field
                       type="text"
-                      name="inn"
-                      className="license__form-input"
-                      placeholder="ИНН"
+                      name="lastName"
+                      className="licensePage__form-input"
+                      placeholder="Фамилия"
                     />
                     <ErrorMessage
-                      name="inn"
+                      name="lastName"
                       component="div"
-                      className="license__form-error"
+                      className="licensePage__form-error"
                     />
                   </div>
 
-                  <div className="license__form-agreement">
-                    <label className="license__form-checkbox-label">
-                      <Field
-                        type="checkbox"
-                        name="agreement"
-                        className="license__form-checkbox"
-                      />
-                      <span className="license__form-checkbox-text">
-                        Нажимая на кнопку "Отправить", я подтверждаю
-                        корректность внесённых мною данных и выражаю согласие с
-                        данным Лицензионным соглашением.
-                        <span style={{ color: "red" }}> *</span>
-                      </span>
-                    </label>
+                  <div className="licensePage__form-field">
+                    <Field
+                      type="text"
+                      name="firstName"
+                      className="licensePage__form-input"
+                      placeholder="Имя"
+                    />
                     <ErrorMessage
+                      name="firstName"
+                      component="div"
+                      className="licensePage__form-error"
+                    />
+                  </div>
+                </div>
+
+                <div className="licensePage__form-row">
+                  <div className="licensePage__form-field">
+                    <Field
+                      type="text"
+                      name="middleName"
+                      className="licensePage__form-input"
+                      placeholder="Отчество"
+                    />
+                    <ErrorMessage
+                      name="middleName"
+                      component="div"
+                      className="licensePage__form-error"
+                    />
+                  </div>
+
+                  <div className="licensePage__form-field">
+                    <Field
+                      type="text"
+                      name="company"
+                      className="licensePage__form-input"
+                      placeholder="Компания"
+                    />
+                    <ErrorMessage
+                      name="company"
+                      component="div"
+                      className="licensePage__form-error"
+                    />
+                  </div>
+                </div>
+
+                <div className="licensePage__form-field">
+                  <Field
+                    type="text"
+                    name="inn"
+                    className="licensePage__form-input"
+                    placeholder="ИНН"
+                  />
+                  <ErrorMessage
+                    name="inn"
+                    component="div"
+                    className="licensePage__form-error"
+                  />
+                </div>
+
+                <div className="licensePage__form-agreement">
+                  <label className="licensePage__form-checkbox-label">
+                    <Field
+                      type="checkbox"
                       name="agreement"
-                      component="div"
-                      className="license__form-error"
+                      className="licensePage__form-checkbox"
                     />
-                  </div>
+                    <span className="licensePage__form-checkbox-text">
+                      Нажимая на кнопку "Отправить", я подтверждаю корректность
+                      внесённых мною данных и выражаю согласие с данным
+                      Лицензионным соглашением.
+                      <span style={{ color: "red" }}> *</span>
+                    </span>
+                  </label>
+                  <ErrorMessage
+                    name="agreement"
+                    component="div"
+                    className="licensePage__form-error"
+                  />
+                </div>
 
-                  <button
-                    type="submit"
-                    disabled={isSubmitting}
-                    className="license__form-btn"
-                  >
-                    Отправить
-                  </button>
-                </Form>
-              )}
-            </Formik>
-          </div>
+                <button
+                  type="submit"
+                  disabled={isSubmitting}
+                  className="licensePage__form-btn"
+                >
+                  Отправить
+                </button>
+              </Form>
+            )}
+          </Formik>
         </div>
       </div>
     </div>
