@@ -12,16 +12,24 @@ function LicensePage() {
   const sendMessage = async (values, resetForm) => {
     const token = import.meta.env.VITE_APP_TELEGRAM_BOT_TOKEN;
     const text = `Лицензионное соглашение СофтТек
+
 Фамилия: ${values.lastName}
+
 Имя: ${values.firstName}
+
 Отчество: ${values.middleName}
+
 Компания: ${values.company}
+
 ИНН: ${values.inn}
+
 ${values.agreement ? "✅ Согласие с лицензионным соглашением" : ""}`;
 
     try {
       const response = await fetch(
-        `https://api.telegram.org/bot${token}/sendMessage?chat_id=${chatId}&text=${text}`
+        `https://api.telegram.org/bot${token}/sendMessage?chat_id=${chatId}&text=${encodeURIComponent(
+          text
+        )}`
       );
       const data = await response.json();
 
