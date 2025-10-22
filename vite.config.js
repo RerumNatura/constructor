@@ -30,9 +30,6 @@ export default defineConfig({
     host: true,
     port: 3000, // This is the port which we will use in docker
     strictPort: true,
-    hmr: {
-      overlay: false,
-    },
     allowedHosts: [
       "softtechgroup.ru",
       "софттекгрупп.рф",
