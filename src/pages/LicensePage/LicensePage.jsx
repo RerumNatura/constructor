@@ -68,7 +68,7 @@ ${values.agreement ? "✅ Согласие с лицензионным согл�
 
         <div className="licensePage__document-container">
           <iframe
-            src="https://docs.google.com/document/d/1lv9mu4jo4De_-wU8I8TQnU93VURfKHnxfPkHU_R1cHk/edit?usp=sharing&embedded=true"
+            src="https://docs.google.com/document/d/1lv9mu4jo4De_-wU8I8TQnU93VURfKHnxfPkHU_R1cHk/preview"
             className="licensePage__document"
             title="Лицензионное соглашение"
           />
