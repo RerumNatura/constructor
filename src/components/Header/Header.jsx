@@ -211,7 +211,7 @@ const Header = ({ data1 }) => {
                       to="about"
                       className="menu__link"
                     >
-                      О компании
+                      СофтТек
                     </Link>
                   </li>
                   <li

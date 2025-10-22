@@ -117,7 +117,7 @@ export const Footer = ({ data1 }) => {
             </div>
             <div className="footer__item">
               <Link className="footer__link" to="/about">
-                О компании
+                СофтТек
               </Link>
             </div>
             <div className="footer__item">
