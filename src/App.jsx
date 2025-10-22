@@ -54,6 +54,7 @@ import AiConfPage from "./pages/AiConfPage/AiConfPage.jsx";
 import FormVacansiesPage from "./pages/FormVacansiesPage/FormVacansiesPage.jsx";
 import ServicesPage from "./pages/ServicesPage/ServicesPage.jsx";
 import RequisitesPage from "./pages/RequisitesPage/RequisitesPage.jsx";
+import LicensePage from "./pages/LicensePage/LicensePage.jsx";
 
 import {
   FormModalProvider,
@@ -103,6 +104,7 @@ function AppContent() {
             <Route path="/user_agreement" element={<TermsofUsePage />} />
             <Route path="/return_policy" element={<ReturnConditionsPage />} />
             <Route path="/requisites" element={<RequisitesPage />} />
+            <Route path="/license" element={<LicensePage />} />
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/:id" element={<BlogItemPage />} />
             <Route path="/services" element={<ServicesPage />} />
