@@ -10,4 +10,8 @@ RUN npm install --legacy-peer-deps
 
 COPY . .
 
-CMD ["npm", "run", "dev"]
+# Сборка приложения
+RUN npm run build
+
+# Запуск приложения
+CMD ["npm", "run", "preview"]

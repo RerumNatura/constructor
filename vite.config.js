@@ -18,8 +18,41 @@ export default defineConfig({
   server: {
     host: true,
     port: 3000, // This is the port which we will use in docker
+    strictPort: true,
+    allowedHosts: [
+      "softtechgroup.ru",
+      "софттекгрупп.рф",
+      "admin.софттекгрупп.рф",
+      "admin.softtechgroup.ru",
+    ],
+  },
+  preview: {
+    host: true,
+    port: 3000, // This is the port which we will use in docker
+    strictPort: true,
     hmr: {
       overlay: false,
     },
+    allowedHosts: [
+      "softtechgroup.ru",
+      "софттекгрупп.рф",
+      "admin.софттекгрупп.рф",
+      "admin.softtechgroup.ru",
+    ],
   },
+  assetsInclude: [
+    "**/*.docx",
+    "**/*.pdf",
+    "**/*.PDF",
+    "**/*.zip",
+    "**/*.doc",
+    "**/*.rtf",
+    "**/*.sig",
+    "**/*.xlsx",
+    "**/*.xls",
+    "**/*.JPG",
+    "**/*.jpg",
+    "**/*.odt",
+    "**/*.rar",
+  ],
 });
