@@ -10,9 +10,11 @@ function MultiSelect({
 }) {
   const [isOpen, setIsOpen] = useState(false);
   const [searchTerm, setSearchTerm] = useState("");
+  const [dropdownPosition, setDropdownPosition] = useState("bottom");
   const dropdownRef = useRef(null);
+  const triggerRef = useRef(null);
 
-  // Закрытие при клике вне компонента
+  // Закрытие при клике вне компонента и определение позиции
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (dropdownRef.current && !dropdownRef.current.contains(event.target)) {
@@ -20,11 +22,36 @@ function MultiSelect({
       }
     };
 
+    const calculatePosition = () => {
+      if (triggerRef.current) {
+        const triggerRect = triggerRef.current.getBoundingClientRect();
+        const viewportHeight = window.innerHeight;
+        const spaceBelow = viewportHeight - triggerRect.bottom;
+        const spaceAbove = triggerRect.top;
+
+        // Если места снизу меньше 300px, показываем сверху
+        if (spaceBelow < 300 && spaceAbove > spaceBelow) {
+          setDropdownPosition("top");
+        } else {
+          setDropdownPosition("bottom");
+        }
+      }
+    };
+
+    if (isOpen) {
+      calculatePosition();
+    }
+
     document.addEventListener("mousedown", handleClickOutside);
+    window.addEventListener("resize", calculatePosition);
+    window.addEventListener("scroll", calculatePosition);
+
     return () => {
       document.removeEventListener("mousedown", handleClickOutside);
+      window.removeEventListener("resize", calculatePosition);
+      window.removeEventListener("scroll", calculatePosition);
     };
-  }, []);
+  }, [isOpen]);
 
   const filteredOptions = options.filter((option) =>
     option.label.toLowerCase().includes(searchTerm.toLowerCase())
@@ -52,6 +79,7 @@ function MultiSelect({
   return (
     <div className="multiselect" ref={dropdownRef}>
       <div
+        ref={triggerRef}
         className={`multiselect__trigger ${
           isOpen ? "multiselect__trigger--open" : ""
         }`}
@@ -84,7 +112,9 @@ function MultiSelect({
       </div>
 
       {isOpen && (
-        <div className="multiselect__dropdown">
+        <div
+          className={`multiselect__dropdown multiselect__dropdown--${dropdownPosition}`}
+        >
           <div className="multiselect__search">
             <input
               type="text"
