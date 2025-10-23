@@ -31,6 +31,7 @@ function FormComponent({ header, text, onFormSubmit, showServices = false }) {
       label: "Серверное и вычислительное оборудование",
     },
     { value: "serverRent", label: "Сервер в аренду" },
+    { value: "hostingRent", label: "Хостинг в аренду" },
     { value: "readySites", label: "Готовые сайты и интернет-магазины" },
   ];
 
