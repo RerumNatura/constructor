@@ -184,7 +184,7 @@ export const Footer = ({ data1 }) => {
       </div>
       {isCallOpen && (
         <Modal closeModal={() => setIsCallOpen(false)}>
-          <FormComponent header="Оставьте заявку" />
+          <FormComponent header="Оставьте заявку" showServices={true} />
         </Modal>
       )}
     </div>

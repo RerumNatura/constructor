@@ -9,7 +9,11 @@ function DirectorFormModal({ isOpen, onClose }) {
   return (
     <Modal closeModal={onClose}>
       <div className="formModal__content">
-        <FormComponent header="Написать директору" onFormSubmit={onClose} />
+        <FormComponent
+          header="Написать директору"
+          onFormSubmit={onClose}
+          showServices={true}
+        />
       </div>
     </Modal>
   );
