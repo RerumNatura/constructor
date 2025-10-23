@@ -181,3 +181,87 @@
     line-height: 150%;
   }
 }
+
+/* Стили для селектора услуг */
+.form__form-services-title {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 125%;
+  color: #000000;
+  margin: 0 0 16px 0;
+}
+
+.form__form-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.form__form-service-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.form__form-service-item:hover {
+  background-color: #f8f9fa;
+}
+
+.form__form-service-checkbox {
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  min-height: 16px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: #fedc5a;
+}
+
+.form__form-service-label {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 140%;
+  color: #333333;
+  cursor: pointer;
+}
+
+@media (max-width: 960px) {
+  .form__form-services-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .form__form-services-title {
+    font-size: 14px;
+  }
+
+  .form__form-service-label {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 660px) {
+  .form__form-services-grid {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .form__form-services-title {
+    font-size: 14px;
+  }
+
+  .form__form-service-item {
+    padding: 6px 8px;
+  }
+
+  .form__form-service-label {
+    font-size: 12px;
+  }
+}

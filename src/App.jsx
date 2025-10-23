@@ -76,7 +76,11 @@ function AppContent() {
     <>
       <ScrollToTop />
       <WriteToTheDirector />
-      <FormModal isOpen={isFormModalOpen} onClose={closeFormModal} />
+      <FormModal
+        isOpen={isFormModalOpen}
+        onClose={closeFormModal}
+        showServices={true}
+      />
       <DirectorFormModal
         isOpen={isDirectorModalOpen}
         onClose={closeDirectorModal}

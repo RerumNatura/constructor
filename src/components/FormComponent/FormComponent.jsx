@@ -4,21 +4,68 @@ import * as Yup from "yup";
 import IMask from "imask";
 import { Link } from "react-router-dom";
 import ModalForm from "../../components/ModalForm/ModalForm";
+import MultiSelect from "./MultiSelect";
 
 import "./FormComponent.css";
 
-function FormComponent({ header, text, onFormSubmit }) {
+function FormComponent({ header, text, onFormSubmit, showServices = false }) {
   const [chatId, setChatId] = useState("-1001820850326");
   const [modalOpen, setIsModalOpen] = useState(false);
+
+  // Опции для мульти-селекта услуг
+  const serviceOptions = [
+    { value: "bitrix24", label: "Bitrix24" },
+    { value: "integration1c", label: "Внедрение 1С" },
+    { value: "websiteDev", label: "Разработка сайтов" },
+    { value: "appDev", label: "Разработка приложений" },
+    { value: "softwareDev", label: "Разработка ПО" },
+    { value: "personalAccounts", label: "Разработка личных кабинетов и СУП" },
+    { value: "seo", label: "SEO продвижение" },
+    { value: "smm", label: "SMM продвижение" },
+    { value: "uxui", label: "UX/UI дизайн" },
+    { value: "productDesign", label: "Продуктовый дизайн" },
+    { value: "officeEquipment", label: "Офисная техника и комплектующие" },
+    { value: "cashEquipment", label: "Контрольно-кассовая техника" },
+    {
+      value: "serverEquipment",
+      label: "Серверное и вычислительное оборудование",
+    },
+    { value: "serverRent", label: "Сервер в аренду" },
+    { value: "readySites", label: "Готовые сайты и интернет-магазины" },
+  ];
 
   const sendMessage = async (values, resetForm) => {
     const token = import.meta.env.VITE_APP_TELEGRAM_BOT_TOKEN;
     let name = values.name;
     let phone = values.phone;
-    const text = `Name: ${name}, Phone: ${phone}
+
+    // Формируем список выбранных услуг
+    let servicesText = "";
+    if (
+      showServices &&
+      values.selectedServices &&
+      values.selectedServices.length > 0
+    ) {
+      const selectedLabels = values.selectedServices
+        .map(
+          (serviceValue) =>
+            serviceOptions.find((option) => option.value === serviceValue)
+              ?.label
+        )
+        .filter(Boolean);
+
+      servicesText = `\nЧто Вас интересует:\n${selectedLabels.join("\n")}`;
+    }
+
+    const text = `Новая заявка:
+Имя: ${name}
+Телефон: ${phone}${servicesText}
 ${values.agreement ? "✅ Согласие на обработку персональных данных" : ""}`;
+
     fetch(
-      `https://api.telegram.org/bot${token}/sendMessage?chat_id=${chatId}&text=${text}`
+      `https://api.telegram.org/bot${token}/sendMessage?chat_id=${chatId}&text=${encodeURIComponent(
+        text
+      )}`
     )
       .then((response) => response.json())
       .then((data) => {
@@ -89,7 +136,12 @@ ${values.agreement ? "✅ Согласие на обработку персон�
       <p className="form__form-text">{text}</p>
       <div className="form__box">
         <Formik
-          initialValues={{ name: "", phone: "", agreement: false }}
+          initialValues={{
+            name: "",
+            phone: "",
+            agreement: false,
+            selectedServices: showServices ? [] : undefined,
+          }}
           validationSchema={validationSchema}
           onSubmit={handleSubmit}
         >
@@ -116,6 +168,28 @@ ${values.agreement ? "✅ Согласие на обработку персон�
                   className="form__form-error"
                 />
               </label>
+
+              {showServices && (
+                <div className="form__form-label">
+                  {/*  <p className="form__form-services-title">
+                    Что Вас интересует?
+                  </p> */}
+                  <Field name="selectedServices">
+                    {({ field, form }) => (
+                      <MultiSelect
+                        options={serviceOptions}
+                        selectedValues={field.value || []}
+                        onChange={(values) =>
+                          form.setFieldValue(field.name, values)
+                        }
+                        placeholder="Что Вас интересует?"
+                        name={field.name}
+                      />
+                    )}
+                  </Field>
+                </div>
+              )}
+
               <div className="form__form-label">
                 <label
                   className="form__form-label--checkbox"
