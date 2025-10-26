@@ -27,9 +27,18 @@ function PersonalAccountsPage(props) {
   return (
     <div className="developmentPage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>
+        Разработка личных кабинетов и систем управления предприятием
+      </title>
+      <meta
+        name="description"
+        content="Разработка личных кабинетов и систем управления. Автоматизация бизнес-процессов, повышение эффективности и увеличение прибыли. Прототипы, макеты под ключ!"
+      />
+      <meta
+        name="keywords"
+        content="личный кабинет, система управления, разработка, автоматизация, бизнес-процессы, эффективность, СофтТек, прибыль, прототип, макет
+"
+      />
       <BreadCrumbs text={"Разработка личных кабинетов и СУП"} />
       <section className="developmentPage__box">
         <div className="container">

@@ -42,9 +42,15 @@ function WebsitesPage(props) {
   return (
     <div className="developmentPage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Готовый сайт или интернет-магазин? Это к СофтТек!</title>
+      <meta
+        name="description"
+        content="Нужен готовый сайт или интернет-магазин? Универсальные шаблоны для любого бизнеса. Быстрый старт вашего онлайн проекта!"
+      />
+      <meta
+        name="keywords"
+        content="готовые сайты, СофтТек, интернет-магазин, шаблон сайта, корпоративный сайт, купить сайт, бизнес сайт"
+      />
       <BreadCrumbs text={"Готовые сайты и интернет магазины"} />
       <section className="developmentPage__box">
         <BannerWebsites />

@@ -27,9 +27,15 @@ function IntegrationBitrix24Page(props) {
   return (
     <>
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Внедрение Bitrix24 от официального партнера</title>
+      <meta
+        name="description"
+        content="Повысьте эффективность бизнеса с Bitrix24! Оперативная поддержка и выгодные условия от СофтТек - официального партнера. Внедрение, обучение, консультации"
+      />
+      <meta
+        name="keywords"
+        content="СофтТек, внедрение Bitrix24, партнер Bitrix24, CRM, автоматизация бизнеса, оптимизация бизнес-процессов, поддержка Bitrix24"
+      />
       <BreadCrumbs text={"Bitrix24"} />
       <div className="developmentPage__container">
         <section className="developmentPage__box">

@@ -28,9 +28,15 @@ function SoftwarePage(props) {
   return (
     <div className="developmentPage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Разработка ПО на заказ от СофтТек</title>
+      <meta
+        name="description"
+        content="Разработка программного обеспечения для повышения эффективности вашего бизнеса. Автоматизация процессов, личные кабинеты, дашборды и многое другое!"
+      />
+      <meta
+        name="keywords"
+        content="разработка ПО, программное обеспечение, СофтТек, автоматизация, бизнес-процессы, личный кабинет, дашборд, заказная разработка"
+      />
       <BreadCrumbs text={"Разработка ПО"} />
       <section className="developmentPage__box">
         <div className="container">

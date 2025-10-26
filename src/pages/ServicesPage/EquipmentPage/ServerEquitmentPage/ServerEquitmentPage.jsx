@@ -35,9 +35,15 @@ function ServerEquitmentPage(props) {
   return (
     <div className="developmentPage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Серверное и вычислительное оборудование в СофтТек</title>
+      <meta
+        name="description"
+        content="Широкий выбор серверного и вычислительного оборудования для бизнеса. Высокая производительность, надежность и выгодные цены!"
+      />
+      <meta
+        name="keywords"
+        content="СофтТек, серверы, вычислительное оборудование, купить сервер, стойки, источники питания, бесперебойное оборудование, сетевое оборудование"
+      />
       <BreadCrumbs text={"Серверное и вычислительное оборудование"} />
       <section className="developmentPage__box">
         <Banner

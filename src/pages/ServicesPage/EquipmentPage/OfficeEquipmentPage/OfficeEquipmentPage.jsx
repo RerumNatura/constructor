@@ -37,9 +37,15 @@ function OfficeEquipmentPage(props) {
   return (
     <div className="developmentPage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Офисная техника: надежность по доступной цене</title>
+      <meta
+        name="description"
+        content="Купите новую офисную технику и комплектующие под заказ! Повысьте производительность сотрудников и оптимизируйте рабочий процесс. Широкий выбор и выгодные цены!"
+      />
+      <meta
+        name="keywords"
+        content="СофтТек, офисная техника, компьютеры, принтеры, сканеры, МФУ, оргтехника, комплектующие, повышение производительности, офис"
+      />
       <BreadCrumbs text={"Офисная техника и комплектующие"} />
       <section className="developmentPage__box">
         <Banner

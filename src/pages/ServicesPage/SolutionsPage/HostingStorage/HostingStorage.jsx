@@ -20,9 +20,15 @@ function HostingStorage(props) {
   return (
     <div className="developmentPage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Хостинг в аренду – доступные тарифы и надежность</title>
+      <meta
+        name="description"
+        content="Сдаем хостинги в аренду! Оптимальное решение для любых задач: от рекламы до корпоративного сайта. Выберите подходящий тариф и начните работу сегодня!"
+      />
+      <meta
+        name="keywords"
+        content="аренда хостинга, СофтТек, хостинг в аренду, VPS, сервер в аренду, недорогой хостинг, веб-хостинг"
+      />
       <BreadCrumbs text={"Хостинг в аренду"} />
       <section className="developmentPage__box">
         <BannerSolutions title="Хостинг в аренду" />

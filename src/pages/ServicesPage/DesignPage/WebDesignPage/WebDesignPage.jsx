@@ -30,9 +30,15 @@ function WebDesignPage(props) {
   return (
     <div className="developmentPage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Веб-дизайн: уникальный стиль, увеличение конверсии</title>
+      <meta
+        name="description"
+        content="Разработка эффективного веб-дизайна. Индивидуальный подход, UX/UI, юзер-френдли интерфейсы. Повысьте конверсию и прибыль"
+      />
+      <meta
+        name="keywords"
+        content="веб-дизайн, разработка сайтов, СофтТек, UI/UX дизайн, прототипирование, индивидуальный дизайн, продающий сайт"
+      />
       <BreadCrumbs text={"Веб-дизайн"} />
       <section className="developmentPage__box">
         <div className="container">

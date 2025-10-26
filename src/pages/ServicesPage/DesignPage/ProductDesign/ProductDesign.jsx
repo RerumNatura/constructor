@@ -31,9 +31,15 @@ function ProductDesign(props) {
   return (
     <div className="developmentPage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Продуктовый дизайн: уникальная упаковка продукта</title>
+      <meta
+        name="description"
+        content="Продуктовый дизайн от экспертов. Выделяйтесь среди конкурентов и привлекайте внимание клиентов. Прототипирование, подготовка к печати, индивидуальный подход. Поддержка 24/7"
+      />
+      <meta
+        name="keywords"
+        content="продуктовый дизайн, СофтТек, прототипирование, user experience, разработка продукта, бизнес, прибыль, продажа"
+      />
       <BreadCrumbs text={"Продуктовый дизайн"} />
       <section className="developmentPage__box">
         <div className="container">

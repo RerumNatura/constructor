@@ -54,9 +54,12 @@ function RequisitesPage() {
   return (
     <div className="requisites">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Реквизиты СофтТек</title>
+      <meta
+        name="description"
+        content="Реквизиты СофтТек для клиентов и партнеров"
+      />
+      <meta name="keywords" content="СофтТек, реквизиты" />
       <header className="requisites__header">
         <h1>Реквизиты</h1>
       </header>

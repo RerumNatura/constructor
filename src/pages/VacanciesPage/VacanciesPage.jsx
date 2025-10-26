@@ -24,9 +24,15 @@ function VacanciesPage(props) {
   return (
     <div className="vacancies__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Найдите своё место в СофтТек: работа в дружной команде</title>
+      <meta
+        name="description"
+        content="Ищете работу в IT? СофтТек предлагает дружный коллектив, понятные задачи, развитие и достойную оплату! Узнайте больше о возможностях"
+      />
+      <meta
+        name="keywords"
+        content="работа, СофтТек, вакансии, it, команда, разработка, зарплата, карьера, стажировка"
+      />
       <video className="bigVideo" width="100%" loop autoPlay muted>
         <source src={VideoBigContent} type="video/mp4" />
       </video>

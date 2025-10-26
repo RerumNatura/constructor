@@ -35,9 +35,15 @@ function CashEquipmentPage(props) {
   return (
     <div className="developmentPage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Купить ККТ: цены от 2700 ₽ в СофтТек</title>
+      <meta
+        name="description"
+        content="Выгодные цены на контрольно-кассовую технику и комплектующие! Широкий ассортимент, быстрая доставка. Закажите онлайн прямо сейчас!"
+      />
+      <meta
+        name="keywords"
+        content="ККТ, касса, СофтТек, фискальный принтер, сканер штрихкодов, Эвотор, Атол, ШТРИХ-М, онлайн касса, купить ККТ"
+      />
       <BreadCrumbs text={"Контрольно кассовая техника и комплектующие"} />
       <section className="developmentPage__box">
         <Banner

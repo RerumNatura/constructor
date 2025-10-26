@@ -6,9 +6,12 @@ function ReturnConditionsPage(props) {
   return (
     <div className="returnConditionsPage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Условия возврата СофтТек</title>
+      <meta
+        name="description"
+        content="Узнайте об условиях возврата товара в СофтТек: качественная продукция и ваш положительный опыт - наш приоритет!"
+      />
+      <meta name="keywords" content="СофтТек, условия возврата товаров" />
       <BreadCrumbs text={"Условия возврата"} />
       <div className="container">
         <h1 className="returnConditionsPage__header">Условия возврата</h1>

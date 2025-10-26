@@ -6,9 +6,15 @@ import "./PrivacyPolicyPage.css";
 function PrivacyPolicyPage(props) {
   return (
     <div className="privacyPolicyPage__container">
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Политика конфиденциальности СофтТек</title>
+      <meta
+        name="description"
+        content="Узнайте о политике конфиденциальности СофтТек: как мы собираем и используем ваши данные. Защита ваших данных – наш приоритет!"
+      />
+      <meta
+        name="keywords"
+        content="политика конфиденциальности, СофтТек, обработка данных, защита данных, персональные данные"
+      />
       <BreadCrumbs text={"Политика конфиденциальности"} />
 
       <div className="container">

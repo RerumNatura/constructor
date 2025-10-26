@@ -42,9 +42,16 @@ function SmmPage(props) {
   return (
     <div className="developmentPage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>SMM продвижение: эффективный рост вашего бизнеса</title>
+      <meta
+        name="description"
+        content="Эффективное SMM продвижение для увеличения прибыли! Анализ, планирование, настройка и отчётность. Доверьте свой бизнес профессионалам.
+"
+      />
+      <meta
+        name="keywords"
+        content="smm продвижение, СофтТек, маркетинг в соцсетях, реклама в социальных сетях, увеличение продаж, целевая аудитория, анализ конкурентов, таргетинг"
+      />
       <BreadCrumbs text={"SMM продвижение"} />
       <section className="developmentPage__box">
         <div className="container">

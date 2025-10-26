@@ -64,9 +64,15 @@ ${values.agreement ? "✅ Согласие с лицензионным согл�
 
   return (
     <div className="licensePage__container">
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Лицензия СофтТек – Условия использования</title>
+      <meta
+        name="description"
+        content="Официальное лицензионное соглашение с компанией СофтТек. Ознакомьтесь с условиями использования программного обеспечения и сервисов."
+      />
+      <meta
+        name="keywords"
+        content="лицензия, соглашение, СофтТек, условия использования, ПО, программное обеспечение"
+      />
       {modalOpen && <ModalForm onClose={() => setIsModalOpen(false)} />}
 
       <BreadCrumbs text={"Лицензионное соглашение"} />

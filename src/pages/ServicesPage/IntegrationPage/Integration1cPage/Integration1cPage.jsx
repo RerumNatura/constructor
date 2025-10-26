@@ -28,9 +28,15 @@ function Integration1cPage(props) {
   return (
     <>
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>1С: внедрение, серверы, интеграции от партнера 1С</title>
+      <meta
+        name="description"
+        content="Внедрение 1С, размещение на сервере, интеграция с другими системами. Масштабируемые решения СофтТек для любого бизнеса. Высокая доступность и надежность!"
+      />
+      <meta
+        name="keywords"
+        content="СофтТек, внедрение 1С, сервер, интеграция 1С, учет, бухгалтерия, масштабирование."
+      />
       <BreadCrumbs text={"1C"} />
       <div className="developmentPage__container">
         <section className="developmentPage__box">

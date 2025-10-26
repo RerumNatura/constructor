@@ -40,9 +40,17 @@ function SeoPage(props) {
   return (
     <div className="seo__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>SEO продвижение от экспертов: увеличение прибыли бизнеса</title>
+      <meta
+        name="description"
+        content="SEO продвижение для роста вашего бизнеса! Анализ, планирование, настройка и отладка. Ежемесячные отчеты, прозрачная цена
+"
+      />
+      <meta
+        name="keywords"
+        content="SEO продвижение, интернет маркетинг, оптимизация сайта, поисковая реклама, трафик, СофтТек, прибыль, анализ конкурентов
+"
+      />
       <BreadCrumbs text={"SEO продвижение"} />
       <section className="developmentPage__box">
         <div className="container">

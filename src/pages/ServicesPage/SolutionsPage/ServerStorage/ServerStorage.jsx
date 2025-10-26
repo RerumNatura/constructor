@@ -20,9 +20,15 @@ function ServerStorage(props) {
   return (
     <div className="developmentPage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Аренда серверов в РФ от СофтТек - гибкие тарифы</title>
+      <meta
+        name="description"
+        content="Арендуйте сервер в СофтТек! Быстродействие, безопасность, поддержка всех языков, защита от DDoS, масштабируемость и поддержка 24/7"
+      />
+      <meta
+        name="keywords"
+        content="аренда сервера, серверное хранение, хостинг, облачные сервисы, СофтТек, vps, vds, ddos защита"
+      />
       <BreadCrumbs text={"Сервер в аренду"} />
       <section className="developmentPage__box">
         <BannerSolutions />

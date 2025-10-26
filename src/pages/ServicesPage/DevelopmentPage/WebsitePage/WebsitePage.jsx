@@ -29,9 +29,16 @@ function WebsitePage(props) {
   return (
     <div className="developmentPage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Разработка приложений на заказ от СофтТек</title>
+      <meta
+        name="description"
+        content="Разработка десктопных и мобильных приложений. Оптимизируйте бизнес-процессы, ускорьте коммуникации и увеличьте продажи! Прототипирование, макеты, гибкая разработка.
+"
+      />
+      <meta
+        name="keywords"
+        content="разработка приложений, мобильные приложения, десктопные приложения, разработка на заказ, СофтТек, оптимизация бизнеса, прототипирование, макеты, дизайн приложений"
+      />
       <BreadCrumbs text={"Разработка сайтов"} />
       <section className="developmentPage__box">
         <div className="container">

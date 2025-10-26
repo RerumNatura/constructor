@@ -7,9 +7,15 @@ import FormWithImage from "../../components/FormComponent/FormWithImage";
 function PortfolioPage(props) {
   return (
     <div className="portfolio__container">
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Примеры работ СофтТек</title>
+      <meta
+        name="description"
+        content="Ознакомьтесь с примерами нашей работы. Хотите запустить свой проект? Оставьте заявку! Получите бесплатную консультацию по всем вопросам и услугам для успешной реализации"
+      />
+      <meta
+        name="keywords"
+        content="разработка проектов, портфолио, консультации, услуги, СофтТек, заявка, реализация задач, бизнес-консультация"
+      />
       <div className="container">
         <video className="bigVideo" width="100%" loop autoPlay muted>
           <source src={VideoBigContent} type="video/mp4" />

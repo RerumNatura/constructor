@@ -7,9 +7,16 @@ function TermsofUsePage(props) {
   return (
     <div className="termsofUsePage__container">
       {" "}
-      <title></title>
-      <meta name="description" content="" />
-      <meta name="keywords" content="" />
+      <title>Соглашение об обработке персональных данных СофтТек</title>
+      <meta
+        name="description"
+        content="Узнайте об обработке персональных данных СофтТек: как мы собираем и используем ваши данные. Защита ваших данных – наш приоритет!"
+      />
+      <meta
+        name="keywords"
+        content="соглашение об обработке персональных данных, СофтТек, обработка данных, защита данных, персональные данные
+"
+      />
       <BreadCrumbs text={"Условия использования"} />
       <div className="container">
         <h1 className="termsofUsePage__header">Пользовательское соглашение</h1>
