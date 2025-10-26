@@ -27,8 +27,11 @@ function SoftwarePage(props) {
 
   return (
     <div className="developmentPage__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"Разработка ПО"} />
-
       <section className="developmentPage__box">
         <div className="container">
           <BannerVideo
@@ -37,7 +40,6 @@ function SoftwarePage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <PortfolioList
@@ -52,7 +54,6 @@ function SoftwarePage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <Advantages
@@ -62,7 +63,6 @@ function SoftwarePage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <FormWithImage />
       </section>

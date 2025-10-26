@@ -44,12 +44,22 @@ function AboutPage(props) {
   if (window.innerWidth >= 1200) {
     numberCircles = 7;
   }
-  console.log(aboutPageData);
+
   const numberCirclesArr = Array.from(Array(numberCircles).keys());
 
   return (
     <>
-      {" "}
+      <title>Больше о СофтТек - российском разработчике ПО полного цикла</title>
+      <meta
+        name="description"
+        content="СофтТек предлагает умные решения для бизнеса и жизни: разработка,  внедрение, готовые решения, офисное оборудование 24/7. Увеличили доход клиентов на 1 трлн.+"
+      />
+      <meta
+        name="keywords"
+        content="автоматизация бизнеса, СофтТек, софт, разработка ПО, внедрение, офисное оборудование, торговое оборудование, IT-решения, поддержка 24/7
+"
+      />
+
       {isLoading ? (
         <>
           <video className="bigVideo" width="100%" loop autoPlay muted>

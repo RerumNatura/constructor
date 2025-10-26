@@ -19,12 +19,14 @@ function HostingStorage(props) {
 
   return (
     <div className="developmentPage__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"Хостинг в аренду"} />
-
       <section className="developmentPage__box">
         <BannerSolutions title="Хостинг в аренду" />
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <DescriptionSolutuons>
@@ -88,7 +90,6 @@ function HostingStorage(props) {
           </DescriptionSolutuons>
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <RentSolutions
@@ -97,7 +98,6 @@ function HostingStorage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <InfoSolutions>
@@ -126,7 +126,6 @@ function HostingStorage(props) {
           </InfoSolutions>
         </div>
       </section>
-
       <section className="developmentPage__box">
         <FormWithImage />
       </section>

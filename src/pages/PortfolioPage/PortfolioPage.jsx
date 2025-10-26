@@ -7,6 +7,9 @@ import FormWithImage from "../../components/FormComponent/FormWithImage";
 function PortfolioPage(props) {
   return (
     <div className="portfolio__container">
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <div className="container">
         <video className="bigVideo" width="100%" loop autoPlay muted>
           <source src={VideoBigContent} type="video/mp4" />

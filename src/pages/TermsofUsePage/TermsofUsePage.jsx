@@ -6,8 +6,11 @@ import "./TermsofUsePage.css";
 function TermsofUsePage(props) {
   return (
     <div className="termsofUsePage__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"Условия использования"} />
-
       <div className="container">
         <h1 className="termsofUsePage__header">Пользовательское соглашение</h1>
 

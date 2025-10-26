@@ -24,12 +24,14 @@ function OpenVacanciesPage(props) {
 
   return (
     <div className="open-vacancies__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"Открытые вакансии"} />
-
       <video className="bigVideo" width="100%" loop autoPlay muted>
         <source src={VideoBigContent} type="video/mp4" />
       </video>
-
       <section className="vacancies">
         <div className="container">
           {vacancies.vacancies.length > 0 ? (

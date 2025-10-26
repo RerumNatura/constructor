@@ -5,8 +5,11 @@ import "./ReturnConditionsPage.css";
 function ReturnConditionsPage(props) {
   return (
     <div className="returnConditionsPage__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"Условия возврата"} />
-
       <div className="container">
         <h1 className="returnConditionsPage__header">Условия возврата</h1>
 

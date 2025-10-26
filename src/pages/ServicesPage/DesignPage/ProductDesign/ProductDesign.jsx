@@ -30,8 +30,11 @@ function ProductDesign(props) {
 
   return (
     <div className="developmentPage__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"Продуктовый дизайн"} />
-
       <section className="developmentPage__box">
         <div className="container">
           <BannerVideo
@@ -40,7 +43,6 @@ function ProductDesign(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <PortfolioList
@@ -53,7 +55,6 @@ function ProductDesign(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <Advantages
@@ -63,13 +64,11 @@ function ProductDesign(props) {
           />
         </div>
       </section>
-
       {/*<section className='advantages'>*/}
       {/*    <div className='container'>*/}
       {/*        <Advantages data={homePageData?.contentSections[0]} isLoading={isLoadingAdvantages} countItem={4}/>*/}
       {/*    </div>*/}
       {/*</section>*/}
-
       <section className="developmentPage__box">
         <FormWithImage />
       </section>

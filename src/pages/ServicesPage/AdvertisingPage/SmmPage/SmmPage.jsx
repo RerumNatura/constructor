@@ -41,8 +41,11 @@ function SmmPage(props) {
 
   return (
     <div className="developmentPage__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"SMM продвижение"} />
-
       <section className="developmentPage__box">
         <div className="container">
           <BannerVideo
@@ -51,7 +54,6 @@ function SmmPage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <WorkProcess
@@ -61,7 +63,6 @@ function SmmPage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <Advantages
@@ -71,7 +72,6 @@ function SmmPage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <FormWithImage
           header={"Оставить заявку на продвижение"}

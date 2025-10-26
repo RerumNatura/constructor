@@ -64,6 +64,9 @@ ${values.agreement ? "✅ Согласие с лицензионным согл�
 
   return (
     <div className="licensePage__container">
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       {modalOpen && <ModalForm onClose={() => setIsModalOpen(false)} />}
 
       <BreadCrumbs text={"Лицензионное соглашение"} />

@@ -1,15 +1,16 @@
-import React from 'react';
+import React from "react";
 
-import FormVacancies from '../../components/VacanciesPage/FormVacancies/FormVacancies';
-import './FormVacansiesPage.css';
-
+import FormVacancies from "../../components/VacanciesPage/FormVacancies/FormVacancies";
+import "./FormVacansiesPage.css";
 
 function FormVacansiesPage(props) {
   return (
-
-    <div className='formVacanciesPage__container'>
-        <div className='container'>
-          <FormVacancies/>
+    <div className="formVacanciesPage__container">
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
+      <div className="container">
+        <FormVacancies />
       </div>
     </div>
   );

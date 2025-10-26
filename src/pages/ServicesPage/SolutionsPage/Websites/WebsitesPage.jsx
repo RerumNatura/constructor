@@ -41,12 +41,14 @@ function WebsitesPage(props) {
 
   return (
     <div className="developmentPage__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"Готовые сайты и интернет магазины"} />
-
       <section className="developmentPage__box">
         <BannerWebsites />
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <ListWebsites
@@ -57,7 +59,6 @@ function WebsitesPage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <Advantages
@@ -67,7 +68,6 @@ function WebsitesPage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <FormWithImage text={"Обсудить проект"} header={""} />
       </section>

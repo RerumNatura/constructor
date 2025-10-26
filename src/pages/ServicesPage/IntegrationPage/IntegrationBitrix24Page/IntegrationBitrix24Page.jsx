@@ -26,8 +26,11 @@ function IntegrationBitrix24Page(props) {
 
   return (
     <>
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"Bitrix24"} />
-
       <div className="developmentPage__container">
         <section className="developmentPage__box">
           <div className="container">

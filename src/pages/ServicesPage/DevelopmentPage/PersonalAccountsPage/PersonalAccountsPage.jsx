@@ -26,8 +26,11 @@ function PersonalAccountsPage(props) {
 
   return (
     <div className="developmentPage__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"Разработка личных кабинетов и СУП"} />
-
       <section className="developmentPage__box">
         <div className="container">
           <BannerVideo
@@ -36,7 +39,6 @@ function PersonalAccountsPage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <PortfolioList
@@ -51,7 +53,6 @@ function PersonalAccountsPage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <Advantages
@@ -63,7 +64,6 @@ function PersonalAccountsPage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <FormWithImage />
       </section>

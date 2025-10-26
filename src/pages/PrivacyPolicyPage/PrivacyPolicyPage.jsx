@@ -6,6 +6,9 @@ import "./PrivacyPolicyPage.css";
 function PrivacyPolicyPage(props) {
   return (
     <div className="privacyPolicyPage__container">
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"Политика конфиденциальности"} />
 
       <div className="container">

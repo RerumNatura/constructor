@@ -36,8 +36,11 @@ function OfficeEquipmentPage(props) {
 
   return (
     <div className="developmentPage__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"Офисная техника и комплектующие"} />
-
       <section className="developmentPage__box">
         <Banner
           BannerEquipmentImg={BannerEquipmentImg}
@@ -46,7 +49,6 @@ function OfficeEquipmentPage(props) {
           }
         />
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <List
@@ -55,13 +57,11 @@ function OfficeEquipmentPage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <Partners arr={officeEquipmentPartners?.officeEquipmentPartners} />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <Advantages
@@ -71,7 +71,6 @@ function OfficeEquipmentPage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <FormWithImage />
       </section>

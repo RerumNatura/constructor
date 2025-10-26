@@ -54,6 +54,9 @@ function HomePage(props) {
 
   return (
     <div className="home__container">
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <video className="bigVideo" width="100%" loop autoPlay muted>
         <source src={VideoBigContent} type="video/mp4" />
       </video>

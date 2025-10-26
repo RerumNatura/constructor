@@ -28,8 +28,11 @@ function WebsitePage(props) {
 
   return (
     <div className="developmentPage__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"Разработка сайтов"} />
-
       <section className="developmentPage__box">
         <div className="container">
           <BannerVideo
@@ -38,7 +41,6 @@ function WebsitePage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <PortfolioList
@@ -55,7 +57,6 @@ function WebsitePage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <Advantages
@@ -65,7 +66,6 @@ function WebsitePage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <FormWithImage />
       </section>

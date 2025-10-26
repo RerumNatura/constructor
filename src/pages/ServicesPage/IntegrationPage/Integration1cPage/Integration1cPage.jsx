@@ -27,8 +27,11 @@ function Integration1cPage(props) {
 
   return (
     <>
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"1C"} />
-
       <div className="developmentPage__container">
         <section className="developmentPage__box">
           <div className="container">

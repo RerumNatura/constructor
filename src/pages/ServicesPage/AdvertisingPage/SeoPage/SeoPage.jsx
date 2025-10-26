@@ -39,8 +39,11 @@ function SeoPage(props) {
 
   return (
     <div className="seo__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"SEO продвижение"} />
-
       <section className="developmentPage__box">
         <div className="container">
           <BannerVideo
@@ -49,7 +52,6 @@ function SeoPage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <WorkProcess
@@ -59,7 +61,6 @@ function SeoPage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <Advantages
@@ -69,7 +70,6 @@ function SeoPage(props) {
           />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <FormWithImage
           header={"Оставить заявку на продвижение"}

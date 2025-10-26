@@ -19,12 +19,14 @@ function ServerStorage(props) {
 
   return (
     <div className="developmentPage__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <BreadCrumbs text={"Сервер в аренду"} />
-
       <section className="developmentPage__box">
         <BannerSolutions />
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <DescriptionSolutuons>
@@ -88,13 +90,11 @@ function ServerStorage(props) {
           </DescriptionSolutuons>
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <RentSolutions rentSolutions={rentSolutions?.rentSolutions} />
         </div>
       </section>
-
       <section className="developmentPage__box">
         <div className="container">
           <InfoSolutions>
@@ -126,7 +126,6 @@ function ServerStorage(props) {
           </InfoSolutions>
         </div>
       </section>
-
       <section className="developmentPage__box">
         <FormWithImage />
       </section>

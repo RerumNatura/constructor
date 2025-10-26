@@ -7,6 +7,9 @@ import girl from "/images/portraits/girl1.jpg";
 function ContactsPage(props) {
   return (
     <div className="сontacts__container">
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <video className="bigVideo" width="100%" loop autoPlay muted>
         <source src={VideoBigContent} type="video/mp4" />
       </video>

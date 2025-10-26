@@ -23,16 +23,18 @@ function VacanciesPage(props) {
 
   return (
     <div className="vacancies__container">
+      {" "}
+      <title></title>
+      <meta name="description" content="" />
+      <meta name="keywords" content="" />
       <video className="bigVideo" width="100%" loop autoPlay muted>
         <source src={VideoBigContent} type="video/mp4" />
       </video>
-
       <section className="vacancies">
         <div className="container">
           <WorkingAtSofttechgroup vacancies={vacancies?.vacancies} />
         </div>
       </section>
-
       <section className="formVacancies">
         <FormVacancies />
       </section>
