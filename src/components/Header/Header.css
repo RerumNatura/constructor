@@ -45,7 +45,7 @@
 }
 
 .logo__image {
-  width: 103px;
+  width: 153px;
   height: auto;
 }
 
@@ -84,7 +84,7 @@
   bottom: 10px;
   width: 100%;
   height: 2px;
-  background-color: #FEDC5A;
+  background-color: #fedc5a;
 }
 
 .menu__item:last-child .menu__link {
@@ -99,7 +99,7 @@
 }
 
 .menu__link:hover {
-  color: #FEDC5A;
+  color: #fedc5a;
 }
 
 .menu__item:last-child .menu__link:hover {
@@ -109,16 +109,26 @@
 .menu__link--cta {
   background-color: transparent;
   color: #111111;
-  border: 2px solid #FEDC5A;
+  border: 2px solid #fedc5a;
   border-radius: 8px;
 }
 
 .menu__link--cta:hover {
-  background-color: #FEDC5A;
+  background-color: #fedc5a;
+  cursor: pointer;
 }
 
-nav > ul > li.menu__item > div > div > div > div > div > div > .menu-modal__item-title {
-  color: #FEDC5A;
+nav
+  > ul
+  > li.menu__item
+  > div
+  > div
+  > div
+  > div
+  > div
+  > div
+  > .menu-modal__item-title {
+  color: #fedc5a;
   margin-bottom: 15px;
 }
 
@@ -152,8 +162,7 @@ nav > ul > li.menu__item > div > div > div > div > div > div > .menu-modal__item
   }
 
   .logo__image {
-    width: 90px;
-    height: auto;
+    width: 120px;
   }
 
   .header__logo-box {
@@ -181,10 +190,8 @@ nav > ul > li.menu__item > div > div > div > div > div > div > .menu-modal__item
   }
 }
 
-
 /* Телефон */
 @media (max-width: 660px) {
-
   .header {
     min-height: 115px;
   }
@@ -358,5 +365,4 @@ nav > ul > li.menu__item > div > div > div > div > div > div > .menu-modal__item
   .menu-c__image {
     margin-right: 5px;
   }
-
 }

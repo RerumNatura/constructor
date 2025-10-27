@@ -1,23 +1,27 @@
-import React from 'react';
-import {Link} from 'react-router-dom';
-import './WriteToTheDirector.css';
+import React from "react";
+import { useFormModal } from "../../contexts/FormModalContext";
+import "./WriteToTheDirector.css";
 
 function WriteToTheDirector(props) {
-    return (
-        <div className='writeToTheDirector'>
-            <div className='container'>
-                <div className='writeToTheDirector__box'>
+  const { openDirectorModal } = useFormModal();
 
-                    <Link to="/director" className='writeToTheDirector__link'>
-                        Написать директору
-                    </Link>
-                    <button className='writeToTheDirector__btn'>
+  return (
+    <div className="writeToTheDirector">
+      <div className="container">
+        <div className="writeToTheDirector__box">
+          <button
+            onClick={openDirectorModal}
+            className="writeToTheDirector__link"
+          >
+            Написать директору
+          </button>
+          {/* <button className='writeToTheDirector__btn'>
                         RU
-                    </button>
-                </div>
-            </div>
+                    </button> */}
         </div>
-    );
+      </div>
+    </div>
+  );
 }
 
 export default WriteToTheDirector;

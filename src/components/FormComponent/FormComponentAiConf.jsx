@@ -107,7 +107,7 @@ ${values.agreement ? "✅ Согласие на обработку персон�
           <img src="/images/gif.jpg" alt="Подарок" className="form__gift-img" />
         </div>
       </div>
-      <div className="form__box">
+      <div className="form__aibox">
         <Formik
           initialValues={{
             name: "",
