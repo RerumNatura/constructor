@@ -31,7 +31,7 @@
 }
 
 .footer__box:first-child {
-  max-width: 202px;
+  max-width: 260px;
 }
 
 .footer__box:nth-child(2) {
@@ -72,13 +72,13 @@
 }
 
 .footer__title {
-  max-width: 202px;
+  max-width: 260px;
   font-style: normal;
   font-weight: 400;
   line-height: 110%;
   color: #000000;
   font-size: 14px;
-  white-space: nowrap;
+  white-space: normal;
   overflow: hidden;
   text-overflow: ellipsis;
 }
@@ -268,4 +268,7 @@
     order: 2;
     margin-bottom: 40px;
   }
+}
+.footer__price {
+  font-size: 14px;
 }

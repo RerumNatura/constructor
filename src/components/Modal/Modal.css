@@ -25,13 +25,15 @@
 }
 
 .modal-container {
-  width: 35%;
-  max-width: 35%;
+  width: 45%;
+  max-width: 600px;
   min-height: 268px;
   margin-left: 0;
   margin-right: 0;
-  background-color: #FFFFFF;
+  background-color: #ffffff;
   box-sizing: border-box;
+  border-radius: 16px;
+  overflow: hidden;
 }
 
 .modal__close-bth {
@@ -42,9 +44,10 @@
   border-style: none;
   background: none;
   padding: 0;
+  cursor: pointer;
 }
 
-.modal__content  {
+.modal__content {
   position: relative;
   display: flex;
   flex-direction: row;
@@ -100,7 +103,7 @@
 }
 
 .modal__item:hover .modal__item-link {
-  color: #FEDC5A;
+  color: #fedc5a;
 }
 
 .modal__item:hover .modal__item-link-img {
@@ -112,7 +115,7 @@
   font-weight: 500;
   font-size: 24px;
   line-height: 110%;
-  color: #CFCDCD;
+  color: #cfcdcd;
   margin: 0;
   margin-bottom: 15px;
 }
@@ -132,27 +135,24 @@
   font-weight: 400;
   font-size: 16px;
   line-height: 125%;
-  color: #FEDC5A;
+  color: #fedc5a;
 }
 
 /* Планшет */
 @media (max-width: 960px) {
-
   .modal-container {
-    width: 40%;
-    max-width: 40%;
+    width: 60%;
+    max-width: 60%;
     min-height: 268px;
     margin-left: 0;
     margin-right: 0;
-    background-color: #FFFFFF;
+    background-color: #ffffff;
     box-sizing: border-box;
   }
-  
 }
 
 /* Телефон */
 @media (max-width: 660px) {
-
   .modal-container {
     width: 90%;
     max-width: 90%;
@@ -173,6 +173,4 @@
   .modal__header {
     font-size: 20px;
   }
-
-
 }

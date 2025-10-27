@@ -3,11 +3,11 @@ import { useState, useEffect } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 
 import "./Tarrifs24.css";
-import { Link, useNavigate } from "react-router-dom";
+import { useFormModal } from "../../../contexts/FormModalContext";
 
 function Tarrifs24({ tarrifs }) {
   const [isMobile, setIsMobile] = useState(window.innerWidth <= 660);
-  const navigate = useNavigate();
+  const { openFormModal } = useFormModal();
   useEffect(() => {
     window.addEventListener("resize", () => {
       setIsMobile(window.innerWidth <= 660);
@@ -21,11 +21,11 @@ function Tarrifs24({ tarrifs }) {
           <div className="tarrifs__name">{item.name}</div>
           <div className="tarrifs__priceOld">
             {item.priceOld}
-            <span className="tarrifs__span"> руб / год</span>
+            <span className="tarrifs__span"> ₽ / мес</span>
           </div>
           <div className="tarrifs__price">
             {item.price}
-            <span className="tarrifs__span"> руб / год</span>
+            <span className="tarrifs__span"> ₽ / мес</span>
           </div>
           <div className="tarrifs__memory">
             {item.memory}
@@ -36,7 +36,7 @@ function Tarrifs24({ tarrifs }) {
             <span className="tarrifs__span"> пользователей</span>
           </div>
 
-          <button onClick={() => navigate("/form")} className="tarrifs__btn">
+          <button onClick={openFormModal} className="tarrifs__btn">
             Выбрать тариф
           </button>
         </div>
@@ -75,11 +75,11 @@ function Tarrifs24({ tarrifs }) {
             <div className="tarrifs__name">{item.name}</div>
             <div className="tarrifs__priceOld">
               {item.priceOld}
-              <span className="tarrifs__span"> руб / год</span>
+              <span className="tarrifs__span"> ₽ / мес</span>
             </div>
             <div className="tarrifs__price">
               {item.price}
-              <span className="tarrifs__span"> руб / год</span>
+              <span className="tarrifs__span"> ₽ / мес</span>
             </div>
             <div className="tarrifs__memory">
               {item.memory}
@@ -89,7 +89,9 @@ function Tarrifs24({ tarrifs }) {
               {item.users}
               <span className="tarrifs__span"> пользователей</span>
             </div>
-            <button className="tarrifs__btn">Выбрать тариф</button>
+            <button onClick={openFormModal} className="tarrifs__btn">
+              Выбрать тариф
+            </button>
           </div>
         </SwiperSlide>
       ))}
@@ -104,7 +106,7 @@ function Tarrifs24({ tarrifs }) {
           Выберите тариф, подходящий под потребности Вашего бизнеса
         </p>
         <a
-          href={"https://www.bitrix24.ru/?p=14739512"}
+          href={"https://www.bitrix24.ru/prices/"}
           className="tarrifs__text-underline"
         >
           Подробное <span className="tarrifs__text-bold">сравнение</span>{" "}

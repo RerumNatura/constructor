@@ -24,6 +24,7 @@ import Integration1сPage from "./pages/ServicesPage/IntegrationPage/Integration
 import IntegrationBitrix24Page from "./pages/ServicesPage/IntegrationPage/IntegrationBitrix24Page/IntegrationBitrix24Page";
 
 import ServerStoragePage from "./pages/ServicesPage/SolutionsPage/ServerStorage/ServerStorage";
+import HostingStoragePage from "./pages/ServicesPage/SolutionsPage/HostingStorage/HostingStorage";
 import WebsitesPage from "./pages/ServicesPage/SolutionsPage/Websites/WebsitesPage";
 
 import OfficeEquipmentPage from "./pages/ServicesPage/EquipmentPage/OfficeEquipmentPage/OfficeEquipmentPage";
@@ -48,12 +49,135 @@ import OpenVacanciesPage from "./pages/VacanciesPage/OpenVacanciesPage/OpenVacan
 import "./global.css";
 import { MainProvider } from "./providers/main/mainProvider.jsx";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import FormPage from "./pages/FormPage/FormPage.jsx";
 import AiConfPage from "./pages/AiConfPage/AiConfPage.jsx";
 
 import FormVacansiesPage from "./pages/FormVacansiesPage/FormVacansiesPage.jsx";
 import ServicesPage from "./pages/ServicesPage/ServicesPage.jsx";
-import WriteToTheDirectorPage from "./pages/WriteToTheDirector/WriteToTheDirector.jsx";
+import RequisitesPage from "./pages/RequisitesPage/RequisitesPage.jsx";
+import LicensePage from "./pages/LicensePage/LicensePage.jsx";
+
+import {
+  FormModalProvider,
+  useFormModal,
+} from "./contexts/FormModalContext.jsx";
+import FormModal from "./components/FormComponent/FormModal.jsx";
+import DirectorFormModal from "./components/FormComponent/DirectorFormModal.jsx";
+import CookieConsent from "./components/CookieConsent/CookieConsent.jsx";
+
+function AppContent() {
+  const {
+    isFormModalOpen,
+    isDirectorModalOpen,
+    closeFormModal,
+    closeDirectorModal,
+  } = useFormModal();
+
+  return (
+    <>
+      <ScrollToTop />
+      <WriteToTheDirector />
+      <FormModal
+        isOpen={isFormModalOpen}
+        onClose={closeFormModal}
+        showServices={true}
+      />
+      <DirectorFormModal
+        isOpen={isDirectorModalOpen}
+        onClose={closeDirectorModal}
+      />
+      <CookieConsent />
+      <MainProvider>
+        <main>
+          <Routes>
+            <Route path="/aiconf" element={<AiConfPage />} />
+            <Route path="/form-vacansies" element={<FormVacansiesPage />} />
+
+            <Route path="/" element={<HomePage />} />
+            <Route path="/about" element={<AboutPage />} />
+            <Route path="/contacts" element={<ContactsPage />} />
+            <Route path="/portfolio" element={<PortfolioPage />} />
+            <Route path="/portfolio/:slug" element={<ProjectPage />} />
+
+            <Route
+              path="/vacancies/open-vacancies"
+              element={<OpenVacanciesPage />}
+            />
+            <Route path="/vacancies" element={<VacanciesPage />} />
+
+            <Route path="/privacy_policy" element={<PrivacyPolicyPage />} />
+            <Route path="/user_agreement" element={<TermsofUsePage />} />
+            <Route path="/return_policy" element={<ReturnConditionsPage />} />
+            <Route path="/requisites" element={<RequisitesPage />} />
+            <Route path="/license" element={<LicensePage />} />
+            <Route path="/blog" element={<BlogPage />} />
+            <Route path="/blog/:id" element={<BlogItemPage />} />
+            <Route path="/services" element={<ServicesPage />} />
+
+            <Route
+              path="/services/integration/1c"
+              element={<Integration1сPage />}
+            />
+            <Route
+              path="/services/integration/bitrix24"
+              element={<IntegrationBitrix24Page />}
+            />
+
+            <Route
+              path="/services/solutions/server-storage-support"
+              element={<ServerStoragePage />}
+            />
+            <Route
+              path="/services/solutions/hosting"
+              element={<HostingStoragePage />}
+            />
+            <Route
+              path="/services/solutions/websites-online-stores"
+              element={<WebsitesPage />}
+            />
+
+            <Route
+              path="/services/equipment/office"
+              element={<OfficeEquipmentPage />}
+            />
+            <Route
+              path="/services/equipment/server"
+              element={<ServerEquitmentPage />}
+            />
+            <Route
+              path="/services/equipment/cash"
+              element={<CashEquipmentPage />}
+            />
+
+            <Route path="/services/design/web" element={<WebDesignPage />} />
+            <Route
+              path="/services/design/product"
+              element={<ProductDesign />}
+            />
+
+            <Route path="/services/advertising/seo" element={<SeoPage />} />
+            <Route path="/services/advertising/smm" element={<SmmPage />} />
+
+            <Route path="/services/development/app" element={<AppPage />} />
+            <Route
+              path="/services/development/personal-accounts"
+              element={<PersonalAccountsPage />}
+            />
+            <Route
+              path="/services/development/software"
+              element={<SoftwarePage />}
+            />
+            <Route
+              path="/services/development/website"
+              element={<WebsitePage />}
+            />
+
+            <Route path="/services/licenses" element={<LicensesPage />} />
+          </Routes>
+        </main>
+      </MainProvider>
+    </>
+  );
+}
 
 function App() {
   const queryClient = new QueryClient();
@@ -62,96 +186,9 @@ function App() {
     <Provider store={store}>
       <QueryClientProvider client={queryClient}>
         <BrowserRouter>
-          <ScrollToTop />
-          <WriteToTheDirector />
-          <MainProvider>
-            <main>
-              <Routes>
-                <Route path="/director" element={<WriteToTheDirectorPage />} />
-                <Route path="/form" element={<FormPage />} />
-                <Route path="/aiconf" element={<AiConfPage />} />
-                <Route path="/form-vacansies" element={<FormVacansiesPage />} />
-
-                <Route path="/" element={<HomePage />} />
-                <Route path="/about" element={<AboutPage />} />
-                <Route path="/contacts" element={<ContactsPage />} />
-                <Route path="/portfolio" element={<PortfolioPage />} />
-                <Route path="/portfolio/:slug" element={<ProjectPage />} />
-
-                <Route
-                  path="/vacancies/open-vacancies"
-                  element={<OpenVacanciesPage />}
-                />
-                <Route path="/vacancies" element={<VacanciesPage />} />
-
-                <Route path="/privacy_policy" element={<PrivacyPolicyPage />} />
-                <Route path="/user_agreement" element={<TermsofUsePage />} />
-                <Route path="/return" element={<ReturnConditionsPage />} />
-                <Route path="/blog" element={<BlogPage />} />
-                <Route path="/blog/:id" element={<BlogItemPage />} />
-                <Route path="/services" element={<ServicesPage />} />
-
-                <Route
-                  path="/services/integration/1c"
-                  element={<Integration1сPage />}
-                />
-                <Route
-                  path="/services/integration/bitrix24"
-                  element={<IntegrationBitrix24Page />}
-                />
-
-                <Route
-                  path="/services/solutions/server-storage-support"
-                  element={<ServerStoragePage />}
-                />
-                <Route
-                  path="/services/solutions/websites-online-stores"
-                  element={<WebsitesPage />}
-                />
-
-                <Route
-                  path="/services/equipment/office"
-                  element={<OfficeEquipmentPage />}
-                />
-                <Route
-                  path="/services/equipment/server"
-                  element={<ServerEquitmentPage />}
-                />
-                <Route
-                  path="/services/equipment/cash"
-                  element={<CashEquipmentPage />}
-                />
-
-                <Route
-                  path="/services/design/web"
-                  element={<WebDesignPage />}
-                />
-                <Route
-                  path="/services/design/product"
-                  element={<ProductDesign />}
-                />
-
-                <Route path="/services/advertising/seo" element={<SeoPage />} />
-                <Route path="/services/advertising/smm" element={<SmmPage />} />
-
-                <Route path="/services/development/app" element={<AppPage />} />
-                <Route
-                  path="/services/development/personal-accounts"
-                  element={<PersonalAccountsPage />}
-                />
-                <Route
-                  path="/services/development/software"
-                  element={<SoftwarePage />}
-                />
-                <Route
-                  path="/services/development/website"
-                  element={<WebsitePage />}
-                />
-
-                <Route path="/services/licenses" element={<LicensesPage />} />
-              </Routes>
-            </main>
-          </MainProvider>
+          <FormModalProvider>
+            <AppContent />
+          </FormModalProvider>
         </BrowserRouter>
       </QueryClientProvider>
     </Provider>

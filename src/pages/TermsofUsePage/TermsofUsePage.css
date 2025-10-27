@@ -7,11 +7,6 @@
   margin-bottom: 96px;
 }
 
-.termsofUsePage__box {
-  padding-bottom: 64px;
-  border-bottom: 1px solid #8a8a8a;
-}
-
 .termsofUsePage__header {
   font-style: normal;
   font-weight: 500;
@@ -57,7 +52,6 @@
 }
 
 @media (max-width: 660px) {
-
   .termsofUsePage__container {
     padding-top: 0;
   }
@@ -73,7 +67,4 @@
   .termsofUsePage__text {
     font-size: 16px;
   }
-
 }
-
-

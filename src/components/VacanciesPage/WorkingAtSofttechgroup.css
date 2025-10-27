@@ -1,13 +1,13 @@
-.workingAtCygenic__box {
+.workingAtSofttechgroup__box {
   padding-bottom: 48px;
   border-bottom: 1px solid #8a8a8a;
 }
 
-.workingAtCygenic__container {
+.workingAtSofttechgroup__container {
   width: 80%;
 }
 
-.workingAtCygenic__header {
+.workingAtSofttechgroup__header {
   font-style: normal;
   font-weight: 500;
   font-size: 72px;
@@ -17,7 +17,7 @@
   margin-bottom: 32px;
 }
 
-.workingAtCygenic__title {
+.workingAtSofttechgroup__title {
   font-style: normal;
   font-weight: 500;
   font-size: 24px;
@@ -27,7 +27,7 @@
   margin-bottom: 12px;
 }
 
-.workingAtCygenic__text {
+.workingAtSofttechgroup__text {
   width: 70%;
   font-style: normal;
   font-weight: 400;
@@ -49,9 +49,6 @@
   border-bottom: 1px solid #8a8a8a;
   margin-bottom: 0;
 }
-
-
-
 
 .vacancy__name {
   font-style: normal;
@@ -88,66 +85,62 @@
   color: #000000;
 }
 
-
 @media (max-width: 960px) {
-  .workingAtCygenic__container {
+  .workingAtSofttechgroup__container {
     width: 100%;
   }
 
-  .workingAtCygenic__box {
+  .workingAtSofttechgroup__box {
     width: 100%;
   }
 
-  .workingAtCygenic__header {
+  .workingAtSofttechgroup__header {
     font-size: 48px;
   }
 
-  .workingAtCygenic__title {
+  .workingAtSofttechgroup__title {
     font-size: 20px;
   }
 
-  .workingAtCygenic__text {
+  .workingAtSofttechgroup__text {
     font-size: 14px;
     width: 100%;
   }
-
 }
 
 @media (max-width: 660px) {
-  .workingAtCygenic__container {
+  .workingAtSofttechgroup__container {
     width: 100%;
   }
 
-  .workingAtCygenic__box {
+  .workingAtSofttechgroup__box {
     width: 100%;
   }
 
-  .workingAtCygenic__header {
+  .workingAtSofttechgroup__header {
     font-size: 32px;
   }
 
-  .workingAtCygenic__title {
+  .workingAtSofttechgroup__title {
     font-size: 20px;
   }
 
-  .workingAtCygenic__text {
+  .workingAtSofttechgroup__text {
     font-size: 14px;
     width: 100%;
   }
 }
 
-
-.workingAtCygenic__link {
+.workingAtSofttechgroup__link {
   text-decoration: none;
   padding: 16px 32px;
   font-weight: 500;
   background-color: transparent;
   color: #111111;
-  border: 2px solid #FEDC5A;
+  border: 2px solid #fedc5a;
   border-radius: 8px;
 }
 
-.workingAtCygenic__link:hover {
-  background-color: #FEDC5A;
+.workingAtSofttechgroup__link:hover {
+  background-color: #fedc5a;
 }
-
