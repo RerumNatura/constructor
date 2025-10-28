@@ -1,7 +1,7 @@
 import axios from "axios";
 
 export const axiosInstance = async (url, params) => {
-  const baseUrl = "https://admin.softtechgroup.ru";
+  const baseUrl = import.meta.env.VITE_API_URL;
 
   const query = `/api/${url}?${params}`;
 
