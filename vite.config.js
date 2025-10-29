@@ -25,6 +25,7 @@ export default defineConfig({
       "admin.софттекгрупп.рф",
       "admin.softtechgroup.ru",
       "xn--c1adpoiafdkapf.xn--p1ai",
+      "softteck.konan.tw1.ru",
     ],
   },
   preview: {
@@ -37,6 +38,7 @@ export default defineConfig({
       "admin.софттекгрупп.рф",
       "admin.softtechgroup.ru",
       "xn--c1adpoiafdkapf.xn--p1ai",
+      "softteck.konan.tw1.ru",
     ],
   },
   assetsInclude: [
