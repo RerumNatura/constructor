@@ -63,7 +63,7 @@ function HomePage(props) {
         name="keywords"
         content="автоматизация бизнеса, СофтТек, софт, разработка ПО, внедрение, офисное оборудование, торговое оборудование, IT-решения, поддержка 24/7"
       />
-      <video className="bigVideo" width="100%" loop autoPlay muted>
+      <video className="bigVideo" width="100%" loop autoPlay muted playsInline>
         <source src={VideoBigContent} type="video/mp4" />
       </video>
 

@@ -13,7 +13,7 @@ function Contacts(props) {
         <div className="contacts__content-box">
           <p className="contacts__title">Принимаем звонки</p>
           <Link className="contacts__content" to="tel:88001018321">
-            8 (800) 10-18-321
+            8 (800) 10-18-321 - для звонков по РФ
           </Link>
         </div>
         <div className="contacts__content-box">

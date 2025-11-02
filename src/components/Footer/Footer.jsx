@@ -6,6 +6,7 @@ import Modal from "@/components/Modal/Modal";
 import ModalServices from "@/components/ModalServices/ModalServices";
 import cIcon from "@/assets/icons/c.svg";
 import "./Footer.css";
+import "../FormComponent/FormModal.css";
 import { Link } from "react-router-dom";
 
 export const Footer = ({ data1 }) => {
@@ -184,7 +185,13 @@ export const Footer = ({ data1 }) => {
       </div>
       {isCallOpen && (
         <Modal closeModal={() => setIsCallOpen(false)}>
-          <FormComponent header="Оставьте заявку" showServices={true} />
+          <div className="formModal__content">
+            <FormComponent
+              header="Оставьте заявку"
+              showServices={true}
+              onFormSubmit={() => setIsCallOpen(false)}
+            />
+          </div>
         </Modal>
       )}
     </div>

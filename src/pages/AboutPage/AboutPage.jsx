@@ -62,7 +62,14 @@ function AboutPage(props) {
 
       {isLoading ? (
         <>
-          <video className="bigVideo" width="100%" loop autoPlay muted>
+          <video
+            className="bigVideo"
+            width="100%"
+            loop
+            autoPlay
+            muted
+            playsInline
+          >
             <source src={VideoBigContent} type="video/mp4" />
           </video>
           <div className={"about__skeleton"}>

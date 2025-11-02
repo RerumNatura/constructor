@@ -17,7 +17,14 @@ function PortfolioPage(props) {
         content="разработка проектов, портфолио, консультации, услуги, СофтТек, заявка, реализация задач, бизнес-консультация"
       />
       <div className="container">
-        <video className="bigVideo" width="100%" loop autoPlay muted>
+        <video
+          className="bigVideo"
+          width="100%"
+          loop
+          autoPlay
+          muted
+          playsInline
+        >
           <source src={VideoBigContent} type="video/mp4" />
         </video>
 

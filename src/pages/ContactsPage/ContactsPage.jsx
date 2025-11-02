@@ -16,7 +16,7 @@ function ContactsPage(props) {
         name="keywords"
         content="трудоустройство, работа, стажировка, вакансии, СофтТек, HR, бухгалтерия, резюме"
       />
-      <video className="bigVideo" width="100%" loop autoPlay muted>
+      <video className="bigVideo" width="100%" loop autoPlay muted playsInline>
         <source src={VideoBigContent} type="video/mp4" />
       </video>
 
