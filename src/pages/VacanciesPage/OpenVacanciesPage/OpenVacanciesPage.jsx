@@ -34,7 +34,7 @@ function OpenVacanciesPage(props) {
         content="работа, СофтТек, вакансии, it, команда, разработка, зарплата, карьера, стажировка"
       />
       <BreadCrumbs text={"Открытые вакансии"} />
-      <video className="bigVideo" width="100%" loop autoPlay muted>
+      <video className="bigVideo" width="100%" loop autoPlay muted playsInline>
         <source src={VideoBigContent} type="video/mp4" />
       </video>
       <section className="vacancies">

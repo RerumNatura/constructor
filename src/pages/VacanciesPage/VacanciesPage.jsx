@@ -33,7 +33,7 @@ function VacanciesPage(props) {
         name="keywords"
         content="работа, СофтТек, вакансии, it, команда, разработка, зарплата, карьера, стажировка"
       />
-      <video className="bigVideo" width="100%" loop autoPlay muted>
+      <video className="bigVideo" width="100%" loop autoPlay muted playsInline>
         <source src={VideoBigContent} type="video/mp4" />
       </video>
       <section className="vacancies">
