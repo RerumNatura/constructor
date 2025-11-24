@@ -19,7 +19,10 @@ function ProductDesign(props) {
   } = useQuery({
     queryKey: ["projects", "design"],
     queryFn: () =>
-      axiosInstance("projects", `populate=*&[filters][services][slug]=design`),
+      axiosInstance(
+        "projects",
+        `populate=all&[filters][services][slug]=design`
+      ),
   });
 
   const {

@@ -1,9 +1,8 @@
-import React, { useState, useEffect } from 'react';
-import {Link} from 'react-router-dom';
+import React, { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 
-import ArroDownIcon from '@/assets/icons/arrow-down.svg';
-import './WhatCanWeDo.css';
-
+import ArroDownIcon from "@/assets/icons/arrow-down.svg";
+import "./WhatCanWeDo.css";
 
 function WhatCanWeDo({ menu }) {
   if (!menu?.length) return null;
@@ -12,7 +11,7 @@ function WhatCanWeDo({ menu }) {
     new Array(menu?.length).fill(false)
   );
   const [windowWidth, setWindowWidth] = useState(
-    typeof window !== 'undefined' ? window.innerWidth : 0
+    typeof window !== "undefined" ? window.innerWidth : 0
   );
   const [activeItem, setActiveItem] = useState(null);
 
@@ -34,8 +33,8 @@ function WhatCanWeDo({ menu }) {
       setWindowWidth(window.innerWidth);
     };
 
-    window.addEventListener('resize', handleResize);
-    return () => window.removeEventListener('resize', handleResize);
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
   }, []);
 
   useEffect(() => {
@@ -54,14 +53,14 @@ function WhatCanWeDo({ menu }) {
       >
         <p
           className={`menu-modal__item-title ${
-            activeItem === index ? 'active' : ''
+            activeItem === index ? "active" : ""
           }`}
         >
-          {item.attributes.name}
+          {item.name}
         </p>
         <img
           className={`menu-modal__item-title-icon ${
-            activeItem === index ? 'rotated' : ''
+            activeItem === index ? "rotated" : ""
           }`}
           src={ArroDownIcon.src}
           alt=""
@@ -69,7 +68,7 @@ function WhatCanWeDo({ menu }) {
       </div>
       {(windowWidth > 660 || activeMenu[index]) && (
         <div className="menu-modal__item-box">
-          {item.attributes.serviceSub.map((subItem, j) => (
+          {item.serviceSub.map((subItem, j) => (
             <Link
               className="menu-modal__item-link"
               key={`${index}-${j}`}
