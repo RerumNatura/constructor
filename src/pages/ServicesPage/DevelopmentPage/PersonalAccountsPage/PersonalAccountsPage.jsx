@@ -16,7 +16,7 @@ function PersonalAccountsPage(props) {
     data: portfolioList,
   } = useQuery({
     queryKey: ["projects", "design"],
-    queryFn: () => axiosInstance("projects", `populate=*`),
+    queryFn: () => axiosInstance("projects", `populate=all`),
   });
   const {
     data: advantagesPersonalAccounts,

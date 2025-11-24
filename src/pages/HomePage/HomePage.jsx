@@ -24,10 +24,10 @@ function HomePage(props) {
     data: homePage,
   } = useQuery({
     queryKey: ["homePage"],
-    queryFn: () => axiosInstance("pages/1", `populate=deep`),
+    queryFn: () => axiosInstance("pages/1", `populate=all`),
   });
 
-  const homePageData = homePage?.data.attributes;
+  const homePageData = homePage;
 
   const { data } = useGetMenuQuery();
 

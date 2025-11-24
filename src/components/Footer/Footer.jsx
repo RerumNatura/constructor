@@ -92,7 +92,7 @@ export const Footer = ({ data1 }) => {
           <div className="footer__box" id="item1">
             <Link className="footer__link" to="/">
               <img
-                src={data1?.logo.img.data.attributes.url}
+                src={import.meta.env.VITE_API_URL + data1?.logo.img.url}
                 alt="Логотип"
                 className="footer__logo"
               />

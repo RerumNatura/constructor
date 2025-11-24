@@ -16,17 +16,18 @@ function AboutPage(props) {
     data: aboutPage,
   } = useQuery({
     queryKey: ["aboutPage"],
-    queryFn: () => axiosInstance("pages/2", `populate=deep`),
+    queryFn: () => axiosInstance("pages", `populate=all`),
   });
 
-  const aboutPageData = aboutPage?.data.attributes;
+  const aboutPageData = aboutPage?.data[1];
 
   const { data: serviceMenu } = useQuery({
     queryKey: ["serviceMenu"],
-    queryFn: () => axiosInstance("services", "populate=*"),
+    queryFn: () => axiosInstance("services", "populate=all"),
   });
 
   const serviceMenuData = serviceMenu?.data;
+
   let numberCircles;
 
   if (window.innerWidth <= 440) {
