@@ -25,7 +25,7 @@ const Header = ({ data1 }) => {
   const { openFormModal } = useFormModal();
   const { data: serviceMenu } = useQuery({
     queryKey: ["serviceMenu"],
-    queryFn: () => axiosInstance("services", "populate=*"),
+    queryFn: () => axiosInstance("services", "populate=all"),
   });
   const serviceMenuData = serviceMenu?.data;
 
@@ -90,7 +90,7 @@ const Header = ({ data1 }) => {
             <div className="header__logo-box">
               <Link to="/" className="logo">
                 <img
-                  src={data1?.logo.img.data.attributes.url}
+                  src={import.meta.env.VITE_API_URL + data1?.logo.img.url}
                   alt="logo icon"
                   className="logo__image"
                 />
@@ -150,22 +150,20 @@ const Header = ({ data1 }) => {
                                   onClick={handleModalClose}
                                 >
                                   <a className="menu-modal__item-title">
-                                    {item.attributes.name}
+                                    {item.name}
                                   </a>
                                   <div className="menu-modal__item-box">
-                                    {item?.attributes.serviceSub.map(
-                                      (subItem, j) => {
-                                        return (
-                                          <Link
-                                            className="menu-modal__item-link"
-                                            key={j}
-                                            to={subItem.link}
-                                          >
-                                            {subItem.title}
-                                          </Link>
-                                        );
-                                      }
-                                    )}
+                                    {item?.serviceSub.map((subItem, j) => {
+                                      return (
+                                        <Link
+                                          className="menu-modal__item-link"
+                                          key={j}
+                                          to={subItem.link}
+                                        >
+                                          {subItem.title}
+                                        </Link>
+                                      );
+                                    })}
                                   </div>
                                 </div>
                               );

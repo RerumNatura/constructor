@@ -15,7 +15,7 @@ function ProjectPage(props) {
   } = useQuery({
     queryKey: ["project", slug],
     queryFn: () =>
-      axiosInstance("projects", `populate=deep&[filters][slug]=${slug}`),
+      axiosInstance("projects", `populate=all&[filters][slug]=${slug}`),
   });
 
   return (
@@ -32,7 +32,7 @@ function ProjectPage(props) {
       {isLoading ? (
         <div className={"projectPage__skeleton"}></div>
       ) : (
-        <ProjectComponent project={portfolioList?.data[0].attributes} />
+        <ProjectComponent project={portfolioList?.data[0]} />
       )}
     </>
   );
