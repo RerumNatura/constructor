@@ -1,47 +1,51 @@
 import React from "react";
-import TaskComponent from './Task/Task';
-import SolutionComponent from './Solution/Solution';
-import ResultComponent from './Result/Result';
-import TechnologiesComponent from './Technologies/Technologies';
-import DiscussComponent from './Discuss/Discuss';
+import TaskComponent from "./Task/Task";
+import SolutionComponent from "./Solution/Solution";
+import ResultComponent from "./Result/Result";
+import TechnologiesComponent from "./Technologies/Technologies";
+import DiscussComponent from "./Discuss/Discuss";
 
-import BannerComponent from './BannerProject/BannerProject';
+import BannerComponent from "./BannerProject/BannerProject";
 
+import "./Project.css";
 
-import './Project.css';
+function Project({ project }) {
+  return (
+    <div className="project__container">
+      <section className="project__banner">
+        <BannerComponent project={project} />
+      </section>
 
+      {project?.task && (
+        <section className="project__task">
+          <TaskComponent project={project} />
+        </section>
+      )}
 
-function Project({project}) {
+      {/*   {project?.result && (
+        <section className="project__solution">
+          <SolutionComponent
+            project={project}
+            arrImgPortfolioSolution={arrImgPortfolioSolution}
+          />
+        </section>
+      )} */}
 
-    return (
-        <div className='project__container'>
+      {project?.result && (
+        <section className="project__result">
+          <ResultComponent project={project} />
+        </section>
+      )}
 
-            <section className='project__banner'>
-                <BannerComponent project={project}/>
-            </section>
+      <section className="project__technologies">
+        <TechnologiesComponent project={project} />
+      </section>
 
-            {project?.task && <section className='project__task'>
-                <TaskComponent project={project}/>
-            </section>}
-
-            {/*  {project?.result && <section className='project__solution'>*/}
-            {/*  <SolutionComponent project={project} arrImgPortfolioSolution={arrImgPortfolioSolution}/>*/}
-            {/*</section>}*/}
-
-            {project?.result && <section className='project__result'>
-                <ResultComponent project={project}/>
-            </section>}
-
-            <section className='project__technologies'>
-                <TechnologiesComponent project={project}/>
-            </section>
-
-            <section className='project__discuss'>
-                <DiscussComponent project={project}/>
-            </section>
-
-        </div>
-    );
+      <section className="project__discuss">
+        <DiscussComponent project={project} />
+      </section>
+    </div>
+  );
 }
 
 export default Project;
