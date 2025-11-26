@@ -16,10 +16,14 @@ function Result({ project }) {
 
             <div className="result__img-box">
               <div className="result__img-container-2-row">
-                {project?.galleryResult.data &&
-                  project?.galleryResult.data.map((item, index) => (
+                {project?.galleryResult &&
+                  project?.galleryResult?.map((item, index) => (
                     <div className="project__img-box" key={index}>
-                      <img className="project__img" src={item.url} alt="" />
+                      <img
+                        className="project__img"
+                        src={import.meta.env.VITE_API_URL + item.url}
+                        alt=""
+                      />
                     </div>
                   ))}
               </div>
