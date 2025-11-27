@@ -22,14 +22,11 @@ function Project({ project }) {
         </section>
       )}
 
-      {/*   {project?.result && (
+      {(project?.decision || project?.decisionCard?.length > 0) && (
         <section className="project__solution">
-          <SolutionComponent
-            project={project}
-            arrImgPortfolioSolution={arrImgPortfolioSolution}
-          />
+          <SolutionComponent project={project} />
         </section>
-      )} */}
+      )}
 
       {project?.result && (
         <section className="project__result">
