@@ -16,6 +16,13 @@
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.solution__card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
 }
 
 .solution__card-img-box {
@@ -28,6 +35,11 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.solution__card:hover .solution__card-img {
+  transform: scale(1.05);
 }
 
 .solution__card-content {
@@ -43,6 +55,11 @@
   line-height: 1.4;
   color: #1a1a1a;
   margin: 0;
+  transition: color 0.2s ease;
+}
+
+.solution__card:hover .solution__card-title {
+  color: #000000;
 }
 
 .solution__card-description {
@@ -53,19 +70,34 @@
 }
 
 .solution__card-link {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   margin-top: auto;
   padding-top: 12px;
   font-size: 14px;
   font-weight: 500;
-  color: #1677ff;
+  color: #1a1a1a;
   text-decoration: none;
-  transition: color 0.2s ease;
+  transition: color 0.2s ease, gap 0.2s ease;
+}
+
+.solution__card-link::after {
+  content: '→';
+  transition: transform 0.2s ease;
+}
+
+.solution__card:hover .solution__card-link {
+  color: #fedc5a;
+  gap: 10px;
+}
+
+.solution__card:hover .solution__card-link::after {
+  transform: translateX(4px);
 }
 
 .solution__card-link:hover {
-  color: #0958d9;
-  text-decoration: underline;
+  color: #fedc5a;
 }
 
 @media (max-width: 768px) {
@@ -83,5 +115,9 @@
 
   .solution__box {
     padding-bottom: 48px;
+  }
+
+  .solution__card:hover {
+    transform: translateY(-4px);
   }
 }
