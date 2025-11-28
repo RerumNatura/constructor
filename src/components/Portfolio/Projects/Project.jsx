@@ -34,9 +34,11 @@ function Project({ project }) {
         </section>
       )}
 
-      <section className="project__technologies">
-        <TechnologiesComponent project={project} />
-      </section>
+      {project?.teches.length > 0 && (
+        <section className="project__technologies">
+          <TechnologiesComponent project={project} />
+        </section>
+      )}
 
       <section className="project__discuss">
         <DiscussComponent project={project} />
