@@ -13,18 +13,29 @@ export const useFormModal = () => {
 export const FormModalProvider = ({ children }) => {
   const [isFormModalOpen, setIsFormModalOpen] = useState(false);
   const [isDirectorModalOpen, setIsDirectorModalOpen] = useState(false);
+  const [preselectedService, setPreselectedService] = useState(null);
 
   const openFormModal = () => setIsFormModalOpen(true);
-  const closeFormModal = () => setIsFormModalOpen(false);
+  const closeFormModal = () => {
+    setIsFormModalOpen(false);
+    setPreselectedService(null);
+  };
 
-  const openDirectorModal = () => setIsDirectorModalOpen(true);
-  const closeDirectorModal = () => setIsDirectorModalOpen(false);
+  const openDirectorModal = (serviceValue = null) => {
+    setPreselectedService(serviceValue);
+    setIsDirectorModalOpen(true);
+  };
+  const closeDirectorModal = () => {
+    setIsDirectorModalOpen(false);
+    setPreselectedService(null);
+  };
 
   return (
     <FormModalContext.Provider
       value={{
         isFormModalOpen,
         isDirectorModalOpen,
+        preselectedService,
         openFormModal,
         closeFormModal,
         openDirectorModal,

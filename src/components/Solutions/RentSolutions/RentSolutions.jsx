@@ -1,11 +1,17 @@
 import React, { useState, useEffect } from "react";
+import { useFormModal } from "../../../contexts/FormModalContext";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 
 import "./RentSolutions.css";
 
-function rentSolutions({ rentSolutions, title = "Сервер в аренду" }) {
+function rentSolutions({
+  rentSolutions,
+  title = "Сервер в аренду",
+  serviceValue = null,
+}) {
   const [isMobile, setIsMobile] = useState(window.innerWidth <= 960);
+  const { openDirectorModal } = useFormModal();
 
   useEffect(() => {
     window.addEventListener("resize", () => {
@@ -53,7 +59,12 @@ function rentSolutions({ rentSolutions, title = "Сервер в аренду" }
             })}
           </div>
 
-          <button className="rentSolutions__btn">Выбрать тариф</button>
+          <button
+            className="rentSolutions__btn"
+            onClick={() => openDirectorModal(serviceValue)}
+          >
+            Выбрать тариф
+          </button>
         </div>
       ))}
       <p className="rentSolutions__sale">
@@ -131,7 +142,12 @@ function rentSolutions({ rentSolutions, title = "Сервер в аренду" }
                 })}
               </div>
 
-              <button className="rentSolutions__btn">Выбрать тариф</button>
+              <button
+                className="rentSolutions__btn"
+                onClick={() => openDirectorModal(serviceValue)}
+              >
+                Выбрать тариф
+              </button>
             </div>
           </SwiperSlide>
         ))}

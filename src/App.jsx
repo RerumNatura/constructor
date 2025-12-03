@@ -68,6 +68,7 @@ function AppContent() {
   const {
     isFormModalOpen,
     isDirectorModalOpen,
+    preselectedService,
     closeFormModal,
     closeDirectorModal,
   } = useFormModal();
@@ -84,6 +85,7 @@ function AppContent() {
       <DirectorFormModal
         isOpen={isDirectorModalOpen}
         onClose={closeDirectorModal}
+        preselectedService={preselectedService}
       />
       <CookieConsent />
       <MainProvider>

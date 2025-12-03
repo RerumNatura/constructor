@@ -8,7 +8,13 @@ import MultiSelect from "./MultiSelect";
 
 import "./FormComponent.css";
 
-function FormComponent({ header, text, onFormSubmit, showServices = false }) {
+function FormComponent({
+  header,
+  text,
+  onFormSubmit,
+  showServices = false,
+  preselectedService = null,
+}) {
   const [chatId, setChatId] = useState("-1001820850326");
   const [modalOpen, setIsModalOpen] = useState(false);
 
@@ -141,10 +147,15 @@ ${values.agreement ? "✅ Согласие на обработку персон�
             name: "",
             phone: "",
             agreement: false,
-            selectedServices: showServices ? [] : undefined,
+            selectedServices: showServices
+              ? preselectedService
+                ? [preselectedService]
+                : []
+              : undefined,
           }}
           validationSchema={validationSchema}
           onSubmit={handleSubmit}
+          enableReinitialize={true}
         >
           {({ isSubmitting }) => (
             <Form className="form__form">

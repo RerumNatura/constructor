@@ -3,7 +3,7 @@ import Modal from "../Modal/Modal";
 import FormComponent from "./FormComponent";
 import "./FormModal.css";
 
-function DirectorFormModal({ isOpen, onClose }) {
+function DirectorFormModal({ isOpen, onClose, preselectedService = null }) {
   if (!isOpen) return null;
 
   return (
@@ -13,6 +13,7 @@ function DirectorFormModal({ isOpen, onClose }) {
           header="Написать директору"
           onFormSubmit={onClose}
           showServices={true}
+          preselectedService={preselectedService}
         />
       </div>
     </Modal>
