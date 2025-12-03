@@ -98,7 +98,10 @@ function ServerStorage(props) {
       </section>
       <section className="developmentPage__box">
         <div className="container">
-          <RentSolutions rentSolutions={rentSolutions?.rentSolutions} />
+          <RentSolutions
+            rentSolutions={rentSolutions?.rentSolutions}
+            serviceValue="serverRent"
+          />
         </div>
       </section>
       <section className="developmentPage__box">
