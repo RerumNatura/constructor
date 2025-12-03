@@ -3,16 +3,22 @@ import Modal from "../Modal/Modal";
 import FormComponent from "./FormComponent";
 import "./FormModal.css";
 
-function DirectorFormModal({ isOpen, onClose }) {
+function DirectorFormModal({
+  isOpen,
+  onClose,
+  preselectedService = null,
+  header = "Написать директору",
+}) {
   if (!isOpen) return null;
 
   return (
     <Modal closeModal={onClose}>
       <div className="formModal__content">
         <FormComponent
-          header="Написать директору"
+          header={header}
           onFormSubmit={onClose}
           showServices={true}
+          preselectedService={preselectedService}
         />
       </div>
     </Modal>

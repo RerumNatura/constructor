@@ -5,9 +5,9 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "./Tarrifs24.css";
 import { useFormModal } from "../../../contexts/FormModalContext";
 
-function Tarrifs24({ tarrifs }) {
+function Tarrifs24({ tarrifs, serviceValue = null }) {
   const [isMobile, setIsMobile] = useState(window.innerWidth <= 660);
-  const { openFormModal } = useFormModal();
+  const { openDirectorModal } = useFormModal();
   useEffect(() => {
     window.addEventListener("resize", () => {
       setIsMobile(window.innerWidth <= 660);
@@ -36,7 +36,10 @@ function Tarrifs24({ tarrifs }) {
             <span className="tarrifs__span"> пользователей</span>
           </div>
 
-          <button onClick={openFormModal} className="tarrifs__btn">
+          <button
+            onClick={() => openDirectorModal(serviceValue, "Оставьте заявку")}
+            className="tarrifs__btn"
+          >
             Выбрать тариф
           </button>
         </div>
@@ -89,7 +92,10 @@ function Tarrifs24({ tarrifs }) {
               {item.users}
               <span className="tarrifs__span"> пользователей</span>
             </div>
-            <button onClick={openFormModal} className="tarrifs__btn">
+            <button
+              onClick={() => openDirectorModal(serviceValue, "Оставьте заявку")}
+              className="tarrifs__btn"
+            >
               Выбрать тариф
             </button>
           </div>
