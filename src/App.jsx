@@ -69,6 +69,7 @@ function AppContent() {
     isFormModalOpen,
     isDirectorModalOpen,
     preselectedService,
+    modalHeader,
     closeFormModal,
     closeDirectorModal,
   } = useFormModal();
@@ -86,6 +87,7 @@ function AppContent() {
         isOpen={isDirectorModalOpen}
         onClose={closeDirectorModal}
         preselectedService={preselectedService}
+        header={modalHeader}
       />
       <CookieConsent />
       <MainProvider>

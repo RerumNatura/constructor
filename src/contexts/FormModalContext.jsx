@@ -14,6 +14,7 @@ export const FormModalProvider = ({ children }) => {
   const [isFormModalOpen, setIsFormModalOpen] = useState(false);
   const [isDirectorModalOpen, setIsDirectorModalOpen] = useState(false);
   const [preselectedService, setPreselectedService] = useState(null);
+  const [modalHeader, setModalHeader] = useState("Написать директору");
 
   const openFormModal = () => setIsFormModalOpen(true);
   const closeFormModal = () => {
@@ -21,13 +22,18 @@ export const FormModalProvider = ({ children }) => {
     setPreselectedService(null);
   };
 
-  const openDirectorModal = (serviceValue = null) => {
+  const openDirectorModal = (
+    serviceValue = null,
+    header = "Написать директору"
+  ) => {
     setPreselectedService(serviceValue);
+    setModalHeader(header);
     setIsDirectorModalOpen(true);
   };
   const closeDirectorModal = () => {
     setIsDirectorModalOpen(false);
     setPreselectedService(null);
+    setModalHeader("Написать директору");
   };
 
   return (
@@ -36,6 +42,7 @@ export const FormModalProvider = ({ children }) => {
         isFormModalOpen,
         isDirectorModalOpen,
         preselectedService,
+        modalHeader,
         openFormModal,
         closeFormModal,
         openDirectorModal,

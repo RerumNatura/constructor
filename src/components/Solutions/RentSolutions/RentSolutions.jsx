@@ -61,7 +61,7 @@ function rentSolutions({
 
           <button
             className="rentSolutions__btn"
-            onClick={() => openDirectorModal(serviceValue)}
+            onClick={() => openDirectorModal(serviceValue, "Оставьте заявку")}
           >
             Выбрать тариф
           </button>

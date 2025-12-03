@@ -101,6 +101,7 @@ function HostingStorage(props) {
           <RentSolutions
             rentSolutions={hostingSolutions?.hostingSolutions}
             title="Хостинг в аренду"
+            serviceValue="hostingRent"
           />
         </div>
       </section>
