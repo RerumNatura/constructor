@@ -70,9 +70,7 @@
 }
 
 
-/* -------------------------------------------------
-   Адаптивные брейкпоинты
-------------------------------------------------- */
+
 @media (max-width: 960px) {
   .banner__header {
     font-size: 48px;
@@ -84,12 +82,12 @@
   }
 
   .banner__box {
-    flex-basis: 100%;          /* на мобильных 100 % */
+    flex-basis: 100%;          
     max-width: 100%;
+
   }
 }
 
-/* На самых узких экранах (≤ 660px) делаем колонку и центрируем */
 @media (max-width: 660px) {
   .banner__container {
     flex-direction: column;
@@ -99,12 +97,12 @@
 
   .banner__box {
     width: 100%;
-    text-align: center;       /* центрируем заголовок и подзаголовок */
+    text-align: center;      
   }
 
   .banner__header,
   .banner__sub-header {
-    text-align: inherit;      /* наследуем от .banner__box */
+    text-align: inherit;      
   }
 }
 

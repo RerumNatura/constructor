@@ -26,7 +26,89 @@ export default function Tariffs() {
       </div>
 
       <div className="tariffs__cards-list">
-        <div className="card best">
+        <div className="card">
+          <div className="card__header">
+            <div className="card__header-badge">
+              Для малого бизнеса
+            </div>
+
+            <h2 className="card__header-title">Старт</h2>
+
+            <p className="card__header-text">
+              Подходит для базового присутствия в digital и тестирования каналов
+              без перегрузки бюджета.
+            </p>
+          </div>
+          <div className="hr"></div>
+
+          <div className="card__main ">
+            <h2 className="card__main-title">
+              35 000 ₽ <span>/ мес</span>
+            </h2>
+
+            <button
+              className="card__main-button"
+              onClick={() => openModal()}
+            >
+              Подключить тариф
+            </button>
+          </div>
+          <div className="hr"></div>
+
+          <div className="card__footer" >
+            <div card__footer-list>
+                <div className="itemList">
+                    <div className="itemList-icon">
+                        <img src={marker} alt="icon " />
+                    </div>
+                    <span>Аудит текущего состояния проекта</span>
+                </div>
+                <div className="itemList">
+                    <div className="itemList-icon">
+                        <img src={marker} alt="icon " />
+                    </div>
+                    <span>Базовая стратегия на месяц</span>
+                </div>
+                <div className="itemList">
+                    <div className="itemList-icon">
+                        <img src={marker} alt="icon " />
+                    </div>
+                    <span>До 10 задач в работе</span>
+                </div>
+                <div className="itemList">
+                    <div className="itemList-icon">
+                        <img src={marker} alt="icon " />
+                    </div>
+                    <span>Ежемесячный отчет с метриками</span>
+                </div>
+                <div className="itemList">
+                    <div className="itemList-icon">
+                        <img src={marker} alt="icon " />
+                    </div>
+                    <span>Поддержка в рабочее время</span>
+                </div>
+                <div className="itemList">
+                    <div className="itemList-icon">
+                        <img src={marker} alt="icon " />
+                    </div>
+                    <span>Поддержка в рабочее время</span>
+                </div>
+                <div className="itemList">
+                    <div className="itemList-icon">
+                        <img src={marker} alt="icon " />
+                    </div>
+                    <span>Поддержка в рабочее время</span>
+                </div>
+                <div className="itemList">
+                    <div className="itemList-icon">
+                        <img src={marker} alt="icon " />
+                    </div>
+                    <span>Поддержка в рабочее время</span>
+                </div>
+            </div>
+          </div>
+        </div>
+                <div className="card best">
           <div className="card__header">
             <div className="card__header-badge">
               Для малого бизнеса 
@@ -155,92 +237,10 @@ export default function Tariffs() {
                     </div>
                     <span>Поддержка в рабочее время</span>
                 </div>
-                <div className="itemList">
-                    <div className="itemList-icon">
-                        <img src={marker} alt="icon " />
-                    </div>
-                    <span>Поддержка в рабочее время</span>
-                </div>
-                <div className="itemList">
-                    <div className="itemList-icon">
-                        <img src={marker} alt="icon " />
-                    </div>
-                    <span>Поддержка в рабочее время</span>
-                </div>
-                <div className="itemList">
-                    <div className="itemList-icon">
-                        <img src={marker} alt="icon " />
-                    </div>
-                    <span>Поддержка в рабочее время</span>
-                </div>
             </div>
           </div>
         </div>
         <div className="card">
-          <div className="card__header">
-            <div className="card__header-badge">
-              Для малого бизнеса
-            </div>
-
-            <h2 className="card__header-title">Старт</h2>
-
-            <p className="card__header-text">
-              Подходит для базового присутствия в digital и тестирования каналов
-              без перегрузки бюджета.
-            </p>
-          </div>
-          <div className="hr"></div>
-
-          <div className="card__main ">
-            <h2 className="card__main-title">
-              35 000 ₽ <span>/ мес</span>
-            </h2>
-
-            <button
-              className="card__main-button"
-              onClick={() => openModal()}
-            >
-              Подключить тариф
-            </button>
-          </div>
-          <div className="hr"></div>
-
-          <div className="card__footer" >
-            <div card__footer-list>
-                <div className="itemList">
-                    <div className="itemList-icon">
-                        <img src={marker} alt="icon " />
-                    </div>
-                    <span>Аудит текущего состояния проекта</span>
-                </div>
-                <div className="itemList">
-                    <div className="itemList-icon">
-                        <img src={marker} alt="icon " />
-                    </div>
-                    <span>Базовая стратегия на месяц</span>
-                </div>
-                <div className="itemList">
-                    <div className="itemList-icon">
-                        <img src={marker} alt="icon " />
-                    </div>
-                    <span>До 10 задач в работе</span>
-                </div>
-                <div className="itemList">
-                    <div className="itemList-icon">
-                        <img src={marker} alt="icon " />
-                    </div>
-                    <span>Ежемесячный отчет с метриками</span>
-                </div>
-                <div className="itemList">
-                    <div className="itemList-icon">
-                        <img src={marker} alt="icon " />
-                    </div>
-                    <span>Поддержка в рабочее время</span>
-                </div>
-            </div>
-          </div>
-        </div>
-        <div className="card best">
           <div className="card__header">
             <div className="card__header-badge">
               Для малого бизнеса

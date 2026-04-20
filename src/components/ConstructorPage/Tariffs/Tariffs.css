@@ -8,11 +8,15 @@
 }
 
 .tariffs__cards-list {
+
     display: flex;
     gap: 30px;
-    overflow: scroll;
-    padding: 5px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-top: 5px;
     padding-bottom: 20px;
+    padding-left: 5px;
+    padding-right: 5px;
     width: 110%;
 }
 
@@ -22,6 +26,8 @@
     gap: 16px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.12);
     width: 370px;
+    
+
     
 }
 
@@ -164,6 +170,8 @@
     }
 
     &.card {
+        background: linear-gradient(0deg, #FFFFFF, #FFFFFF),
+        radial-gradient(110.49% 110.49% at 50% -83.93%, #FEDC5A 0%, rgba(254, 220, 90, 0) 100%);
         border: 1px solid #FEDC5A;
         box-shadow:
             0px 9px 21px 0px #FEDC5A1A,
@@ -171,5 +179,38 @@
             0px 85px 51px 0px #FEDC5A0D,
             0px 151px 60px 0px #FEDC5A03,
             0px 236px 66px 0px #FEDC5A00; 
+    }
+}
+
+
+@media (max-width:768px) {
+    .tariffs{
+        width: 100%;
+    }
+
+    .tariffs__box{
+        overflow: auto;
+    }
+
+    .tariffs__header-text {
+        font-size: 150%;
+    }
+}
+
+@media (max-width:420px) {
+    .tariffs__cards-list{
+        flex-direction: column;
+    }
+
+    .card {
+        width: 70%;
+    }
+
+    .card__header-text{
+        font-size: 90%;
+    }
+
+    .itemList {
+        font-size: 75%;
     }
 }
