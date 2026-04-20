@@ -1,0 +1,111 @@
+/* -------------------------------------------------
+   Общий контейнер
+------------------------------------------------- */
+.banner__container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;   
+  align-items: flex-start;
+  gap: 20px;
+  padding: 65px 0;
+  border-bottom: 0px ; /* solid #8a8a8a */
+}
+
+/* -------------------------------------------------
+   Текстовый блок (2/3 ширины контейнера)
+------------------------------------------------- */
+.banner__box {       
+  max-width: 870px;           
+  box-sizing: border-box;
+  gap: 32px;
+}
+
+/* -------------------------------------------------
+   Текстовые стили
+------------------------------------------------- */
+.banner__header {
+  font-weight: 500;
+  font-size: 64px;
+  line-height: 110%;
+  color: #000;
+  margin: 0 0 32px 0;
+}
+
+.banner__sub-header {
+  max-width: 470px ;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 150%;
+  color: #6A6A6A ;
+  margin: 0 0 32px 0;
+}
+
+
+
+.banner__button {
+  background: none;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 110%;
+  border: 2px solid #fedc5a;
+  border-radius: 8px;
+  padding: 16px 32px;
+  color: #000000;
+  margin-top: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.banner__button:hover {
+  background-color: #fedc5a;
+  color: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(254, 220, 90, 0.3);
+}
+
+.banner__button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+/* -------------------------------------------------
+   Адаптивные брейкпоинты
+------------------------------------------------- */
+@media (max-width: 960px) {
+  .banner__header {
+    font-size: 48px;
+    margin-bottom: 32px;
+  }
+
+  .banner__sub-header {
+    font-size: 16px;
+  }
+
+  .banner__box {
+    flex-basis: 100%;          /* на мобильных 100 % */
+    max-width: 100%;
+  }
+}
+
+/* На самых узких экранах (≤ 660px) делаем колонку и центрируем */
+@media (max-width: 660px) {
+  .banner__container {
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px 96px 20px;
+  }
+
+  .banner__box {
+    width: 100%;
+    text-align: center;       /* центрируем заголовок и подзаголовок */
+  }
+
+  .banner__header,
+  .banner__sub-header {
+    text-align: inherit;      /* наследуем от .banner__box */
+  }
+}
+
+

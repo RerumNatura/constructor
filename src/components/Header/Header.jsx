@@ -14,11 +14,12 @@ import whatsup from "../../assets/icons/whatsup.svg";
 import youtube from "../../assets/icons/youtube.svg";
 import menuIcon from "../../assets/icons/menu.svg";
 import closeIcon from "../../assets/icons/close.svg";
-import cIcon from "../../assets/icons/c.svg";
+import cIcon from "../../assets/icons/c.svg";;
 
 import "./Header.css";
 import { useQuery } from "@tanstack/react-query";
 import { axiosInstance } from "@/utils/useFetchFromStrapi.js";
+import Button from "../Button/Button";
 
 const Header = ({ data1 }) => {
   const location = useLocation();
@@ -88,7 +89,7 @@ const Header = ({ data1 }) => {
         <div className="container">
           <div className="header__container">
             <div className="header__logo-box">
-              <Link to="/" className="logo">
+              <Link to={"/"} className="logo">
                 <img
                   src={import.meta.env.VITE_API_URL + data1?.logo.img.url}
                   alt="logo icon"
@@ -117,9 +118,8 @@ const Header = ({ data1 }) => {
               <nav className="menu">
                 <ul className="menu__list">
                   <li
-                    className={`menu__item ${
-                      activeMenu === "services" ? "active" : ""
-                    }`}
+                    className={`menu__item ${activeMenu === "services" ? "active" : ""
+                      }`}
                   >
                     <Link
                       className="menu__link"
@@ -174,9 +174,8 @@ const Header = ({ data1 }) => {
                     )}
                   </li>
                   <li
-                    className={`menu__item ${
-                      activeMenu === "portfolio" ? "active" : ""
-                    }`}
+                    className={`menu__item ${activeMenu === "portfolio" ? "active" : ""
+                      }`}
                   >
                     <Link
                       onClick={(e) => {
@@ -187,16 +186,15 @@ const Header = ({ data1 }) => {
                           setIsMenuOpen(false);
                         }
                       }}
-                      to="/portfolio"
+                      to={"/portfolio"}
                       className="menu__link"
                     >
                       Портфолио
                     </Link>
                   </li>
                   <li
-                    className={`menu__item ${
-                      activeMenu === "about" ? "active" : ""
-                    }`}
+                    className={`menu__item ${activeMenu === "about" ? "active" : ""
+                      }`}
                   >
                     <Link
                       onClick={(e) => {
@@ -206,16 +204,15 @@ const Header = ({ data1 }) => {
                           setIsMenuOpen(false);
                         }
                       }}
-                      to="about"
+                      to={"/about"}
                       className="menu__link"
                     >
                       СофтТек
                     </Link>
                   </li>
                   <li
-                    className={`menu__item ${
-                      activeMenu === "vacancies" ? "active" : ""
-                    }`}
+                    className={`menu__item ${activeMenu === "vacancies" ? "active" : ""
+                      }`}
                   >
                     <Link
                       onClick={(e) => {
@@ -225,16 +222,15 @@ const Header = ({ data1 }) => {
                           setIsMenuOpen(false);
                         }
                       }}
-                      to="/vacancies"
+                      to={"/vacancies"}
                       className="menu__link"
                     >
                       Вакансии
                     </Link>
                   </li>
                   <li
-                    className={`menu__item ${
-                      activeMenu === "contacts" ? "active" : ""
-                    }`}
+                    className={`menu__item ${activeMenu === "contacts" ? "active" : ""
+                      }`}
                   >
                     <Link
                       onClick={(e) => {
@@ -245,7 +241,7 @@ const Header = ({ data1 }) => {
                           setIsMenuOpen(false);
                         }
                       }}
-                      to="/contacts"
+                      to={"/contacts"}
                       className="menu__link"
                     >
                       Контакты
@@ -306,7 +302,15 @@ const Header = ({ data1 }) => {
                     </div>
                   </li>
                   <li className="menu__item">
-                    <button
+                    <Button click={() => {
+                        openFormModal();
+                        if (widthScreen <= 660) {
+                          setIsMenuOpen(false);
+                        }
+                      }}>
+                      Оставить заявку
+                    </Button>
+                    {/* <button
                       onClick={() => {
                         openFormModal();
                         if (widthScreen <= 660) {
@@ -316,7 +320,7 @@ const Header = ({ data1 }) => {
                       className="menu__link menu__link--cta"
                     >
                       Оставить заявку
-                    </button>
+                    </button> */}
                   </li>
                 </ul>
               </nav>

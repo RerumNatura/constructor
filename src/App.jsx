@@ -15,10 +15,12 @@ import AboutPage from "./pages/AboutPage/AboutPage";
 import ContactsPage from "./pages/ContactsPage/ContactsPage";
 import PortfolioPage from "./pages/PortfolioPage/PortfolioPage";
 import ProjectPage from "./pages/ProjectPage/ProjectPage";
+import ConstructorSitePage from "./pages/ConstructorSitePage/ConstructorSitePage"
 
 import PrivacyPolicyPage from "./pages/PrivacyPolicyPage/PrivacyPolicyPage";
 import TermsofUsePage from "./pages/TermsofUsePage/TermsofUsePage";
 import ReturnConditionsPage from "./pages/ReturnConditionsPage/ReturnConditionsPage";
+import Answers from "./pages/Answers/Answers.jsx";
 
 import Integration1сPage from "./pages/ServicesPage/IntegrationPage/Integration1cPage/Integration1cPage";
 import IntegrationBitrix24Page from "./pages/ServicesPage/IntegrationPage/IntegrationBitrix24Page/IntegrationBitrix24Page";
@@ -55,7 +57,8 @@ import FormVacansiesPage from "./pages/FormVacansiesPage/FormVacansiesPage.jsx";
 import ServicesPage from "./pages/ServicesPage/ServicesPage.jsx";
 import RequisitesPage from "./pages/RequisitesPage/RequisitesPage.jsx";
 import LicensePage from "./pages/LicensePage/LicensePage.jsx";
-
+import Page404 from "./pages/Page404/Page404.jsx";
+import CompetentionsItem from "./pages/CompetentionsItem/CompetentionsItem.jsx";
 import {
   FormModalProvider,
   useFormModal,
@@ -63,6 +66,9 @@ import {
 import FormModal from "./components/FormComponent/FormModal.jsx";
 import DirectorFormModal from "./components/FormComponent/DirectorFormModal.jsx";
 import CookieConsent from "./components/CookieConsent/CookieConsent.jsx";
+import Webinar from "./pages/Webinar/Webinar.jsx";
+import Thanks from "./pages/Webinar/Thanks/Thanks.jsx";
+
 
 function AppContent() {
   const {
@@ -97,7 +103,9 @@ function AppContent() {
             <Route path="/form-vacansies" element={<FormVacansiesPage />} />
 
             <Route path="/" element={<HomePage />} />
+            <Route path="/*" element={<Page404 />} />
             <Route path="/about" element={<AboutPage />} />
+            <Route path="/answers" element={<Answers />} />
             <Route path="/contacts" element={<ContactsPage />} />
             <Route path="/portfolio" element={<PortfolioPage />} />
             <Route path="/portfolio/:slug" element={<ProjectPage />} />
@@ -157,6 +165,10 @@ function AppContent() {
               path="/services/design/product"
               element={<ProductDesign />}
             />
+            <Route
+              path="/competentions/:id"
+              element={<CompetentionsItem />}
+            />
 
             <Route path="/services/advertising/seo" element={<SeoPage />} />
             <Route path="/services/advertising/smm" element={<SmmPage />} />
@@ -176,6 +188,10 @@ function AppContent() {
             />
 
             <Route path="/services/licenses" element={<LicensesPage />} />
+            <Route path="/webinar" element={<Webinar />} />
+            <Route path="/webinar/thank-you" element={<Thanks />} />
+
+            <Route path="/constructor-site" element={<ConstructorSitePage />} />
           </Routes>
         </main>
       </MainProvider>

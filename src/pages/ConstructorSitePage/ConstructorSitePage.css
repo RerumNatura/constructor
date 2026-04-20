@@ -1,0 +1,19 @@
+.constructor__container{
+    position: relative;
+}
+
+.banner {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  min-height: 405px;
+  margin-bottom: 97px;
+}
+
+.tariffs {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  min-height: 405px;
+  margin-bottom: 97px;
+}

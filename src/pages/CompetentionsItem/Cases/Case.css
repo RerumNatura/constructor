@@ -1,0 +1,41 @@
+.competention_case {
+    width: clamp(15rem, 49%, 100%);
+    aspect-ratio: 1/1;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    padding: 0;
+    margin: 0;
+    margin-right: 0px;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+    box-sizing: border-box;
+    margin-bottom: 2%;
+}
+
+.image-case-alter {
+    padding: 6px 0px;
+    font-size: clamp(1.2rem, 2rem, 2vw);
+}
+
+.competention_case:hover,
+.competention_case:active {
+    filter: grayscale(0%);
+}
+
+@keyframes fade {
+    from {
+        opacity: 0.4;
+    }
+
+    50% {
+        opacity: 0.7;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

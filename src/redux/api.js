@@ -8,6 +8,7 @@ export const api = createApi({
   baseQuery: () => ({ data }),
   tagTypes: [
     "MENU",
+    "MENU-MODERN",
     "ADVANTADGES-HOME",
     "ADVANTADGES-SISTEMS",
     "ADVANTADGES-WEB-DESING",
@@ -31,25 +32,31 @@ export const api = createApi({
     "OFFICE-EQUIPMENT_PARTNERS",
     "CASH-EQUIPMENT",
     "CASH-EQUIPMENT-PARTNERS",
+    "COMPETENCIES",
     "VERSIONS1C",
     "CLIENTS",
+    "CLIENTS-FEEDBACK",
     "TARRIFS",
     "RENT-SOLUTIONS",
     "HOSTING-SOLUTIONS",
     "CORPORATE-TEMPLATE",
     "ONLINE-SHOPPING-TEMPLATES",
     "VACANCIES",
+    "WEBINAR-USERS",
   ],
   endpoints: (builder) => ({
     getMenu: builder.query({
       query: () => "/menu",
       providesTags: (_) => ["MENU"],
     }),
+    getMenuModern: builder.query({
+      query: () => "/menu-modern",
+      providesTags: (_) => ["MENU-MODERN"],
+    }),
     getAdvantagesHome: builder.query({
       query: () => "/advantages-home",
       providesTags: (_) => ["ADVANTADGES-HOME"],
     }),
-
     getAdvantagesSistems: builder.query({
       query: () => "/advantages-sistems",
       providesTags: (_) => ["ADVANTADGES-SISTEMS"],
@@ -142,9 +149,17 @@ export const api = createApi({
       query: () => "/cash-equipment-partners",
       providesTags: (_) => ["CASH-EQUIPMENT-PARTNERS"],
     }),
+    getClientsFeedback: builder.query({
+      query: () => "/clients-feedback",
+      providesTags: (_) => ["CLIENTS-FEEDBACK"],
+    }),
     getVersions1c: builder.query({
       query: () => "/versions1c",
       providesTags: (_) => ["VERSIONS1C"],
+    }),
+    getCompetencies: builder.query({
+      query: () => "/сompetencies",
+      providesTags: (_) => ["COMPETENCIES"],
     }),
     getClients: builder.query({
       query: () => "/clients",
@@ -178,11 +193,16 @@ export const api = createApi({
       query: () => "/vacancies",
       providesTags: (_) => ["VACANCIES"],
     }),
+    getWebinarUsers: builder.query({
+      query: () => "/webinar-users",
+      providesTags: (_) => ["WEBINAR-USERS"],
+    }),
   }),
 });
 
 export const {
   useGetMenuQuery,
+  useGetMenuModernQuery,
 
   useGetAdvantagesHomeQuery,
   useGetAdvantagesSistemsQuery,
@@ -218,6 +238,8 @@ export const {
 
   useGetClientsQuery,
 
+  useGetCompetenciesQuery,
+
   useGetTarrifsQuery,
 
   useGetRentSolutionsQuery,
@@ -228,4 +250,7 @@ export const {
 
   useGetVacanciesQuery,
   useGetVendorsQuery,
+
+  useGetClientsFeedbackQuery,
+  useGetWebinarUsersQuery,
 } = api;

@@ -1,0 +1,43 @@
+.competencies_content {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 125%;
+    color: #000000;
+    margin: 0;
+    padding: 0px 15px;
+    margin-bottom: 100px;
+}
+
+.competencies_content-cases-context {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 65px;
+}
+
+.competencies_content-cases {
+    font-size: clamp(1.3rem, 2.8rem, 3vw);
+}
+
+@media screen and (max-width:960px) {
+
+    .competencies_content {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width:660px) {
+    .competencies_content-cases-context {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width:500px) {
+    .competencies_content {
+        font-size: 16px;
+    }
+
+}

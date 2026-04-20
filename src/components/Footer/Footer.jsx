@@ -3,11 +3,17 @@ import React, { useState, useEffect } from "react";
 import { useGetMenuQuery } from "@/redux/api";
 import FormComponent from "@/components/FormComponent/FormComponent";
 import Modal from "@/components/Modal/Modal";
-import ModalServices from "@/components/ModalServices/ModalServices";
+import ModalModern from "@/components/ModalServices/ModalModern";
 import cIcon from "@/assets/icons/c.svg";
 import "./Footer.css";
 import "../FormComponent/FormModal.css";
 import { Link } from "react-router-dom";
+import Button from "../Button/Button";
+
+import telegram from '../../assets/icons/telegram.svg'
+import vk from '../../assets/icons/vk.svg'
+
+import reRoute from "../../utils/support"
 
 export const Footer = ({ data1 }) => {
   const { data } = useGetMenuQuery();
@@ -46,51 +52,9 @@ export const Footer = ({ data1 }) => {
     <div className="footer">
       <div className="container">
         <div className="footer__container">
-          <ModalServices
-            show={isHoveringServices}
-            onClose={handleModalClose}
-            setIsHoveringServices={setIsHoveringServices}
-            activeMenuLink={activeMenuLink}
-            activeMenu={activeMenu}
-            handleMenuToggle={handleMenuToggle}
-          >
-            <div className="menu__modal-container">
-              <div className="menu-modal__content-box ">
-                {data &&
-                  data.menu &&
-                  Array.isArray(data.menu) &&
-                  data.menu.map((item, i) => {
-                    return (
-                      <div
-                        key={i}
-                        className="menu-modal__item"
-                        onClick={handleModalClose}
-                      >
-                        <a className="menu-modal__item-title" href={item.link}>
-                          {item.title}
-                        </a>
-                        <div className="menu-modal__item-box">
-                          {item.submenu.map((subItem, j) => {
-                            return (
-                              <Link
-                                className="menu-modal__item-link"
-                                key={j}
-                                to={subItem.link}
-                              >
-                                {subItem.title}
-                              </Link>
-                            );
-                          })}
-                        </div>
-                      </div>
-                    );
-                  })}
-              </div>
-            </div>
-          </ModalServices>
 
           <div className="footer__box" id="item1">
-            <Link className="footer__link" to="/">
+            <Link className="footer__link" to={"/"}>
               <img
                 src={import.meta.env.VITE_API_URL + data1?.logo.img.url}
                 alt="Логотип"
@@ -101,63 +65,81 @@ export const Footer = ({ data1 }) => {
           </div>
           <div className="footer__box" id="item2">
             <div className="footer__item">
-              <Link
-                className="footer__link"
-                to="/services"
-                onClick={(event) => {
-                  event.stopPropagation();
-                }}
-              >
-                Услуги
+              <Link className="footer__link" to={"/"}>
+                Решения
               </Link>
             </div>
             <div className="footer__item">
-              <Link className="footer__link" to="/portfolio">
+              <Link className="footer__link" to={"/"}>
+                Разработка
+              </Link>
+            </div>
+            <div className="footer__item">
+              <Link className="footer__link" to={"/"}>
+                Внедрение
+              </Link>
+            </div>
+            <div className="footer__item">
+              <Link className="footer__link" to={"/portfolio"}>
                 Портфолио
               </Link>
             </div>
             <div className="footer__item">
-              <Link className="footer__link" to="/about">
-                СофтТек
+              <Link className="footer__link" to={"/about"}>
+                О компании
               </Link>
             </div>
             <div className="footer__item">
-              <Link className="footer__link" to="/vacancies">
+              <Link className="footer__link" to={"/vacancies"}>
                 Карьера
-              </Link>
-            </div>
-            <div className="footer__item">
-              <Link className="footer__link" to="/contacts">
-                Контакты
               </Link>
             </div>
           </div>
 
           <div className="footer__box" id="item3">
             <div className="footer__item">
-              <Link className="footer__link" to="/privacy_policy">
-                Политика конфиденциальности
+              <Link className="footer__link" to={"/contacts"}>
+                Контакты
               </Link>
             </div>
             <div className="footer__item">
-              <Link className="footer__link" to="/user_agreement">
-                Пользовательское соглашение
+              <Link className="footer__link" to={"/"}>
+                Вопросы-ответы
               </Link>
             </div>
             <div className="footer__item">
-              <Link className="footer__link" to="/return_policy">
-                Условия возврата
-              </Link>
-            </div>
-            <div className="footer__item">
-              <Link className="footer__link" to="/requisites">
+              <Link className="footer__link" to={"/requisites"}>
                 Реквизиты
+              </Link>
+            </div>
+            <div className="footer__item">
+              <Link className="footer__link" to={"/privacy_policy"}>
+                Политика
+              </Link>
+            </div>
+            <div className="footer__item">
+              <Link className="footer__link" to={"/user_agreement"}>
+                Соглашения
               </Link>
             </div>
           </div>
 
           <div className="footer__box" id="item4">
-            <a
+            <Button click={(event) => {
+              event.preventDefault();
+              setIsCallOpen(true);
+            }}>
+              {data1?.button.text}
+            </Button>
+            <div className="footer__social">
+              <Link to={"https://vk.com/softtechgroup"}>
+                <img src={vk} alt="vk" className="footer__social-img" />
+              </Link>
+              <Link to={"https://t.me/blog_softtech"}>
+                <img src={telegram} alt="telegram" className="footer__social-img" />
+              </Link>
+            </div>
+            {/* <a
               href="#"
               className="footer__form-btn"
               onClick={(event) => {
@@ -166,7 +148,7 @@ export const Footer = ({ data1 }) => {
               }}
             >
               {data1?.button.text}
-            </a>
+            </a> */}
           </div>
         </div>
 
