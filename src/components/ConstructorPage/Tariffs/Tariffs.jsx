@@ -56,7 +56,7 @@ export default function Tariffs() {
           <div className="hr"></div>
 
           <div className="card__footer" >
-            <div card__footer-list>
+            <div >
                 <div className="itemList">
                     <div className="itemList-icon">
                         <img src={marker} alt="icon " />
@@ -142,7 +142,7 @@ export default function Tariffs() {
           </div>
 
           <div className="card__footer" >
-            <div card__footer-list>
+            <div >
                 <div className="itemList">
                     <div className="itemList-icon">
                         <img src={marker} alt="icon " />
@@ -206,7 +206,7 @@ export default function Tariffs() {
           <div className="hr"></div>
 
           <div className="card__footer" >
-            <div card__footer-list>
+            <div >
                 <div className="itemList">
                     <div className="itemList-icon">
                         <img src={marker} alt="icon " />
@@ -270,7 +270,7 @@ export default function Tariffs() {
           <div className="hr"></div>
 
           <div className="card__footer" >
-            <div card__footer-list>
+            <div >
                 <div className="itemList">
                     <div className="itemList-icon">
                         <img src={marker} alt="icon " />

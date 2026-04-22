@@ -1,5 +1,6 @@
 import Banner from "../../components/ConstructorPage/Banner/Banner";
 import Tariffs from "../../components/ConstructorPage/Tariffs/Tariffs"
+import Advantages from "../../components/ConstructorPage/Advantages/Advantages"
 
 import VideoBigContent from "../../assets/video/video-big.mp4"; // вынесеноd
 
@@ -22,6 +23,12 @@ function ConstructorSitePage (props) {
             <section className="tariffs">
                 <div className="container">
                     <Tariffs />
+                </div>
+            </section>
+
+            <section className="advantages">
+                <div className="container">
+                    <Advantages />
                 </div>
             </section>
         </div>
