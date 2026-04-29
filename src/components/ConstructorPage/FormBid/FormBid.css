@@ -1,0 +1,227 @@
+/* --------------------------------------------------------------
+   Переменные (можно переопределять в <body> или в отдельном файле)
+   -------------------------------------------------------------- */
+:root {
+  --primary-color: #FEDC5A;   /* основной фирменный цвет */
+}
+
+/* --------------------------------------------------------------
+   Общие контейнеры
+   -------------------------------------------------------------- */
+.form-bid__box {
+  margin-top: 86px;
+  margin-bottom: 86px;
+    display: inline-flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+.form-bid__header-text {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 110%;
+    color: #000000;
+    height: 35px;
+  margin-bottom: 54px;
+}
+
+.form-bid__sub-header {
+  max-width: 470px ;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 150%;
+  color: #6A6A6A ;
+  margin: 0 0 32px 0;
+}
+
+.form-bid__container {
+  max-width: 540px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.form-bid__title,
+.form-bid__text {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Блок формы */
+.form-bid__block {
+  background: #fff;
+  width: 100%;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
+}
+
+/* --------------------------------------------------------------
+   Поля формы
+   -------------------------------------------------------------- */
+.form-bid__field {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+/* INPUT & TEXTAREA */
+.form-bid__input,
+.form-bid__input textarea {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border .2s;
+}
+
+/* Фокус – используем переменную */
+.form-bid__input:focus,
+.form-bid__input textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+/* --------------------------------------------------------------
+   Ошибки валидации
+   -------------------------------------------------------------- */
+.form-bid__error {
+  color: #d93025;
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+}
+
+/* --------------------------------------------------------------
+   Чекбокс‑блок
+   -------------------------------------------------------------- */
+.form-bid__checkbox-wrapper {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.form-bid__checkbox-label {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.form-bid__checkbox {
+  margin-right: 0.5rem;
+  margin-top: 2px;
+}
+
+/* --------------------------------------------------------------
+   Ссылки
+   -------------------------------------------------------------- */
+.form-bid__link {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+/* --------------------------------------------------------------
+   Кнопка отправки
+   -------------------------------------------------------------- */
+.form-bid__btn {
+  width: 50%;
+  max-height: 41px;
+  padding: 0.75rem;
+  background: white;
+  color: #000;               /* черный текст, как в оригинале */
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.1;
+  border: 2px solid var(--primary-color);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+
+/* Состояние hover – слегка меняем фон, оставляем границу */
+
+
+/* Состояние disabled – делаем полупрозрачным */
+.form-bid__btn:hover {
+  background: var(--primary-color);
+  cursor: pointer;
+}
+
+/* --------------------------------------------------------------
+   Объединяем чекбокс‑текст и кнопку
+   -------------------------------------------------------------- */
+.form-bid__checkbox-section {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+  max-height: 100px;
+}
+
+@media (max-width:900px) {
+    .form-bid__box {
+        flex-direction: column;
+        justify-content: center;
+        align-items:center ;
+    }
+}
+
+@media (max-width:670px) {
+
+    .form-bid__box {
+        gap: 10px;
+    }
+
+    .form-bid__block {
+        width: 80%;
+    }
+
+    .form-bid__checkbox-label {
+        font-size: 70%;
+    }
+
+    .form-bid__header-text {
+        font-size: 150%;
+    }
+    .form-bid__sub-header {
+        font-size: 80%;
+        width: 80%;
+    }
+    
+    .form-bid__btn {
+        font-size: 50%;
+        min-width: 100px;
+
+        max-height: none;
+    }
+}
+
+@media (max-width:470px) {
+
+    .form-bid__box {
+        gap: 10px;
+    }
+
+    .form-bid__block {
+        width: 80%;
+    }
+
+    .form-bid__checkbox-label {
+        font-size: 60%;
+        width: 130px;
+    }
+
+    .form-bid__header-text {
+        font-size: 150%;
+    }
+    .form-bid__sub-header {
+        font-size: 80%;
+        width: 80%;
+    }
+    
+    .form-bid__btn {
+        font-size: 60%;
+        min-width: 120px;
+
+        max-height: none;
+    }
+}

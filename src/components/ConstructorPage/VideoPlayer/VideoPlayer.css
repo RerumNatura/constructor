@@ -1,0 +1,27 @@
+.video-player__box {
+    margin-top: 86px;
+    margin-bottom: 86px;
+    
+}
+
+.video-player__header-text {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 110%;
+    color: #000000;
+    height: 35px;
+  margin-bottom: 54px;
+}
+
+.video-player {
+    video {
+        border-radius: 8px;
+    }
+}
+
+@media (max-width:768px) {
+
+ .tariffs__header-text {
+        font-size: 150%;
+    }
+}

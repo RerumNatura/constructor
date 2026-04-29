@@ -1,19 +1,19 @@
 import { object } from "yup";
-import "./Advantages.css";
+import "./advantages.css";
 
 import Rocket from "./Rocket.svg"
 import React from "react";
 import { Link } from "react-router-dom";
-import MoreIcon from '../../../assets/icons/more.svg' // будет заполнено иконкой
-  ; // будет заполнено иконкой
+import MoreIcon from '../../../assets/icons/more.svg' 
+  ; 
 
 
 
   const cardValue = [
   {
     id:1,
-    // svg: Rocket,                // будет заполнено иконкой
-    textBadge: "Дизайн",          // будет заполнено подписью к иконке
+    // svg: Rocket,                
+    textBadge: "Дизайн",          
     title: "Актуальный дизайн",
     p: "Всегда современный внешний вид, соответствующий трендам",
     style: "leftCorner"
@@ -45,14 +45,14 @@ import MoreIcon from '../../../assets/icons/more.svg' // будет заполн
 ];
 
 
-function Advantages (props) {
+export default function Advantages (props) {
 
 
     return (
-      <div className="advantagers__box">
+      <div className="advantages__box">
 
-        <div className="advantagers__header">
-          <h2 className="advantagers__header-text">
+        <div className="advantages__header">
+          <h2 className="advantages__header-text">
             Преимущества
           </h2>
 
@@ -67,16 +67,16 @@ function Advantages (props) {
 
             {
               cardValue.map((object) => 
-                <div className={object.style + " card-advantsges"} key={object.id}>
+                <div className={object.style + " card-advantages"} key={object.id}>
                 
-                <div className="card-advantsges__badge">
+                <div className="card-advantages__badge">
                   <img src={object.svg}/>
-                  <span className="card-advantsges__badge-text">{object.textBadge}</span>
+                  <span className="card-advantages__badge-text">{object.textBadge}</span>
                 </div>
 
-                <div className="card-advantsges__text">
-                    <span className="card-advantsges__text-title">{object.title}</span>
-                    <p className="card-advantsges__text-p" >{object.p}</p>
+                <div className="card-advantages__text">
+                    <span className="card-advantages__text-title">{object.title}</span>
+                    <p className="card-advantages__text-p" >{object.p}</p>
                 </div>
 
             </div>
@@ -89,4 +89,3 @@ function Advantages (props) {
     );
 }
 
-export default Advantages

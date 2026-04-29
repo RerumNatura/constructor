@@ -1,0 +1,82 @@
+.includedInTariffs__box {
+    margin-top: 86px;
+    margin-bottom: 86px;
+}
+
+.includedInTariffs__header-text {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 110%;
+    color: #000000;
+    height: 35px;
+    margin-bottom: 54px;
+}
+
+
+.includedInTariffs__card-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+}
+
+.card-included{
+    padding: 10px;
+}
+
+.card-included__text-title {
+    margin-top: 11px;
+    font-weight: 500;
+    display: inline-block;
+    font-size: 18px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+}
+.card-included__text-p {
+    font-weight: 300;
+    font-style: Light;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 1%;
+    color: #7D7D7D;
+}
+
+.borderLeftRight {
+    border-right: 1px solid #E5E5E5;
+    border-left: 1px solid #E5E5E5;
+}
+
+.borderBottom {
+    border-bottom: 1px solid #E5E5E5;
+}
+
+@media (max-width:550px) {
+    .includedInTariffs__card-list {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .borderBottom {
+        border-bottom: 0px;
+    }
+
+    .borderLeftRight {
+    border-right: 0px;
+    border-left: 0px;
+    }
+
+    .card-included {
+        border-bottom: 1px solid #E5E5E5 ;
+    }
+
+    .includedInTariffs__header-text {
+        font-size: 150%;
+    }
+}
+
+@media (max-width:768px) {
+    
+ .includedInTariffs__header-text {
+        font-size: 150%;
+    }
+}
