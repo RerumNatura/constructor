@@ -1,0 +1,154 @@
+.faq__box {
+    margin-top: 86px;
+    margin-bottom: 86px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+
+.faq__header-text {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 110%;
+    color: #000000;
+    height: 35px;
+    margin-bottom: 54px;
+    margin-top: 0px;
+}
+.plus{
+    width: 10%;
+    display: flex;
+    justify-content: flex-end;
+
+    img {
+        &:hover {
+        cursor: pointer;
+        transition: transform  0.4s ease-out;
+    }
+    }
+}
+
+.card-faq__answer {
+    font-weight: 300;
+
+    font-size: 14px;
+
+    line-height: 150%;
+    letter-spacing: 1%;
+}
+
+
+.card-faq {
+    min-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 634px;
+    border-radius: 8px;
+    padding: 32px;
+    box-shadow: 
+     0px 1px 12px 0px #0000000F,
+     0px 4px 8px 0px #00000005,
+     0px 1px 4px 0px #00000003;
+
+
+}
+
+
+.card-faq__header {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+}
+
+
+
+
+.faq__card-list {
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+}
+
+.card-faq__text-title {
+    font-weight: 500;
+    display: inline-block;
+    font-size: 16px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+
+}
+.card-faq__text {
+    width: 90%;
+    display: flex;
+    align-items: center;
+}
+
+.faq__header{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.faq__header-link {
+    padding-top:20px
+}
+
+.faq__sub-header{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+
+}
+
+
+.leftCorner {
+    rotate: -5deg;
+}
+
+.rightCorner {
+    rotate: 5deg;
+}
+
+
+
+@media (max-width: 1100px)  {
+    .faq__box {
+        flex-direction: column;
+    }
+
+    .card-faq {
+        min-width: 0px;
+    }
+}
+
+
+@media (max-width:528px) {
+    
+ .faq__header-text {
+        font-size: 150%;
+    }
+
+    .card-faq__answer {
+        font-size: 70%;
+    }
+
+    .card-faq__text-title {
+        font-size: 70%;
+    }
+}
+
+@media (max-width:580px) {
+    .faq__sub-header {
+        font-size: 70%;
+        margin-left: 30px;
+    }
+
+    .faq__header-text {
+        font-size: 150%;
+        padding-top: 20px ;
+    }
+}

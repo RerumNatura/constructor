@@ -11,6 +11,7 @@
 .form-bid__box {
   margin-top: 86px;
   margin-bottom: 86px;
+  max-width: 100%;
     display: inline-flex;
     justify-content: space-between;
     gap: 100px;
@@ -35,9 +36,8 @@
 }
 
 .form-bid__container {
-  max-width: 540px;
-  margin: 0 auto;
-  padding: 20px;
+  display: flex;
+  justify-content: center;
 }
 
 .form-bid__title,
@@ -49,17 +49,20 @@
 /* Блок формы */
 .form-bid__block {
   background: #fff;
-  width: 100%;
+  max-width: 100%;
   padding: 1.5rem;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
 }
 
+.form-bid__inner {
+  max-width: 100%;
+}
 /* --------------------------------------------------------------
    Поля формы
    -------------------------------------------------------------- */
 .form-bid__field {
-  width: 80%;
+  max-width: 100%;
   display: flex;
   flex-direction: column;
   margin-bottom: 1rem;
@@ -68,9 +71,13 @@
 /* INPUT & TEXTAREA */
 .form-bid__input,
 .form-bid__input textarea {
-  width: 100%;
+  font-size: 16px;
+  color: #7D7D7D;
+  background-color:#FBFBFB ;
+  resize: none;
+  max-width: 100%;
   padding: 0.6rem 0.8rem;
-  border: 1px solid #ccc;
+  border: 1px solid #E2E2E2;
   border-radius: 4px;
   font-size: 1rem;
   transition: border .2s;
@@ -95,11 +102,7 @@
 /* --------------------------------------------------------------
    Чекбокс‑блок
    -------------------------------------------------------------- */
-.form-bid__checkbox-wrapper {
-  display: flex;
-  align-items: flex-start;
-  margin-bottom: 1rem;
-}
+
 
 .form-bid__checkbox-label {
   font-size: 0.9rem;
@@ -146,6 +149,8 @@
   cursor: pointer;
 }
 
+
+
 /* --------------------------------------------------------------
    Объединяем чекбокс‑текст и кнопку
    -------------------------------------------------------------- */
@@ -154,18 +159,21 @@
   flex-direction: row;
   align-items: flex-start;
   gap: 20px;
-  max-height: 100px;
 }
 
-@media (max-width:900px) {
+@media (max-width:1000px) {
+      .form-bid__block {
+        width: 70%;
+    }
     .form-bid__box {
         flex-direction: column;
         justify-content: center;
         align-items:center ;
+        gap: 70px;
     }
 }
 
-@media (max-width:670px) {
+@media (max-width:760px) {
 
     .form-bid__box {
         gap: 10px;
@@ -188,14 +196,14 @@
     }
     
     .form-bid__btn {
-        font-size: 50%;
+        font-size: 60%;
         min-width: 100px;
 
         max-height: none;
     }
 }
 
-@media (max-width:470px) {
+@media (max-width:670px) {
 
     .form-bid__box {
         gap: 10px;
@@ -219,9 +227,17 @@
     }
     
     .form-bid__btn {
-        font-size: 60%;
-        min-width: 120px;
+        font-size: 80%;
+        min-width: 160px;
 
         max-height: none;
     }
+
+    .form-bid__checkbox-section {
+      flex-direction: column;
+      
+      
+    }
 }
+
+

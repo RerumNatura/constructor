@@ -69,6 +69,7 @@ export default function ConstructorSitePage (props) {
                 </div>
             </section>
 
+
              <section className="form-bid">
                 <div className="container">
                     <FormBid />
